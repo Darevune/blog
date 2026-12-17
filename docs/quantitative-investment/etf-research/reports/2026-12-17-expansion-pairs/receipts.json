@@ -1,0 +1,183 @@
+{
+  "asOf": "2026-12-17T13:19:39.066518+00:00",
+  "days": [
+    {
+      "day": "2026-12-11",
+      "pair": true,
+      "phases": {
+        "close": {
+          "state": "captured",
+          "coverage": "partial",
+          "dueAt": "2026-12-11T17:30:00+08:00",
+          "readyAt": "2026-12-11T09:30:03.209044+00:00",
+          "receipt": "etf-expansion-2026-12-11-close-20261211T093000Z-7a1d7603"
+        },
+        "register": {
+          "state": "captured",
+          "coverage": "partial",
+          "dueAt": "2026-12-12T08:15:00+08:00",
+          "readyAt": "2026-12-12T00:15:00.830290+00:00",
+          "receipt": "etf-expansion-2026-12-11-register-20261212T001500Z-3235095b"
+        }
+      },
+      "manifests": {
+        "close": "02434f694da922b5e76c3bd22b30a24ccda75f6e0e52f3ff32b8748c07315a09",
+        "register": "1ce6e03d43810ce791e6e52fa273f2e2d52551861ada940186e4d41e0afd98b9"
+      },
+      "price": 7,
+      "volume": 12,
+      "catalogs": 12,
+      "missingScheduledPrice": [
+        "511010",
+        "511160",
+        "512100",
+        "513180",
+        "518880"
+      ],
+      "reconciled": 12,
+      "admission": "unreviewed"
+    },
+    {
+      "day": "2026-12-14",
+      "pair": true,
+      "phases": {
+        "close": {
+          "state": "captured",
+          "coverage": "partial",
+          "dueAt": "2026-12-14T17:30:00+08:00",
+          "readyAt": "2026-12-14T09:30:04.048015+00:00",
+          "receipt": "etf-expansion-2026-12-14-close-20261214T093000Z-1429bfc3"
+        },
+        "register": {
+          "state": "captured",
+          "coverage": "partial",
+          "dueAt": "2026-12-15T08:15:00+08:00",
+          "readyAt": "2026-12-15T00:15:00.901812+00:00",
+          "receipt": "etf-expansion-2026-12-14-register-20261215T001500Z-260db5ac"
+        }
+      },
+      "manifests": {
+        "close": "72ac7725096ea996794ec10a159c1630b78f5f7393784261d676f50b1158d098",
+        "register": "05aea7a5694697cdcbef721067ceb5fd0475293b8544895a523a550ae0ab9de8"
+      },
+      "price": 7,
+      "volume": 12,
+      "catalogs": 12,
+      "missingScheduledPrice": [
+        "511010",
+        "511160",
+        "512100",
+        "513180",
+        "518880"
+      ],
+      "reconciled": 7,
+      "admission": "blocked"
+    },
+    {
+      "day": "2026-12-15",
+      "pair": true,
+      "phases": {
+        "close": {
+          "state": "captured",
+          "coverage": "partial",
+          "dueAt": "2026-12-15T17:30:00+08:00",
+          "readyAt": "2026-12-15T09:30:03.725960+00:00",
+          "receipt": "etf-expansion-2026-12-15-close-20261215T093000Z-0a575716"
+        },
+        "register": {
+          "state": "captured",
+          "coverage": "partial",
+          "dueAt": "2026-12-16T08:15:00+08:00",
+          "readyAt": "2026-12-16T00:15:00.923393+00:00",
+          "receipt": "etf-expansion-2026-12-15-register-20261216T001500Z-3e967d0f"
+        }
+      },
+      "manifests": {
+        "close": "d7b78cb4ebc724012574cfe95f5468bb6d010a671d88aaa7e040611f3f58c22a",
+        "register": "125b8133293185da253293886d8f9e52cc705f2f37fd3ab8050b70db8087ff15"
+      },
+      "price": 8,
+      "volume": 12,
+      "catalogs": 12,
+      "missingScheduledPrice": [
+        "511010",
+        "511160",
+        "513180",
+        "518880"
+      ],
+      "reconciled": 8,
+      "admission": "blocked"
+    },
+    {
+      "day": "2026-12-16",
+      "pair": true,
+      "phases": {
+        "close": {
+          "state": "captured",
+          "coverage": "partial",
+          "dueAt": "2026-12-16T17:30:00+08:00",
+          "readyAt": "2026-12-16T09:30:04.029966+00:00",
+          "receipt": "etf-expansion-2026-12-16-close-20261216T093000Z-3970d88c"
+        },
+        "register": {
+          "state": "captured",
+          "coverage": "partial",
+          "dueAt": "2026-12-17T08:15:00+08:00",
+          "readyAt": "2026-12-17T00:15:00.855518+00:00",
+          "receipt": "etf-expansion-2026-12-16-register-20261217T001500Z-b66cf2ef"
+        }
+      },
+      "manifests": {
+        "close": "fba7e494d996f51c0063b33b83ee10ef371185175ae4a3732d21e93a88faea96",
+        "register": "d12cd0b19d6a358e76a21699733175edad963c2abc8bb76b04cb23d1e1546538"
+      },
+      "price": 7,
+      "volume": 12,
+      "catalogs": 12,
+      "missingScheduledPrice": [
+        "511010",
+        "511130",
+        "511160",
+        "512100",
+        "513180"
+      ],
+      "reconciled": 7,
+      "admission": "blocked"
+    },
+    {
+      "day": "2026-12-17",
+      "pair": false,
+      "phases": {
+        "close": {
+          "state": "captured",
+          "coverage": "partial",
+          "dueAt": "2026-12-17T17:30:00+08:00",
+          "readyAt": "2026-12-17T09:30:04.331084+00:00",
+          "receipt": "etf-expansion-2026-12-17-close-20261217T093000Z-a51117c0"
+        },
+        "register": {
+          "state": "upcoming",
+          "coverage": null,
+          "dueAt": "2026-12-18T08:15:00+08:00",
+          "readyAt": null,
+          "receipt": null
+        }
+      },
+      "manifests": {
+        "close": "f4393b78322af97c7f99bdba119cee6e58e132cbaf6f2fb5a898be66cf0b018b"
+      },
+      "price": 7,
+      "volume": 12,
+      "catalogs": 12,
+      "missingScheduledPrice": [
+        "511010",
+        "511160",
+        "512100",
+        "513180",
+        "518880"
+      ],
+      "reconciled": 7,
+      "admission": "blocked"
+    }
+  ]
+}
