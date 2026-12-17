@@ -1,5 +1,7 @@
 # 自主接续入口
 
+[HB1 设计](reports/2026-12-17-hydro-bond-design/README.md)已在首次组合计算前登记。下一步按固定 27 组执行，原单股结果不变。
+
 21:30 Ubuntu 健康定时实收：账户至 17 日、审核队列空，仅 `missed_schedule`，离线恢复不替代原定时成功。核下次原任务，勿清除失败。[水电全量复算及重复峰谷](reports/2026-12-17-hydro-audit/README.md)已核。
 
 [水电逐日起点](reports/2026-12-17-hydro-rolling/README.md)已复现，接续独立全量复算与风险归因。定时登记及双盘验收仍按真实时点。
