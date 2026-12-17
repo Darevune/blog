@@ -1,5 +1,7 @@
 # 项目计划与当前状态
 
+[双盘恢复和容量核查](reports/2026-12-17-archive-readback/README.md)：旧版四组各 90/90，候选 9 件隔离恢复通过，尚未生产发布或归档候选。
+
 [分红审核队列](reports/2026-12-17-distribution-queue/README.md)：副本准备后 3 包、发布后 0 包、重复发布不改账。尚待双盘恢复和正式发布。
 
 [分红事件准入候选](reports/2026-12-17-distribution-admission/README.md)：四件证据已纳入日报，七项测试通过；生产、双盘恢复与队列一致性尚待验收。

@@ -1,0 +1,39 @@
+{
+  "checked": "2026-12-17T13:12:17.265757+00:00",
+  "baseline": "3c80583d572a15a9a35953f710d61209b4a9b96a",
+  "separateDevices": true,
+  "results": [
+    {
+      "source": 0,
+      "snapshot": "d1cbca5e6fbd3d1ae8a361d7e56775b123a4fc9d66f394f786de72796e7b9ae6",
+      "created": "2026-12-13T09:45:59.876881+00:00",
+      "storedFiles": 29617,
+      "restored": 90,
+      "bytes": 2686542
+    },
+    {
+      "source": 0,
+      "snapshot": "95ac332b9fc0a15786db25e78237c0fdeac647b3270f9e44b5cfab7fbe467da1",
+      "created": "2026-12-17T09:46:08.354156+00:00",
+      "storedFiles": 32768,
+      "restored": 90,
+      "bytes": 2686542
+    },
+    {
+      "source": 1,
+      "snapshot": "d1cbca5e6fbd3d1ae8a361d7e56775b123a4fc9d66f394f786de72796e7b9ae6",
+      "created": "2026-12-13T09:45:59.876881+00:00",
+      "storedFiles": 29617,
+      "restored": 90,
+      "bytes": 2686542
+    },
+    {
+      "source": 1,
+      "snapshot": "95ac332b9fc0a15786db25e78237c0fdeac647b3270f9e44b5cfab7fbe467da1",
+      "created": "2026-12-17T09:46:08.354156+00:00",
+      "storedFiles": 32768,
+      "restored": 90,
+      "bytes": 2686542
+    }
+  ]
+}

@@ -161,6 +161,11 @@ def inventory(root, *, public_files=None):
     from .workbench_assets import WORKBENCH_MANIFEST, workbench_assets
 
     root = Path(root); names = set(read(root / 'config/archive_inventory.json')['files'])
+    # Live inventories differ across releases. Preserve the event loader itself,
+    # not just the implementation copy embedded in a prepared daily bundle.
+    loader = 'src/etf_research/reviewed_distribution.py'
+    if safe_path(root, loader).is_file() or 'src/etf_research/admission.py' in names:
+        names.add(loader)
     names.update(public_observation_files(root) if public_files is None else public_files)
     names.update(forward_readback_files(root))
     manifest = 'site/' + WORKBENCH_MANIFEST
