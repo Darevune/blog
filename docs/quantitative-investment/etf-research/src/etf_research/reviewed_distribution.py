@@ -3,7 +3,7 @@ from datetime import date, datetime
 from decimal import Decimal
 
 from .accounting import Dividend
-from .publication import inside, read, sha
+from .publication import inside, read, sha, verify_bundle
 
 NOTICE = 'b4a69953eb525a328300da47aebd641fe362150b4d9faa4b5f2cc270436463fd'
 EVENT = Dividend('511010', date(2026, 12, 17), date(2026, 12, 21), date(2026, 12, 22),
@@ -38,3 +38,28 @@ def bind(root, through, now, ids, dividends):
         raise ValueError('Duplicate distribution')
     proof(root)
     return (EVENT,)
+
+
+def published(root):
+    """A prepared or failed daily run cannot clear outstanding review packets."""
+    pointer = inside(root, 'config/active_run.json')
+    if not pointer.is_file():
+        return False
+    active = read(pointer)
+    if not active.get('bundle') or date.fromisoformat(active['as_of']) < EVENT.announcement_date:
+        return False
+    folder = inside(root, active['bundle'])
+    verify_bundle(folder)
+    if sha(folder/'manifest.json') != active['bundle_manifest_sha256']:
+        raise ValueError('Distribution publication manifest changed')
+    ready = read(folder/'ready.json')
+    if dict(ready['pointer'], bundle_manifest_sha256=active['bundle_manifest_sha256']) != active:
+        raise ValueError('Distribution pointer differs from sealed publication')
+    audit = read(folder/'admission.json')
+    if (audit.get('reviewed_distribution') != NOTICE or audit.get('through') != active['as_of']
+            or audit.get('reviewed_notice_ids', []).count(NOTICE) != 1):
+        return False
+    for path in proof(root):
+        if ready['input_sha256'].get(path.relative_to(root.resolve()).as_posix()) != sha(path):
+            raise ValueError('Published distribution inputs differ')
+    return True

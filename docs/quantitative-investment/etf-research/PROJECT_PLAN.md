@@ -1,5 +1,7 @@
 # 项目计划与当前状态
 
+[分红审核队列](reports/2026-12-17-distribution-queue/README.md)：副本准备后 3 包、发布后 0 包、重复发布不改账。尚待双盘恢复和正式发布。
+
 [分红事件准入候选](reports/2026-12-17-distribution-admission/README.md)：四件证据已纳入日报，七项测试通过；生产、双盘恢复与队列一致性尚待验收。
 
 [18 户连续性核查](reports/2026-12-17-shadow-forward/README.md)：三次只读重放一致，558 行对账通过，保留 8 条历史区间外模拟成交；正式发布未完成。

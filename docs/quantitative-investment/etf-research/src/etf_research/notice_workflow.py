@@ -78,6 +78,9 @@ def review_queue(root):
     if (root / DECISION_FILE).is_file():
         reviewed_catalog_proof(root)
         released = REVIEWED_IDS
+    from .reviewed_distribution import NOTICE, published
+    if published(root):
+        released = released | {NOTICE}
     queue = []
     for path in sorted(paths):
         verify_bundle(path.parent); packet = read(path); validate_packet(root, packet)
