@@ -14,6 +14,7 @@ from .data import load_dataset,verify_manifest,RawBar,SYMBOLS
 from .catalog_changes import diff_catalogs,CatalogChanged
 from .exchange_calendar import base_ranges, calendar_at
 from .policy_events import instant
+from .reviewed_distribution import NOTICE, AVAILABLE, bind
 TZ=ZoneInfo('Asia/Shanghai')
 
 def completed_date(timestamp):
@@ -114,6 +115,8 @@ def load_incremental(root,snapshot,*,now=None):
   if changes:
    from .reviewed_catalog import accepted_catalog_changes
    accepted=accepted_catalog_changes(root.parent.parent,changes)
+   if symbol=='511010' and any(c['change_id']==NOTICE for c in changes):
+    accepted.append(NOTICE)
    if len(accepted)!=len(changes):raise CatalogChanged(changes)
    reviewed_ids.extend(accepted)
   catalog_counts[symbol]=len(current)
@@ -138,6 +141,11 @@ def load_incremental(root,snapshot,*,now=None):
  if reviewed_ids:
   audit.update(new_or_changed_notices=len(reviewed_ids),reviewed_notice_ids=sorted(reviewed_ids),
                scope_limit='Exact catalog additions were matched to sealed full-text decisions; unknown changes still block. No event is inferred from a review; all price checks still apply.')
+ events=bind(project,through,now,reviewed_ids,base.dividends)
+ if events:
+  audit.update(reviewed_distribution=NOTICE,evidence_available_utc=AVAILABLE.isoformat(),
+               scope_limit='Explicit reviewed distribution; not proof of payment. Unknown changes block.')
+  base=replace(base,dividends=tuple(base.dividends)+events)
  provenance=dict(base.provenance);provenance.update(end=str(through),session_count=len(base.sessions)+len(added),incremental_admission=audit,incremental_manifest_sha256=hashlib.sha256((folder/'manifest.json').read_bytes()).hexdigest())
  if cfg['format']==2:
   audit['calendar']={'asOf':cfg['calendarAsOf'],'sha256':calendar.digest,'bindings':list(calendar.extensions)}

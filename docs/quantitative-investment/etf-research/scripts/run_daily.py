@@ -17,6 +17,7 @@ from etf_research.first_session_plan import check_execution
 from etf_research.catalog_changes import CatalogChanged
 from etf_research.notice_workflow import write_packet
 from etf_research.reviewed_catalog import reviewed_catalog_proof
+from etf_research.reviewed_distribution import SOURCES, proof
 from audit_official_close import audit as official_audit
 from collect_official_close import collect as collect_official
 from build_risk_report import build as risk_build
@@ -65,6 +66,9 @@ def dependencies(pointer, admission):
     names+=list((ROOT/'data/snapshots').glob('*/manifest.json'))+list((ROOT/'data/reference').glob('*.json'))
     # Include all immutable source bytes, not only a possibly unchanged manifest.
     for manifest in (ROOT/'data/snapshots').glob('*/manifest.json'):
+        if manifest.parent.name in SOURCES:
+            names.extend(proof(ROOT))
+            continue
         names += [inside(manifest.parent,n) for n in read(manifest)]
     names+=list((ROOT/'reports/2026-11-05-long-history').glob('*_daily.csv'))
     names+=[ROOT/'reports/2026-11-05-long-history/results.json',ROOT/'reports/2026-11-06-intent/plan.json',ROOT/'site/style.css']
