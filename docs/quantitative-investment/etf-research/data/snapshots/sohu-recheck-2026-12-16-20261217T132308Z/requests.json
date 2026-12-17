@@ -1,0 +1,62 @@
+[
+  {
+    "name": "sohu_511010",
+    "url": "https://q.stock.sohu.com/hisHq?code=cn_511010&start=20261202&end=20261216&stat=1&order=D&period=d&rt=json",
+    "referer": "https://q.stock.sohu.com/hisHq?code=cn_511010&start=20261202&end=20261216&stat=1&order=D&period=d&rt=json",
+    "requested_at_utc": "2026-12-17T13:23:08.632376+00:00",
+    "status": 503,
+    "effective_url": "https://q.stock.sohu.com/hisHq?code=cn_511010&start=20261202&end=20261216&stat=1&order=D&period=d&rt=json",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 206,
+    "sha256": "1e2ea44c8bb71ad3a3195b4625c66b931827a2eb5e4099533860bf4270f67bcb"
+  },
+  {
+    "name": "sohu_512100",
+    "url": "https://q.stock.sohu.com/hisHq?code=cn_512100&start=20261202&end=20261216&stat=1&order=D&period=d&rt=json",
+    "referer": "https://q.stock.sohu.com/hisHq?code=cn_512100&start=20261202&end=20261216&stat=1&order=D&period=d&rt=json",
+    "requested_at_utc": "2026-12-17T13:23:08.632631+00:00",
+    "status": 503,
+    "effective_url": "https://q.stock.sohu.com/hisHq?code=cn_512100&start=20261202&end=20261216&stat=1&order=D&period=d&rt=json",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 206,
+    "sha256": "1e2ea44c8bb71ad3a3195b4625c66b931827a2eb5e4099533860bf4270f67bcb"
+  },
+  {
+    "name": "sohu_513180",
+    "url": "https://q.stock.sohu.com/hisHq?code=cn_513180&start=20261202&end=20261216&stat=1&order=D&period=d&rt=json",
+    "referer": "https://q.stock.sohu.com/hisHq?code=cn_513180&start=20261202&end=20261216&stat=1&order=D&period=d&rt=json",
+    "requested_at_utc": "2026-12-17T13:23:08.632869+00:00",
+    "status": 200,
+    "effective_url": "https://q.stock.sohu.com/hisHq?code=cn_513180&start=20261202&end=20261216&stat=1&order=D&period=d&rt=json",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 1341,
+    "sha256": "b5a73efd98ff5a6ca47c7927dbcc65c014cc9abca7ba2a219b502f1e5ba1fc4f"
+  },
+  {
+    "name": "sohu_511160",
+    "url": "https://q.stock.sohu.com/hisHq?code=cn_511160&start=20261202&end=20261216&stat=1&order=D&period=d&rt=json",
+    "referer": "https://q.stock.sohu.com/hisHq?code=cn_511160&start=20261202&end=20261216&stat=1&order=D&period=d&rt=json",
+    "requested_at_utc": "2026-12-17T13:23:08.633022+00:00",
+    "status": 503,
+    "effective_url": "https://q.stock.sohu.com/hisHq?code=cn_511160&start=20261202&end=20261216&stat=1&order=D&period=d&rt=json",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 206,
+    "sha256": "1e2ea44c8bb71ad3a3195b4625c66b931827a2eb5e4099533860bf4270f67bcb"
+  },
+  {
+    "name": "sohu_511130",
+    "url": "https://q.stock.sohu.com/hisHq?code=cn_511130&start=20261202&end=20261216&stat=1&order=D&period=d&rt=json",
+    "referer": "https://q.stock.sohu.com/hisHq?code=cn_511130&start=20261202&end=20261216&stat=1&order=D&period=d&rt=json",
+    "requested_at_utc": "2026-12-17T13:23:08.633384+00:00",
+    "status": 503,
+    "effective_url": "https://q.stock.sohu.com/hisHq?code=cn_511130&start=20261202&end=20261216&stat=1&order=D&period=d&rt=json",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 206,
+    "sha256": "1e2ea44c8bb71ad3a3195b4625c66b931827a2eb5e4099533860bf4270f67bcb"
+  }
+]
