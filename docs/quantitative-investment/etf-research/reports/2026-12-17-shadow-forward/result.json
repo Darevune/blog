@@ -1,0 +1,207 @@
+{
+  "shadowOnly": true,
+  "previous": "bdfc33a6d31005a04a058cd57cd1d12a2b71e1dad750ec3dfa9d2d86c0f423f1",
+  "runs": [
+    {
+      "run": "20261217T171002-d197876e",
+      "packet": "47d81ce4a4e130a64662d70c79093e021f789f57bc1415b5af659d77b2256cf2",
+      "official": "a6b4007e6a99f2ab1378cdc1442bfea9de94fd925a99f664a034c9a2dfa7bc49",
+      "compared": {
+        "510300": 63,
+        "511010": 63
+      },
+      "checkpoint": "543233fe3ba9cf78f3ab734ed58e4feeed30a734d2271070a24b9c5428684c9f",
+      "days": 31,
+      "checks": {
+        "portfolios": 18,
+        "daily_rows": 558,
+        "trade_rows": 24,
+        "model_fills_outside_daily_range": [
+          {
+            "run": "bond_hold_base",
+            "day": "2026-11-06",
+            "symbol": "511010",
+            "fill": "141.450"
+          },
+          {
+            "run": "bond_hold_high",
+            "day": "2026-11-06",
+            "symbol": "511010",
+            "fill": "141.521"
+          },
+          {
+            "run": "monthly_20_80_base",
+            "day": "2026-11-06",
+            "symbol": "511010",
+            "fill": "141.450"
+          },
+          {
+            "run": "monthly_20_80_high",
+            "day": "2026-11-06",
+            "symbol": "511010",
+            "fill": "141.521"
+          },
+          {
+            "run": "monthly_50_50_base",
+            "day": "2026-11-06",
+            "symbol": "511010",
+            "fill": "141.450"
+          },
+          {
+            "run": "monthly_50_50_high",
+            "day": "2026-11-06",
+            "symbol": "511010",
+            "fill": "141.521"
+          },
+          {
+            "run": "trend_120_base",
+            "day": "2026-11-06",
+            "symbol": "511010",
+            "fill": "141.450"
+          },
+          {
+            "run": "trend_120_high",
+            "day": "2026-11-06",
+            "symbol": "511010",
+            "fill": "141.521"
+          }
+        ],
+        "scope": "Independent journal arithmetic; not broker fill evidence. Frozen engine validates previous history and dividend availability; this check does not independently verify all dividend entitlements or fee rules."
+      }
+    },
+    {
+      "run": "20261217T171207-2fedc856",
+      "packet": "16a2a8a64e5bbf033ad563011db2ee0efa6e973314e32999c90a38a133884138",
+      "official": "67fa66c4e9a26ddb26c3ee73ca1570e32875e571713c8f37b9cbc63ce5451a3e",
+      "compared": {
+        "510300": 63,
+        "511010": 63
+      },
+      "checkpoint": "543233fe3ba9cf78f3ab734ed58e4feeed30a734d2271070a24b9c5428684c9f",
+      "days": 31,
+      "checks": {
+        "portfolios": 18,
+        "daily_rows": 558,
+        "trade_rows": 24,
+        "model_fills_outside_daily_range": [
+          {
+            "run": "bond_hold_base",
+            "day": "2026-11-06",
+            "symbol": "511010",
+            "fill": "141.450"
+          },
+          {
+            "run": "bond_hold_high",
+            "day": "2026-11-06",
+            "symbol": "511010",
+            "fill": "141.521"
+          },
+          {
+            "run": "monthly_20_80_base",
+            "day": "2026-11-06",
+            "symbol": "511010",
+            "fill": "141.450"
+          },
+          {
+            "run": "monthly_20_80_high",
+            "day": "2026-11-06",
+            "symbol": "511010",
+            "fill": "141.521"
+          },
+          {
+            "run": "monthly_50_50_base",
+            "day": "2026-11-06",
+            "symbol": "511010",
+            "fill": "141.450"
+          },
+          {
+            "run": "monthly_50_50_high",
+            "day": "2026-11-06",
+            "symbol": "511010",
+            "fill": "141.521"
+          },
+          {
+            "run": "trend_120_base",
+            "day": "2026-11-06",
+            "symbol": "511010",
+            "fill": "141.450"
+          },
+          {
+            "run": "trend_120_high",
+            "day": "2026-11-06",
+            "symbol": "511010",
+            "fill": "141.521"
+          }
+        ],
+        "scope": "Independent journal arithmetic; not broker fill evidence. Frozen engine validates previous history and dividend availability; this check does not independently verify all dividend entitlements or fee rules."
+      }
+    },
+    {
+      "run": "20261217T171412-b99d31b9",
+      "packet": "d7b1dadc2be352f7999d53b391fedb64d0541d5e39b4ffab09a08b002c437867",
+      "official": "a3140bd5d6336b1a921e661b696baa3ecedfe0705f2435beb4ec190a0a2c511a",
+      "compared": {
+        "510300": 63,
+        "511010": 63
+      },
+      "checkpoint": "543233fe3ba9cf78f3ab734ed58e4feeed30a734d2271070a24b9c5428684c9f",
+      "days": 31,
+      "checks": {
+        "portfolios": 18,
+        "daily_rows": 558,
+        "trade_rows": 24,
+        "model_fills_outside_daily_range": [
+          {
+            "run": "bond_hold_base",
+            "day": "2026-11-06",
+            "symbol": "511010",
+            "fill": "141.450"
+          },
+          {
+            "run": "bond_hold_high",
+            "day": "2026-11-06",
+            "symbol": "511010",
+            "fill": "141.521"
+          },
+          {
+            "run": "monthly_20_80_base",
+            "day": "2026-11-06",
+            "symbol": "511010",
+            "fill": "141.450"
+          },
+          {
+            "run": "monthly_20_80_high",
+            "day": "2026-11-06",
+            "symbol": "511010",
+            "fill": "141.521"
+          },
+          {
+            "run": "monthly_50_50_base",
+            "day": "2026-11-06",
+            "symbol": "511010",
+            "fill": "141.450"
+          },
+          {
+            "run": "monthly_50_50_high",
+            "day": "2026-11-06",
+            "symbol": "511010",
+            "fill": "141.521"
+          },
+          {
+            "run": "trend_120_base",
+            "day": "2026-11-06",
+            "symbol": "511010",
+            "fill": "141.450"
+          },
+          {
+            "run": "trend_120_high",
+            "day": "2026-11-06",
+            "symbol": "511010",
+            "fill": "141.521"
+          }
+        ],
+        "scope": "Independent journal arithmetic; not broker fill evidence. Frozen engine validates previous history and dividend availability; this check does not independently verify all dividend entitlements or fee rules."
+      }
+    }
+  ]
+}
