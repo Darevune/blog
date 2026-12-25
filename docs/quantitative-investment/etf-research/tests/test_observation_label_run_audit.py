@@ -3,11 +3,12 @@ import json
 from pathlib import Path
 import sys
 import unittest
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT/'scripts'))
 
-from observation_label_run_audit import SERVICE, audit_run, completed_label_slot
+from observation_label_run_audit import SERVICE, audit_run, completed_label_slot, verify_reported_archives
 from etf_research.policy_events import instant
 from seal_observation_labels import TIMER
 
@@ -37,6 +38,20 @@ def evidence(*, attempts=(), unresolved=()):
 
 
 class LabelRunAuditTests(unittest.TestCase):
+    def test_reported_archives_match_at_completion_cutoff(self):
+        root = Path.cwd()
+        store = root/'store'
+        receipt = dict(path=f'reports/research-labels/{ENTRY}/{INVOCATION}', entryDay=ENTRY,
+                       status='evidence_missing')
+        run = dict(managerFinishedAt=CUTOFF, results=[receipt])
+        with patch('observation_label_run_audit.verified_label', return_value=(receipt, {})) as verify:
+            self.assertEqual(verify_reported_archives(root,store,run),1)
+            verify.assert_called_once_with(root,store,root/receipt['path'],observed=instant(CUTOFF))
+        with patch('observation_label_run_audit.verified_label',
+                   return_value=(dict(receipt,status='evidence_complete'), {})):
+            with self.assertRaisesRegex(ValueError,'differs from original result'):
+                verify_reported_archives(root,store,run)
+
     def test_completed_slot_requires_the_original_manager_and_reported_archive_clocks(self):
         activated = SLOT-timedelta(milliseconds=50)
         start = SLOT-timedelta(milliseconds=20)

@@ -5,7 +5,8 @@ from pathlib import Path
 import re
 
 from etf_research.policy_events import TZ, instant
-from seal_observation_labels import SERVICE, verified_label_clock
+from etf_research.publication import inside
+from seal_observation_labels import SERVICE, verified_label, verified_label_clock
 
 
 INVOCATION = re.compile(r'[0-9a-f]{32}')
@@ -92,6 +93,17 @@ def completed_label_slot(journal_entries, day, cutoff):
             raise ValueError('A label receipt disagrees with its original invocation')
         days.add(entry)
     return dict(scheduledAt=slot.isoformat(), managerFinishedAt=job['at'], managerResult=job['result'], **run)
+
+
+def verify_reported_archives(root, store, run):
+    """Read every reported seal back as it existed at manager completion."""
+    cutoff = instant(run['managerFinishedAt'])
+    for expected in run['results']:
+        folder = inside(root, expected['path'])
+        actual, _ = verified_label(root, store, folder, observed=cutoff)
+        if actual != expected:
+            raise ValueError(f"Archived label differs from original result: {expected['entryDay']}")
+    return len(run['results'])
 
 
 def audit_run(batch, journal_entries):
