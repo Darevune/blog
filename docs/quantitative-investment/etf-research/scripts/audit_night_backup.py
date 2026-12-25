@@ -19,10 +19,23 @@ from etf_research.publication import read
 
 def receipt_coverage(public, backup):
     cutoff = instant(public['asOf'])
-    if cutoff > instant(backup['asOf']):
+    backup_cutoff = instant(backup['asOf'])
+    if cutoff > backup_cutoff:
         raise ValueError('The recovered evidence cutoff precedes the public export')
-    expected = {row['receipt']: row for row in public['receipts']}
-    actual = {row['receipt']: row for row in backup['receipts']}
+
+    def index(packet, as_of):
+        rows = {}
+        for row in packet['receipts']:
+            name = row['receipt']
+            if name in rows:
+                raise ValueError('Duplicate receipt in evidence index: ' + name)
+            if instant(row['verifiedAt']) > as_of:
+                raise ValueError('Receipt verified after its evidence cutoff: ' + name)
+            rows[name] = row
+        return rows
+
+    expected = index(public, cutoff)
+    actual = index(backup, backup_cutoff)
     if any(actual.get(name) != row for name, row in expected.items()):
         raise ValueError('The recovered receipt index differs from the public export')
     extra = [actual[name] for name in sorted(actual.keys() - expected.keys())]

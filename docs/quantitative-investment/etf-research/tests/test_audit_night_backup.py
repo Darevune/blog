@@ -34,3 +34,23 @@ class NightBackupReceiptTests(unittest.TestCase):
 
         with self.assertRaisesRegex(ValueError, 'receipt index differs'):
             receipt_coverage(public, backup)
+
+    def test_duplicate_receipt_is_rejected_in_either_index(self):
+        cutoff = '2026-12-25T22:20:00+08:00'
+        row = dict(receipt='policy-review/receipt.json', verifiedAt=cutoff, archive=None)
+        single = dict(asOf=cutoff, receipts=[row])
+        duplicate = dict(asOf=cutoff, receipts=[row, dict(row)])
+        for public, backup in ((single, duplicate), (duplicate, single)):
+            with self.subTest(public=public):
+                with self.assertRaisesRegex(ValueError, 'Duplicate receipt'):
+                    receipt_coverage(public, backup)
+
+    def test_receipt_after_its_own_cutoff_is_not_a_late_arrival(self):
+        cutoff = '2026-12-25T22:20:00+08:00'
+        row = dict(receipt='late-review', verifiedAt='2026-12-25T22:20:01+08:00', archive=None)
+        empty = dict(asOf=cutoff, receipts=[])
+        future = dict(asOf=cutoff, receipts=[row])
+        for public, backup in ((empty, future), (future, empty)):
+            with self.subTest(public=public):
+                with self.assertRaisesRegex(ValueError, 'after its evidence cutoff'):
+                    receipt_coverage(public, backup)
