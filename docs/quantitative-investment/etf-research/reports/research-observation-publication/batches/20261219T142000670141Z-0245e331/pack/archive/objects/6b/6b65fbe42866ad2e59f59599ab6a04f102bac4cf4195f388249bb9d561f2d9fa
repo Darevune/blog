@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "checkedAt": "2026-12-19T00:05:01.042614+00:00",
+  "status": "waiting_for_both_exchanges",
+  "sources": {
+    "sse": {
+      "url": "https://www.sse.com.cn/disclosure/dealinstruc/closed/list/",
+      "receivedAt": "2026-12-19T00:05:00.810978+00:00",
+      "httpStatus": 200,
+      "sha256": "a52a694ab1df016684d20e9a9234cb1cf5a20030b8c1dc7f07dc02c7b57468f7",
+      "status": "not_listed",
+      "candidates": []
+    },
+    "szse": {
+      "url": "https://www.szse.cn/api/search/content",
+      "receivedAt": "2026-12-19T00:05:01.033234+00:00",
+      "httpStatus": 200,
+      "sha256": "f5abb12ea220c4226853409dc38b6ee9f335d8a77ae2e168095273e562b0d457",
+      "status": "not_listed",
+      "candidates": []
+    }
+  },
+  "annualManifestSha256": null
+}

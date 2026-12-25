@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-19T14:20:00.670141+00:00",
+  "after": "2026-12-18T14:20:00.677502+00:00",
+  "receipts": [
+    {
+      "receipt": "reports/research-calendar-watch/2027/20261219T000500Z-bac0dc9a/receipt.json",
+      "kind": "calendar-watch",
+      "sha256": "d13c1485458fb3fec7c653ab237d2cefe3667a3318c3e7122f98a00289a2bcce",
+      "verifiedAt": "2026-12-19T00:05:01.120796+00:00",
+      "archive": "7b02b76684af803e595f1b8cb3bb79055494bc1a953d3f6d3d24d8cfb16119f0"
+    },
+    {
+      "receipt": "reports/research-calendar-watch/2027/20261219T133500Z-098b8913/receipt.json",
+      "kind": "calendar-watch",
+      "sha256": "b06059ecfe1d9a4340194a09b5710c6b30fc6dc04722fc1715bb027c57982b70",
+      "verifiedAt": "2026-12-19T13:35:01.130560+00:00",
+      "archive": "f58dcf68365d9e96fcd0a03978f6f68f2a38e908ca8f5b5fdefe5b75a11ab27b"
+    },
+    {
+      "receipt": "reports/research-evaluation/2026-12-19/71812d092ca8472ea70d5a1d7df215cf/receipt.json",
+      "kind": "evaluation",
+      "sha256": "e87c35e1d30dc198822833213f093b716c9190f74fff7432d1d94c5057c52a47",
+      "verifiedAt": "2026-12-19T12:45:01.123115+00:00",
+      "archive": "ff104c4a97d0c80b26993b654e38e94c2f0b15200ba04d4e33c2c9119625967a"
+    },
+    {
+      "receipt": "reports/research-labels/2026-12-11/b8e139cd73cf4e0081d4ee8162db943e/receipt.json",
+      "kind": "labels",
+      "sha256": "e9d9f419f1687b777343c30719efa5c47812e30e13329ab0d8679cd05603ccbb",
+      "verifiedAt": "2026-12-19T12:15:09.056083+00:00",
+      "archive": "9b82ea5375e4b4f12ef4c9701869ebf130e9e3a8fb1539230e83e6acab69f985"
+    },
+    {
+      "receipt": "reports/research-labels/2026-12-14/b8e139cd73cf4e0081d4ee8162db943e/receipt.json",
+      "kind": "labels",
+      "sha256": "41c2dd5704c938e0dc33c1b9a9e54d3bdbcb3a657c841d661f7196f35e0cd514",
+      "verifiedAt": "2026-12-19T12:15:05.337187+00:00",
+      "archive": "e56819250b39fad601d31670203a18d4d962be32f0ae815c2692ad82d0ed4f92"
+    },
+    {
+      "receipt": "reports/research-observation/archives/2026-12-18/20261219T002501Z-f3588376.json",
+      "kind": "observation",
+      "sha256": "35a49953d6fcde9b9d970e9b5a65cc8cf18b0391b2ac0fad87162da9a2edc403",
+      "verifiedAt": "2026-12-19T00:25:05.126787+00:00",
+      "archive": "fcb8cdd5f52bcbde5f9ef7da15e4344d6287bf7c8c76b38f236c8e95215bd25e"
+    },
+    {
+      "receipt": "reports/research-observation/archives/2026-12-18/20261219T114001Z-6d55dde1.json",
+      "kind": "observation",
+      "sha256": "0738e6664836718253219a17b38b119f7461f26a31f56ac6cd4a13774fc00fb6",
+      "verifiedAt": "2026-12-19T11:40:05.082289+00:00",
+      "archive": "c888617234449b5a7f04990f6d648cfac24e191ba922516fe4f868b923a673f5"
+    }
+  ]
+}

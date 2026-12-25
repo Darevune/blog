@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-12-19T12:45:01.096865+00:00",
+  "files": {
+    "PROTOCOL_OBSERVATION_V1.md": {
+      "sha256": "4ba1c8416a51e8b769d336dc86e4f42c034e52b7da744cde0001a319eefcc045",
+      "bytes": 7524
+    },
+    "config/research_observation.json": {
+      "sha256": "c1784343ca447dff3e482656924d5bf8329e40d483b14d4709ec09a9182b8f6d",
+      "bytes": 100
+    },
+    "data/snapshots/2026-11-04-calendar-08/calendar.json": {
+      "sha256": "950a3bfe2bab7ad484abc03aa27207bc70a49a4a144f495899cf1bd2aa10c8c6",
+      "bytes": 42763
+    },
+    "deploy/etf-research-evaluation.service": {
+      "sha256": "19afb955fa30101d08872cb0d07294b74a77c4614a79094719110f80b3e40f28",
+      "bytes": 445
+    },
+    "deploy/etf-research-evaluation.timer": {
+      "sha256": "984ad20d63e6a17e644f618ef9345cbf3dbef90314173518f72822caa993fafa",
+      "bytes": 229
+    },
+    "reports/research-evaluation/2026-12-19/71812d092ca8472ea70d5a1d7df215cf/records/evaluation.json": {
+      "sha256": "a27423951c959d3ed4e96ab535be75675c68daea2b7111f785581caf74c8ca33",
+      "bytes": 7488
+    },
+    "reports/research-evaluation/2026-12-19/71812d092ca8472ea70d5a1d7df215cf/records/manifest.json": {
+      "sha256": "f3148cd592432dfbcae22db90e67c2bf23b415eac520865576ca403291e3137e",
+      "bytes": 92
+    },
+    "scripts/observation_archive.py": {
+      "sha256": "37f331b7f1460a941c67be8204644ce64e155714bdefece9e20a2cef6c1a409d",
+      "bytes": 8130
+    },
+    "scripts/observation_decision_status.py": {
+      "sha256": "3dfe46e5d2049642b12934b6f8476a957acc310463c3d5b830c2e322454d7e31",
+      "bytes": 4596
+    },
+    "scripts/observation_forecast_status.py": {
+      "sha256": "8c50bf9ecd1ff276ca316e42df01f60af5441743ca22a6734f93ce85cb433660",
+      "bytes": 7355
+    },
+    "scripts/observation_label_status.py": {
+      "sha256": "3d57dfe9d6142c2f9696a18b9800c5ef9089d2c6ab78850db10d366f4888132c",
+      "bytes": 3368
+    },
+    "scripts/observation_labels.py": {
+      "sha256": "8375257d1d7ccef420d5387413872cfee8af1ff016e642b39dfe6860bc464d44",
+      "bytes": 10554
+    },
+    "scripts/observation_out_of_sample.py": {
+      "sha256": "3256c29bac4808449db6a38bb3b25c279609ff0b3d899857cbf237f188bccba0",
+      "bytes": 20390
+    },
+    "scripts/observation_status.py": {
+      "sha256": "fa583a1ef1169426838d0246e56bd2288341728e231a35e8f7072ba0e351f5c9",
+      "bytes": 18154
+    },
+    "scripts/review_policy_observations.py": {
+      "sha256": "f2632fc4450d1f36b392f04166f2c7318e5f0448f44f1a7f3b0639c10685b73e",
+      "bytes": 13650
+    },
+    "scripts/run_research_observation.py": {
+      "sha256": "8af150e70c204d356d84afd7c22fc62ca15a47ba36a02009860352b90e53fa07",
+      "bytes": 15153
+    },
+    "scripts/seal_observation_evaluation.py": {
+      "sha256": "38f24f36fdc32eee21995d353d82651dd9ce9f3ab6bea012aecdc68f4ee26d97",
+      "bytes": 5215
+    },
+    "scripts/seal_observation_forecasts.py": {
+      "sha256": "e6a60cc3362fff8c5f36bbe5b6876cd0e943e0c193eae143c3b55cca378deab2",
+      "bytes": 14261
+    },
+    "scripts/seal_observation_labels.py": {
+      "sha256": "5ca58a938cd8002fab2bc488fdd8068b89ef651c07509192e21460ec35a82c86",
+      "bytes": 11754
+    },
+    "scripts/train_observation_models.py": {
+      "sha256": "69d1e75d2d15a2afe943a7e405f900023b5bf0a6958cee6c08939555c6bc3b4d",
+      "bytes": 14437
+    },
+    "src/etf_research/evidence_archive.py": {
+      "sha256": "3ff5dc514014388b85be831c12a4437d99c5edba4af439c407caef02c025ae93",
+      "bytes": 20038
+    },
+    "src/etf_research/exchange_calendar.py": {
+      "sha256": "92f3111f6f7ddaf59e6eeec4b8daca4f16b142306228f087ef99339ce4ef1c4e",
+      "bytes": 9213
+    },
+    "src/etf_research/observation_experiment.py": {
+      "sha256": "7bc47907d78ed9700691f7f4334803993d2740856793ae185abc773210d951f7",
+      "bytes": 17069
+    },
+    "src/etf_research/policy_events.py": {
+      "sha256": "24536a500bdf5162300e14c145fe39f5760c11d094c12195aa2e46b184c9d283",
+      "bytes": 8792
+    }
+  },
+  "new_objects": 2,
+  "new_bytes": 7580,
+  "restores_only_to_new_directory": true
+}
