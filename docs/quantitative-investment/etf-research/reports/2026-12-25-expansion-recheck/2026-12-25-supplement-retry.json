@@ -1,0 +1,163 @@
+{
+  "day": "2026-12-25",
+  "verifiedAt": "2026-12-25T09:34:21.991225+00:00",
+  "closeReceipt": "etf-expansion-2026-12-25-close-20261225T093000Z-532ab13e",
+  "scheduledClose": {
+    "day": "2026-12-25",
+    "scheduled": true,
+    "readyAt": "2026-12-25T09:30:03.828573+00:00",
+    "sourceRequests": 76,
+    "sourceRetries": 28,
+    "funds": 12,
+    "priceAgreement": 8,
+    "volumeAgreement": 12,
+    "verifiedCatalogs": 12,
+    "completeFundCount": 8,
+    "receiptManifestSha256": "5d759203dcace0dcc096e2241f62d8d6f94429861fe64eafa4a558af6f1ec827",
+    "researchAdmission": false,
+    "closePlanVersion": 2,
+    "additionalSohuRequests": [
+      "sohu_511010_20260101",
+      "sohu_512100_20260928",
+      "sohu_513180_20261130",
+      "sohu_511160_20231225"
+    ]
+  },
+  "supplementalSeals": {
+    "sohu-review3-20261225T093211Z": "adf043550530644c59692625bb3c1ac1efd98341fbb59f9fa9b75969bb22351a",
+    "sohu-review3-retry-511010-20261225T093409Z": "707102a822d625ad09183e1c033cad5172739282dbb53670bf3e34d6a3583b01",
+    "sohu-review3-retry-512100-20261225T093413Z": "10ad52f26958fc9df42078186346b82f53a159de45466a8e02b0cc2b9eba5f16",
+    "sohu-review3-retry-518880-20261225T093417Z": "72fc9a50590a525cb6b5b56f67c80ef830d788d420231cc82c08986ccadcc3b8"
+  },
+  "funds": {
+    "511010": {
+      "state": "matched",
+      "officialVolumeAndAmount": {
+        "status": "confirmed",
+        "shares": 19982600,
+        "tradedAmountCny": "2811645429"
+      },
+      "attempts": [
+        {
+          "requestTime": "2026-12-25T09:32:11.538799+00:00",
+          "url": "https://q.stock.sohu.com/hisHq?code=cn_511010&start=20261211&end=20261225&stat=1&order=D&period=d&rt=json",
+          "httpStatus": 503,
+          "responseSha256": "1e2ea44c8bb71ad3a3195b4625c66b931827a2eb5e4099533860bf4270f67bcb",
+          "snapshot": "sohu-review3-20261225T093211Z",
+          "includesTargetDay": false,
+          "matchesOriginalOfficialAndSina": null
+        },
+        {
+          "requestTime": "2026-12-25T09:34:09.596620+00:00",
+          "url": "https://q.stock.sohu.com/hisHq?code=cn_511010&start=20261211&end=20261225&stat=1&order=D&period=d&rt=json",
+          "httpStatus": 200,
+          "responseSha256": "b5080c48981da9a47b2e882ddb7e31a7d30046a4849ed1d88fa07c30ec75805d",
+          "snapshot": "sohu-review3-retry-511010-20261225T093409Z",
+          "includesTargetDay": true,
+          "matchesOriginalOfficialAndSina": true
+        }
+      ],
+      "officialAndSinaOhlcCny": [
+        "140.7270",
+        "140.7470",
+        "140.6800",
+        "140.7000"
+      ]
+    },
+    "512100": {
+      "state": "matched",
+      "officialVolumeAndAmount": {
+        "status": "confirmed",
+        "shares": 998946928,
+        "tradedAmountCny": "2441018285"
+      },
+      "attempts": [
+        {
+          "requestTime": "2026-12-25T09:32:11.539104+00:00",
+          "url": "https://q.stock.sohu.com/hisHq?code=cn_512100&start=20261211&end=20261225&stat=1&order=D&period=d&rt=json",
+          "httpStatus": 503,
+          "responseSha256": "1e2ea44c8bb71ad3a3195b4625c66b931827a2eb5e4099533860bf4270f67bcb",
+          "snapshot": "sohu-review3-20261225T093211Z",
+          "includesTargetDay": false,
+          "matchesOriginalOfficialAndSina": null
+        },
+        {
+          "requestTime": "2026-12-25T09:34:13.790870+00:00",
+          "url": "https://q.stock.sohu.com/hisHq?code=cn_512100&start=20261211&end=20261225&stat=1&order=D&period=d&rt=json",
+          "httpStatus": 200,
+          "responseSha256": "914c8b1bd24ceace87b79858665521fa29d8f1a1935fc96270dda76009b77106",
+          "snapshot": "sohu-review3-retry-512100-20261225T093413Z",
+          "includesTargetDay": true,
+          "matchesOriginalOfficialAndSina": true
+        }
+      ],
+      "officialAndSinaOhlcCny": [
+        "2.4730",
+        "2.4910",
+        "2.4150",
+        "2.4220"
+      ]
+    },
+    "513180": {
+      "state": "matched",
+      "officialVolumeAndAmount": {
+        "status": "confirmed",
+        "shares": 1556764237,
+        "tradedAmountCny": "702371939"
+      },
+      "attempts": [
+        {
+          "requestTime": "2026-12-25T09:32:11.539433+00:00",
+          "url": "https://q.stock.sohu.com/hisHq?code=cn_513180&start=20261211&end=20261225&stat=1&order=D&period=d&rt=json",
+          "httpStatus": 200,
+          "responseSha256": "e58209bc047b9d78ad6862c144fa92b47462d77090bccc3163b3cd9fe795af1f",
+          "snapshot": "sohu-review3-20261225T093211Z",
+          "includesTargetDay": true,
+          "matchesOriginalOfficialAndSina": true
+        }
+      ],
+      "officialAndSinaOhlcCny": [
+        "0.4510",
+        "0.4530",
+        "0.4490",
+        "0.4500"
+      ]
+    },
+    "518880": {
+      "state": "matched",
+      "officialVolumeAndAmount": {
+        "status": "confirmed",
+        "shares": 183523600,
+        "tradedAmountCny": "1361245071"
+      },
+      "attempts": [
+        {
+          "requestTime": "2026-12-25T09:32:11.539768+00:00",
+          "url": "https://q.stock.sohu.com/hisHq?code=cn_518880&start=20261211&end=20261225&stat=1&order=D&period=d&rt=json",
+          "httpStatus": 503,
+          "responseSha256": "1e2ea44c8bb71ad3a3195b4625c66b931827a2eb5e4099533860bf4270f67bcb",
+          "snapshot": "sohu-review3-20261225T093211Z",
+          "includesTargetDay": false,
+          "matchesOriginalOfficialAndSina": null
+        },
+        {
+          "requestTime": "2026-12-25T09:34:17.854095+00:00",
+          "url": "https://q.stock.sohu.com/hisHq?code=cn_518880&start=20261211&end=20261225&stat=1&order=D&period=d&rt=json",
+          "httpStatus": 200,
+          "responseSha256": "eefc7b17fb62c0350fb71ee916b138e017a76717adc167600d203e1759b13e6b",
+          "snapshot": "sohu-review3-retry-518880-20261225T093417Z",
+          "includesTargetDay": true,
+          "matchesOriginalOfficialAndSina": true
+        }
+      ],
+      "officialAndSinaOhlcCny": [
+        "7.4400",
+        "7.4410",
+        "7.3910",
+        "7.4070"
+      ]
+    }
+  },
+  "researchAdmission": false,
+  "crossReceiptMatches": 4
+}
