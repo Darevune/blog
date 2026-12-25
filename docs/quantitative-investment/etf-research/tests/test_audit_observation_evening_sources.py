@@ -18,6 +18,12 @@ class EveningSourceTests(unittest.TestCase):
         self.assertEqual(audit.value_change('12.50','12.5')['state'],'unchanged')
         self.assertEqual(audit.value_change('12.50','12.01')['state'],'value_changed')
 
+    def test_nonfinite_value_cannot_be_reported_as_verified_change(self):
+        for before, after in ((None, 'NaN'), ('Infinity', None), ('1', '-Infinity'), ('NaN', 'NaN')):
+            with self.subTest(before=before, after=after):
+                with self.assertRaisesRegex(ValueError, 'finite values'):
+                    audit.value_change(before, after)
+
     def test_policy_capture_changes_keep_both_timestamps_for_same_bytes(self):
         before = {'same':dict(responseSha256='x',receivedAt='first'),
                   'changed':dict(responseSha256='a',receivedAt='first'),

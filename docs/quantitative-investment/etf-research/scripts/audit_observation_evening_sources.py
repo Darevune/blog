@@ -24,6 +24,9 @@ def requests(folder):
 
 
 def value_change(before, after):
+    values = [Decimal(value) for value in (before, after) if value is not None]
+    if any(not value.is_finite() for value in values):
+        raise ValueError('Verified source comparisons require finite values')
     if before is None and after is None:
         state = 'unknown_both'
     elif before is None:
@@ -31,7 +34,7 @@ def value_change(before, after):
     elif after is None:
         state = 'no_verified_value_in_evening_capture'
     else:
-        state = 'unchanged' if Decimal(before)==Decimal(after) else 'value_changed'
+        state = 'unchanged' if values[0]==values[1] else 'value_changed'
     return dict(before=before, after=after, state=state)
 
 
