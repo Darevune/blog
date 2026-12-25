@@ -19,7 +19,7 @@ from etf_research.policy_events import instant
 from etf_research.publication import create, read, sha
 
 PREFIX = 'docs/quantitative-investment/etf-research/'
-GITHUB = 'weiaijie/blog'
+GITHUB = 'Darevune/blog'
 COMMIT = re.compile(r'[0-9a-f]{40}')
 CHECKSUM = re.compile(r'[0-9a-f]{64}')
 BRANCH_REF = 'refs/heads/redesign-pc'
@@ -130,8 +130,9 @@ def fetch_public_tip(root, remote):
         return subprocess.check_output(['git', *arguments],cwd=root)
 
     url = git('remote','get-url','--',remote).decode('utf-8').strip()
-    if url not in (f'https://github.com/{GITHUB}.git',f'https://github.com/{GITHUB}',
-                   f'git@github.com:{GITHUB}.git',f'ssh://git@github.com/{GITHUB}.git'):
+    repository = GITHUB.lower()
+    if url.lower() not in (f'https://github.com/{repository}.git',f'https://github.com/{repository}',
+                           f'git@github.com:{repository}.git',f'ssh://git@github.com/{repository}.git'):
         raise ValueError('Read-back remote must resolve to the configured public GitHub repository')
     git('fetch','--no-tags','--no-recurse-submodules','--',remote,BRANCH_REF)
     return git('rev-parse','--verify','FETCH_HEAD').decode('ascii').strip()
