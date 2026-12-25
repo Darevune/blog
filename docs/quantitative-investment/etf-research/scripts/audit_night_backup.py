@@ -12,9 +12,10 @@ from audit_observation_repository import audit
 from backup_independent_observations import recover
 from observation_label_run_audit import read_journal
 from observation_public_readback import public_readback_selection
+from pack_observation_evidence import review_files
 from etf_research.evidence_archive import safe_path
 from etf_research.policy_events import TZ, instant
-from etf_research.publication import read
+from etf_research.publication import read, sha
 
 
 def receipt_coverage(public, backup):
@@ -54,6 +55,21 @@ def recovered_source_states(ledger, index):
     return dict(observationPhases=dict(sorted(observations.items())), labelStatuses=dict(sorted(labels.items())))
 
 
+def verify_night_reviews(source, exported, backed_up, names):
+    """Verify the original and both copies, including the sealed review body."""
+    result = {}
+    for name in names:
+        if name in result:
+            raise ValueError('Duplicate requested policy review: ' + name)
+        files = [name, *review_files(source, name)]
+        for copy in (exported, backed_up):
+            if review_files(copy, name) != files[1:] or any(
+                    sha(safe_path(source, path)) != sha(safe_path(copy, path)) for path in files):
+                raise ValueError('Night policy review bytes differ: ' + name)
+        result[name] = sha(safe_path(source, files[1]))
+    return result
+
+
 def reconcile(project, store, observed, export_journal, backup_journal, *, manifest=None):
     readback, catalog = public_readback_selection(project, observed)
     if catalog is None or not catalog['batches']:
@@ -79,12 +95,16 @@ def reconcile(project, store, observed, export_journal, backup_journal, *, manif
         files = dict(ledger=matching_files(public/'ledger',backup/'ledger'),
                      archive=matching_files(public/'pack/archive',backup/'live-pack/archive'))
         sources = recovered_source_states(backup/'ledger', backup_index)
+        reviews = verify_night_reviews(public/'ledger', public/'pack/receipts', backup/'ledger',
+                                       (row['receipt'] for row in public_index['receipts']
+                                        if row['kind'] == 'policy_review'))
     return dict(schemaVersion=1, status='night_export_missing_ready_receipts' if coverage['readyButAbsentFromExport'] else 'verified',
                 asOf=observed.isoformat(), publication=readback, batchId=published['batchId'],
                 scheduledExportAt=jobs['activatedAt'], backupInvocation=jobs['backup']['invocationId'],
                 backupFinishedAt=jobs['backup']['finishedAt'],
                 publishedThrough=published_chain['publishedThrough'], recovered=recovered,
-                matchedPublicFiles=files, receiptCoverage=coverage, sourceStates=sources)
+                 matchedPublicFiles=files, receiptCoverage=coverage, sourceStates=sources,
+                 matchedPolicyReviewManifests=reviews)
 
 
 def main():

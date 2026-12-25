@@ -1,15 +1,34 @@
 from datetime import timedelta
 from pathlib import Path
+from tempfile import TemporaryDirectory
 import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'scripts'))
 
-from audit_night_backup import receipt_coverage
+from audit_night_backup import receipt_coverage, verify_night_reviews
 from etf_research.policy_events import instant
+from etf_research.publication import create, sha
 
 
 class NightBackupReceiptTests(unittest.TestCase):
+    def test_review_rejects_a_different_but_internally_consistent_copy(self):
+        name = 'reports/research-policy-reviews/example/receipt.json'
+        with TemporaryDirectory() as scratch:
+            roots = [Path(scratch)/key for key in ('source', 'export', 'backup', 'different')]
+            for index, root in enumerate(roots):
+                records = (root/name).parent/'records'
+                records.mkdir(parents=True)
+                create(records/'review.json', dict(review='changed' if index == 3 else 'original'))
+                create(records/'manifest.json', {'review.json': sha(records/'review.json')})
+                create(root/name, dict(manifestSha256=sha(records/'manifest.json')))
+            digest = sha((roots[0]/name).parent/'records/manifest.json')
+            self.assertEqual(verify_night_reviews(*roots[:3], [name]), {name:digest})
+            with self.assertRaisesRegex(ValueError, 'bytes differ'):
+                verify_night_reviews(*roots[:2], roots[3], [name])
+            with self.assertRaisesRegex(ValueError, 'Duplicate requested'):
+                verify_night_reviews(*roots[:3], [name,name])
+
     def test_missing_at_cutoff_is_distinct_from_arriving_later(self):
         cutoff = instant('2026-12-09T22:20:00+08:00')
         before = cutoff - timedelta(microseconds=1)
