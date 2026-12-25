@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 1,
+  "invocation": "e4e391b9753a4ea897efa928e77228cc",
+  "timer": "etf-research-label.timer",
+  "computedAt": "2026-12-15T12:15:04.967932+00:00",
+  "codeSha256": {
+    "src/etf_research/exchange_calendar.py": "92f3111f6f7ddaf59e6eeec4b8daca4f16b142306228f087ef99339ce4ef1c4e",
+    "PROTOCOL_OBSERVATION_V1.md": "4ba1c8416a51e8b769d336dc86e4f42c034e52b7da744cde0001a319eefcc045",
+    "scripts/seal_observation_labels.py": "5ca58a938cd8002fab2bc488fdd8068b89ef651c07509192e21460ec35a82c86",
+    "scripts/observation_labels.py": "8375257d1d7ccef420d5387413872cfee8af1ff016e642b39dfe6860bc464d44",
+    "scripts/observe_opening_quotes.py": "3fdc86a4cf95691837e1f125e2055198f7233c7cc95373cf98b5a4bc72062e74",
+    "scripts/observation_price_inputs.py": "654c986464d211e505373032cced7865aefa1f4f91ddb88d8ecca076e3338e3b",
+    "scripts/observation_decision_status.py": "3dfe46e5d2049642b12934b6f8476a957acc310463c3d5b830c2e322454d7e31",
+    "deploy/etf-research-label.timer": "e80535a309adb9d03639e2442a0202fd0a2dea5059a1194d62414526d4e01cd1",
+    "deploy/etf-research-label.service": "ad73b25d4f6e82b2440d0aace0d32220431b836e67ae2f399eadfc14d8a22b19",
+    "scripts/audit_official_close.py": "0ee9ace7f66ca857b1a565c1f63bfd2721aed9139c8a2440884e1e61e13114d0",
+    "src/etf_research/observation_experiment.py": "7bc47907d78ed9700691f7f4334803993d2740856793ae185abc773210d951f7",
+    "src/etf_research/observation_decision_receipt.py": "19443023ec84010c36ac6a043cc58c83388c6b4b50fb960d94ea46d542ae688a",
+    "src/etf_research/admission.py": "0dc99f829b890ee3f07e9017646e20b047a9014df7c15f7a52dbe3d666364c81",
+    "src/etf_research/data.py": "53ce725951c7ffecde8384eb838879c23b5110ddd41730519cf6eb3dddf7998c",
+    "src/etf_research/official_history.py": "7e77f15c444b648819d58f63a89d66100c4afeb2cb21e1997be0404c13afd14f",
+    "src/etf_research/accounting.py": "fb84f2a01632529287a5c24c26f3ee40f124d4717bfb902c83551036b546ad56",
+    "src/etf_research/baselines.py": "6670f22463069640b23c1f72b3dcc0f531160781e2bc73cc61ce9cd7d24e3f5b",
+    "src/etf_research/forward_timer.py": "0927132b46aca370dc2999babbd270d537295513807bf3dabcf0289c0949fbb4",
+    "src/etf_research/observation_slots.py": "b449b53ed4fabede060f42350389b271593d40b01035eedd564ec9a41aaeef04",
+    "src/etf_research/policy_events.py": "24536a500bdf5162300e14c145fe39f5760c11d094c12195aa2e46b184c9d283",
+    "data/snapshots/2026-11-04-calendar-08/calendar.json": "950a3bfe2bab7ad484abc03aa27207bc70a49a4a144f495899cf1bd2aa10c8c6"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "mode": "scheduled_candidate",
+    "entryDay": "2026-12-09",
+    "anchorDay": "2026-12-08",
+    "sessions": [
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
+    ],
+    "lastSession": "2026-12-15",
+    "observedAt": "2026-12-15T12:15:01.029930+00:00",
+    "notBefore": "2026-12-15T16:00:00+08:00",
+    "decision": {
+      "path": "reports/research-decisions/2026-12-09/b9ba56df26b843069d52491977fbac77",
+      "archiveSha256": "734aed3615aa0a09d6acc16d71a0a3d45d8765b0b4084f81ae59aef135b23f59",
+      "receiptSha256": "fe633486792ddd831580e9542d10afe8343dbe51b5cf90a8ecc8840037d950a7",
+      "availableVariants": {
+        "baseline": true,
+        "policy": true,
+        "etf": true,
+        "margin": true,
+        "combined": true
+      }
+    },
+    "prices": {
+      "2026-12-08": {
+        "readyAt": "2026-12-08T09:10:16.084589+00:00",
+        "evidence": [
+          {
+            "root": "prices",
+            "path": "reports/operations/20261208T091000Z-da54dd0c/manifest.json",
+            "sha256": "e34cc1a1736a3e04506e0122a0ea2225894f17e74be87bbd2c90bd75d9d75605"
+          },
+          {
+            "root": "prices",
+            "path": "reports/daily/20261208T171001-df281ad4/manifest.json",
+            "sha256": "a63c8ae636e819db4af96fcdfd27d8e2301ea7d77d6d2b86cc6b4bd7e415c47a"
+          },
+          {
+            "root": "prices",
+            "path": "data/snapshots/20261208T171001-df281ad4-prices/manifest.json",
+            "sha256": "cbd5ba48d6471f8fa5d127f97af2b907d4695e907b66fa3b65f9c88d73a76fd7"
+          },
+          {
+            "root": "prices",
+            "path": "data/snapshots/20261208T171001-df281ad4-official/manifest.json",
+            "sha256": "905debfdaee06c7aa3c9ae132fc0cd62c716cc59f31ac23e7907ecde7734999d"
+          }
+        ]
+      },
+      "2026-12-09": {
+        "readyAt": "2026-12-09T09:10:15.281450+00:00",
+        "evidence": [
+          {
+            "root": "prices",
+            "path": "reports/operations/20261209T091000Z-80e3068f/manifest.json",
+            "sha256": "87a55618ac42b593b5c5bb8ed554f51aae40720265a0777238dc038f4f8b9c6b"
+          },
+          {
+            "root": "prices",
+            "path": "reports/daily/20261209T171001-8d8457e7/manifest.json",
+            "sha256": "32eac1579716ca32f5d315301e4ac50bd5e537ab8dfa69127e5351ca860fd727"
+          },
+          {
+            "root": "prices",
+            "path": "data/snapshots/20261209T171001-8d8457e7-prices/manifest.json",
+            "sha256": "312cd8b7e835f6cc115ee2d1a20829c0e0cd416545600202872d60afd87202be"
+          },
+          {
+            "root": "prices",
+            "path": "data/snapshots/20261209T171001-8d8457e7-official/manifest.json",
+            "sha256": "be4e2e6fbea161f50f1c73252ea65aeae838625a49b8d50e26b3845b34c21ec0"
+          }
+        ]
+      },
+      "2026-12-10": {
+        "readyAt": "2026-12-10T09:10:18.094873+00:00",
+        "evidence": [
+          {
+            "root": "prices",
+            "path": "reports/operations/20261210T091000Z-6d9f11b0/manifest.json",
+            "sha256": "59d70590c479d54667e5c152bc039a1152712834cedf0f4aafa893d60efb1ebe"
+          },
+          {
+            "root": "prices",
+            "path": "reports/daily/20261210T171001-45ec3e86/manifest.json",
+            "sha256": "37ab2ba390d47db8d2ff1333769a8302440ca0cd7985fd6d2c4e7ba32303e208"
+          },
+          {
+            "root": "prices",
+            "path": "data/snapshots/20261210T171001-45ec3e86-prices/manifest.json",
+            "sha256": "4cb40d04991452ed7e92738169f338b2a095c72923473f5e12e08172062b1f74"
+          },
+          {
+            "root": "prices",
+            "path": "data/snapshots/20261210T171001-45ec3e86-official/manifest.json",
+            "sha256": "9d1f4130bc6532baa4815c1e99908be1a3b5b8348d9ea839524b080516129e42"
+          }
+        ]
+      },
+      "2026-12-11": {
+        "readyAt": "2026-12-11T09:10:16.901205+00:00",
+        "evidence": [
+          {
+            "root": "prices",
+            "path": "reports/operations/20261211T091000Z-fb21b046/manifest.json",
+            "sha256": "54cdd77f16f6f560c50a0a007215fdd699af5e8ed7f1c72562604678786ab3c5"
+          },
+          {
+            "root": "prices",
+            "path": "reports/daily/20261211T171001-0fafe10f/manifest.json",
+            "sha256": "1501b8d783487e2531f53d44062b549195cfa9ab6036cce297957694bd9e054d"
+          },
+          {
+            "root": "prices",
+            "path": "data/snapshots/20261211T171001-0fafe10f-prices/manifest.json",
+            "sha256": "ac2cf434089d6925f7910abe10e32e767587f0f8c3c3882798e14e642f68dfba"
+          },
+          {
+            "root": "prices",
+            "path": "data/snapshots/20261211T171001-0fafe10f-official/manifest.json",
+            "sha256": "6fdea1aaeca503d5e99159d4618322cfe0bb49fe5331a7b648f1f9f5435f7571"
+          }
+        ]
+      },
+      "2026-12-14": {
+        "readyAt": "2026-12-14T09:10:17.589440+00:00",
+        "evidence": [
+          {
+            "root": "prices",
+            "path": "reports/operations/20261214T091000Z-881a6ff4/manifest.json",
+            "sha256": "901d3b31d47b6e078ac828f5423d2aa020c5a32ed2ebb3c1024d687d6b8a916f"
+          },
+          {
+            "root": "prices",
+            "path": "reports/daily/20261214T171001-21be5604/manifest.json",
+            "sha256": "0a4c4501d176fdc60b35ad58212e7aa24051e1d64b74142d12754bd18284a154"
+          },
+          {
+            "root": "prices",
+            "path": "data/snapshots/20261214T171001-21be5604-prices/manifest.json",
+            "sha256": "03b71962620e82898564d1fce529e8c8a5677f345e946c6603ec023259c62b21"
+          },
+          {
+            "root": "prices",
+            "path": "data/snapshots/20261214T171001-21be5604-official/manifest.json",
+            "sha256": "2fe2e66a9939271d617144fc9eb063ce1ff869f3f91afbd340f1d954282c0806"
+          }
+        ]
+      },
+      "2026-12-15": {
+        "readyAt": "2026-12-15T09:10:18.829482+00:00",
+        "evidence": [
+          {
+            "root": "prices",
+            "path": "reports/operations/20261215T091000Z-8156f9dd/manifest.json",
+            "sha256": "4691dcf39038ac5ef13eced186939238a1915f7296cf02b9e30467604817fc7c"
+          },
+          {
+            "root": "prices",
+            "path": "reports/daily/20261215T171001-089666a7/manifest.json",
+            "sha256": "3570ea1d84209ae22e3ecf08f3e0f3d4ff19aaa855cb2c089919fca04d3a9bbb"
+          },
+          {
+            "root": "prices",
+            "path": "data/snapshots/20261215T171001-089666a7-prices/manifest.json",
+            "sha256": "5fe66177af200c20e35e548818c8c3fb1075a23cb9f5b036f7d55e82d0e18534"
+          },
+          {
+            "root": "prices",
+            "path": "data/snapshots/20261215T171001-089666a7-official/manifest.json",
+            "sha256": "55ef2c55d9d12c34102ffc911d8e831ebcc9ed225d59423bc94f396e61bc3696"
+          }
+        ]
+      }
+    },
+    "openingEvidence": [
+      {
+        "readyAt": "2026-12-09T01:28:00.931393+00:00",
+        "receipt": "reports/research-opening/2026-12-09/b1268304019d48879a2b80a8cbbc33cb/receipt.json",
+        "receiptSha256": "4becc47f91489f89f5993ea4e2fa1a42466c26cf3706bd361a1f53d7a7aea698",
+        "archiveSha256": "7251a06a8d4bf82d68665a0000941dbe2ba0fc203da9d72ad5eb1e10cba345e3"
+      },
+      {
+        "readyAt": "2026-12-09T01:26:00.946438+00:00",
+        "receipt": "reports/research-opening/2026-12-09/b4098ef79f57451e9414c997c338181e/receipt.json",
+        "receiptSha256": "8d676b5c2d231d5459a9f6f1864c894e47c832c9500b3e7d73494a4b3b238199",
+        "archiveSha256": "4ae143122a47500d8887141f1f835fcc45c6f5af19ce808de3967e689d64b824"
+      }
+    ],
+    "openingIssues": [],
+    "opening": {
+      "510300": "tradable",
+      "511010": "tradable"
+    },
+    "gaps": {},
+    "labels": {
+      "stock_bond_50_50": {
+        "low": {
+          "terminalReturn": "0.000189",
+          "maxDrawdown": "0.0028551312582522567803134561",
+          "marks": [
+            "100000",
+            "99953.700",
+            "100275.600",
+            "99989.300",
+            "100059.800",
+            "100018.900"
+          ],
+          "commission": "10.00",
+          "slippage": "16.700",
+          "orders": {
+            "510300": {
+              "requested": 12200,
+              "filled": 12200,
+              "reason": "filled"
+            },
+            "511010": {
+              "requested": 300,
+              "filled": 300,
+              "reason": "filled"
+            }
+          },
+          "endingCash": "7793.800",
+          "availableCash": "7793.800",
+          "dividendReceivable": "0"
+        },
+        "base": {
+          "terminalReturn": "-0.0012471",
+          "maxDrawdown": "0.0034086070721212761641276236",
+          "marks": [
+            "100000",
+            "99924.090",
+            "100216.890",
+            "99899.690",
+            "99936.290",
+            "99875.290"
+          ],
+          "commission": "14.91",
+          "slippage": "36.600",
+          "orders": {
+            "510300": {
+              "requested": 12200,
+              "filled": 12200,
+              "reason": "filled"
+            },
+            "511010": {
+              "requested": 300,
+              "filled": 0,
+              "reason": "outside_daily_range"
+            }
+          },
+          "endingCash": "50282.290",
+          "availableCash": "50282.290",
+          "dividendReceivable": "0"
+        },
+        "high": {
+          "terminalReturn": "-0.0018393",
+          "maxDrawdown": "0.0034106224715491085205955770",
+          "marks": [
+            "100000",
+            "99864.870",
+            "100157.670",
+            "99840.470",
+            "99877.070",
+            "99816.070"
+          ],
+          "commission": "49.73",
+          "slippage": "61.000",
+          "orders": {
+            "510300": {
+              "requested": 12200,
+              "filled": 12200,
+              "reason": "filled"
+            },
+            "511010": {
+              "requested": 300,
+              "filled": 0,
+              "reason": "outside_daily_range"
+            }
+          },
+          "endingCash": "50223.070",
+          "availableCash": "50223.070",
+          "dividendReceivable": "0"
+        }
+      },
+      "bond_100": {
+        "low": {
+          "terminalReturn": "0.0025678",
+          "maxDrawdown": "0.0000922",
+          "marks": [
+            "100000",
+            "99990.780",
+            "100058.680",
+            "100130.780",
+            "100209.880",
+            "100256.780"
+          ],
+          "commission": "9.92",
+          "slippage": "10.500",
+          "orders": {
+            "511010": {
+              "requested": 700,
+              "filled": 700,
+              "reason": "filled"
+            }
+          },
+          "endingCash": "781.880",
+          "availableCash": "781.880",
+          "dividendReceivable": "0"
+        },
+        "base": {
+          "terminalReturn": "0",
+          "maxDrawdown": "0",
+          "marks": [
+            "100000",
+            "100000",
+            "100000",
+            "100000",
+            "100000",
+            "100000"
+          ],
+          "commission": "0",
+          "slippage": "0",
+          "orders": {
+            "511010": {
+              "requested": 700,
+              "filled": 0,
+              "reason": "outside_daily_range"
+            }
+          },
+          "endingCash": "100000",
+          "availableCash": "100000",
+          "dividendReceivable": "0"
+        },
+        "high": {
+          "terminalReturn": "0",
+          "maxDrawdown": "0",
+          "marks": [
+            "100000",
+            "100000",
+            "100000",
+            "100000",
+            "100000",
+            "100000"
+          ],
+          "commission": "0",
+          "slippage": "0",
+          "orders": {
+            "511010": {
+              "requested": 700,
+              "filled": 0,
+              "reason": "outside_daily_range"
+            }
+          },
+          "endingCash": "100000",
+          "availableCash": "100000",
+          "dividendReceivable": "0"
+        }
+      }
+    },
+    "priceEvidenceVersion": 2,
+    "status": "evidence_complete"
+  },
+  "trigger": {
+    "unit": "etf-research-label.timer",
+    "invocationId": "e4e391b9753a4ea897efa928e77228cc",
+    "timerRealtimeUsec": 1796991300573219,
+    "startedAt": "2026-12-15T12:15:00.784664+00:00",
+    "manager_clock": {
+      "timer": "etf-research-label.timer",
+      "service": "etf-research-label.service",
+      "invocation_id": "e4e391b9753a4ea897efa928e77228cc",
+      "last_trigger_usec": 1797336900572984,
+      "start_limit_interval_usec": 10000000
+    },
+    "manager_clock_error": null,
+    "manager_clock_checked_at": "2026-12-15T12:15:00.801665+00:00"
+  }
+}
