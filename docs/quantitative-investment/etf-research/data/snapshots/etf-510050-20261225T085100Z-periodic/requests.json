@@ -1,0 +1,26 @@
+[
+  {
+    "name": "annual",
+    "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-31/510050_20260331_O8IB.pdf",
+    "referer": "https://www.sse.com.cn/",
+    "requested_at_utc": "2026-12-25T08:50:53.196914+00:00",
+    "status": 200,
+    "effective_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-31/510050_20260331_O8IB.pdf",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 1818054,
+    "sha256": "90e9c61673ad9c158f7a61ba36b5a14fadf5f81d702697462adb842524b99864"
+  },
+  {
+    "name": "interim",
+    "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-08-31/510050_20260831_HP51.pdf",
+    "referer": "https://www.sse.com.cn/",
+    "requested_at_utc": "2026-12-25T08:50:53.197258+00:00",
+    "status": 200,
+    "effective_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-08-31/510050_20260831_HP51.pdf",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 457935,
+    "sha256": "48471dbbe86a59d5dea17f195f0cf59e49ab4a2f9baecaa0cf6d00ad8d72a974"
+  }
+]
