@@ -23,6 +23,8 @@ def dated_coverage_changes(before, after, observed):
     """Show backfills and new gaps even when aggregate counts change by the same amount."""
     old = {row['day']:row for row in before['days']}
     rows = {row['day']:row for row in after['days']}
+    if len(old) != len(before['days']) or len(rows) != len(after['days']):
+        raise ValueError('Duplicate exchange session in month coverage')
     if not old.keys() <= rows.keys():
         raise ValueError('An earlier exchange session is missing from the later month view')
     changes = []

@@ -16,6 +16,15 @@ def row(day, cutoff, qualified):
 
 
 class MonthlyProgressTests(unittest.TestCase):
+    def test_duplicate_session_rejected_on_either_side(self):
+        cutoff = '2026-12-09T08:55:00+08:00'
+        old = row('2026-12-08',cutoff,False)
+        changed = row(old['day'],cutoff,True)
+        for before, after in (([old,changed],[changed]), ([old],[old,changed])):
+            with self.subTest(before=before, after=after):
+                with self.assertRaisesRegex(ValueError,'Duplicate exchange session'):
+                    dated_coverage_changes(dict(days=before),dict(days=after),instant(cutoff))
+
     def test_backfilled_session_and_new_gap_remain_separate(self):
         old = row('2026-12-08','2026-12-09T08:55:00+08:00',False)
         backfill = row(old['day'],old['cutoffAt'],True)
