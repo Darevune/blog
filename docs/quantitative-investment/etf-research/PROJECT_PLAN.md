@@ -1,5 +1,7 @@
 # 项目计划与当前状态
 
+[首期复盘双盘恢复](reports/2026-12-25-review-restore/dual-disk.md)从抽验升级为完整依赖恢复；第二期仍待验证。
+
 [首期复盘封存件双盘抽验](reports/2026-12-25-review-restore/dual-disk.md)各 3/3；尚非两期完整证据链的双盘验收。
 
 [逆回购接续现金门槛](reports/2026-12-25-repo-settlement/README.md#模拟现金复用门槛)覆盖时区与同秒边界，未接入冻结账户。
