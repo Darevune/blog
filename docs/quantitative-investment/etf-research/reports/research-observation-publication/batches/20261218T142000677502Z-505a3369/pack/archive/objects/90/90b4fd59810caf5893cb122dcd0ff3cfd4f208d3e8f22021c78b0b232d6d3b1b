@@ -1,0 +1,222 @@
+[
+  {
+    "name": "margin",
+    "url": "https://query.sse.com.cn/commonSoaQuery.do?sqlId=RZRQ_HZ_INFO&beginDate=20261216&endDate=20261217&isPagination=true&pageHelp.pageSize=100&pageHelp.pageNo=1",
+    "requested_at_utc": "2026-12-18T00:25:02.862947+00:00",
+    "status": 200,
+    "curl_exit": 0,
+    "final_url": "https://query.sse.com.cn/commonSoaQuery.do?sqlId=RZRQ_HZ_INFO&beginDate=20261216&endDate=20261217&isPagination=true&pageHelp.pageSize=100&pageHelp.pageNo=1",
+    "content_type": "application/json;charset=UTF-8",
+    "address_family": "ipv4",
+    "certificate_verification_enabled": true,
+    "client_version": "curl 8.18.0 (x86_64-pc-linux-gnu) libcurl/8.18.0 OpenSSL/3.5.5 zlib/1.3.1 brotli/1.2.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.2 libssh2/1.11.1 nghttp2/1.68.0 librtmp/2.3 mit-krb5/1.22.1 OpenLDAP/2.6.10",
+    "metrics": {
+      "remote_ip": "202.122.113.77",
+      "http_version": "1.1",
+      "ssl_verify_result": 0,
+      "time_connect": 0.006903,
+      "time_appconnect": 0.030999,
+      "time_starttransfer": 0.064714,
+      "time_total": 0.064806
+    },
+    "bytes": 1133,
+    "sha256": "3b93ed186a83ca6b1998a9313c627ca6153c7deae2a9bd5c6277c2265ac1f11a",
+    "elapsed_seconds": 0.074,
+    "retry_delay_seconds": null,
+    "selected_attempt": "margin_attempt_01",
+    "attempts": [
+      {
+        "name": "margin_attempt_01",
+        "url": "https://query.sse.com.cn/commonSoaQuery.do?sqlId=RZRQ_HZ_INFO&beginDate=20261216&endDate=20261217&isPagination=true&pageHelp.pageSize=100&pageHelp.pageNo=1",
+        "requested_at_utc": "2026-12-18T00:25:02.862947+00:00",
+        "status": 200,
+        "curl_exit": 0,
+        "final_url": "https://query.sse.com.cn/commonSoaQuery.do?sqlId=RZRQ_HZ_INFO&beginDate=20261216&endDate=20261217&isPagination=true&pageHelp.pageSize=100&pageHelp.pageNo=1",
+        "content_type": "application/json;charset=UTF-8",
+        "address_family": "ipv4",
+        "certificate_verification_enabled": true,
+        "client_version": "curl 8.18.0 (x86_64-pc-linux-gnu) libcurl/8.18.0 OpenSSL/3.5.5 zlib/1.3.1 brotli/1.2.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.2 libssh2/1.11.1 nghttp2/1.68.0 librtmp/2.3 mit-krb5/1.22.1 OpenLDAP/2.6.10",
+        "metrics": {
+          "remote_ip": "202.122.113.77",
+          "http_version": "1.1",
+          "ssl_verify_result": 0,
+          "time_connect": 0.006903,
+          "time_appconnect": 0.030999,
+          "time_starttransfer": 0.064714,
+          "time_total": 0.064806
+        },
+        "bytes": 1133,
+        "sha256": "3b93ed186a83ca6b1998a9313c627ca6153c7deae2a9bd5c6277c2265ac1f11a",
+        "elapsed_seconds": 0.074,
+        "retry_delay_seconds": null
+      }
+    ],
+    "actual_requests": 1,
+    "receivedAt": "2026-12-18T00:25:02.937080+00:00"
+  },
+  {
+    "name": "market_20261217",
+    "url": "https://query.sse.com.cn/commonQuery.do?sqlId=COMMON_SSE_SJ_SCGM_C&TRADE_DATE=2026-12-17&isPagination=false",
+    "requested_at_utc": "2026-12-18T00:25:02.937325+00:00",
+    "status": 200,
+    "curl_exit": 0,
+    "final_url": "https://query.sse.com.cn/commonQuery.do?sqlId=COMMON_SSE_SJ_SCGM_C&TRADE_DATE=2026-12-17&isPagination=false",
+    "content_type": "application/json;charset=UTF-8",
+    "address_family": "ipv4",
+    "certificate_verification_enabled": true,
+    "client_version": "curl 8.18.0 (x86_64-pc-linux-gnu) libcurl/8.18.0 OpenSSL/3.5.5 zlib/1.3.1 brotli/1.2.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.2 libssh2/1.11.1 nghttp2/1.68.0 librtmp/2.3 mit-krb5/1.22.1 OpenLDAP/2.6.10",
+    "metrics": {
+      "remote_ip": "202.122.113.77",
+      "http_version": "1.1",
+      "ssl_verify_result": 0,
+      "time_connect": 0.007982,
+      "time_appconnect": 0.025141,
+      "time_starttransfer": 0.038251,
+      "time_total": 0.038338
+    },
+    "bytes": 2651,
+    "sha256": "fe9c8fe7ef1f9a26c9265e23b39b4bb55992ae00e45723b2a059585492ebd1ec",
+    "elapsed_seconds": 0.047,
+    "retry_delay_seconds": null,
+    "selected_attempt": "market_20261217_attempt_01",
+    "attempts": [
+      {
+        "name": "market_20261217_attempt_01",
+        "url": "https://query.sse.com.cn/commonQuery.do?sqlId=COMMON_SSE_SJ_SCGM_C&TRADE_DATE=2026-12-17&isPagination=false",
+        "requested_at_utc": "2026-12-18T00:25:02.937325+00:00",
+        "status": 200,
+        "curl_exit": 0,
+        "final_url": "https://query.sse.com.cn/commonQuery.do?sqlId=COMMON_SSE_SJ_SCGM_C&TRADE_DATE=2026-12-17&isPagination=false",
+        "content_type": "application/json;charset=UTF-8",
+        "address_family": "ipv4",
+        "certificate_verification_enabled": true,
+        "client_version": "curl 8.18.0 (x86_64-pc-linux-gnu) libcurl/8.18.0 OpenSSL/3.5.5 zlib/1.3.1 brotli/1.2.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.2 libssh2/1.11.1 nghttp2/1.68.0 librtmp/2.3 mit-krb5/1.22.1 OpenLDAP/2.6.10",
+        "metrics": {
+          "remote_ip": "202.122.113.77",
+          "http_version": "1.1",
+          "ssl_verify_result": 0,
+          "time_connect": 0.007982,
+          "time_appconnect": 0.025141,
+          "time_starttransfer": 0.038251,
+          "time_total": 0.038338
+        },
+        "bytes": 2651,
+        "sha256": "fe9c8fe7ef1f9a26c9265e23b39b4bb55992ae00e45723b2a059585492ebd1ec",
+        "elapsed_seconds": 0.047,
+        "retry_delay_seconds": null
+      }
+    ],
+    "actual_requests": 1,
+    "receivedAt": "2026-12-18T00:25:02.984741+00:00"
+  },
+  {
+    "name": "detail_20261217_1",
+    "url": "https://query.sse.com.cn/commonSoaQuery.do?sqlId=RZRQ_MX_INFO&beginDate=20261217&endDate=20261217&isPagination=true&pageHelp.pageSize=1500&pageHelp.pageNo=1",
+    "requested_at_utc": "2026-12-18T00:25:02.984931+00:00",
+    "status": 200,
+    "curl_exit": 0,
+    "final_url": "https://query.sse.com.cn/commonSoaQuery.do?sqlId=RZRQ_MX_INFO&beginDate=20261217&endDate=20261217&isPagination=true&pageHelp.pageSize=1500&pageHelp.pageNo=1",
+    "content_type": "application/json;charset=UTF-8",
+    "address_family": "ipv4",
+    "certificate_verification_enabled": true,
+    "client_version": "curl 8.18.0 (x86_64-pc-linux-gnu) libcurl/8.18.0 OpenSSL/3.5.5 zlib/1.3.1 brotli/1.2.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.2 libssh2/1.11.1 nghttp2/1.68.0 librtmp/2.3 mit-krb5/1.22.1 OpenLDAP/2.6.10",
+    "metrics": {
+      "remote_ip": "202.122.113.77",
+      "http_version": "1.1",
+      "ssl_verify_result": 0,
+      "time_connect": 0.006608,
+      "time_appconnect": 0.02358,
+      "time_starttransfer": 0.328774,
+      "time_total": 0.368819
+    },
+    "bytes": 499306,
+    "sha256": "e7132e07f861cf2624c08c9679f83929a1f2869e4ac2d8248c72cc640b589115",
+    "elapsed_seconds": 0.381,
+    "retry_delay_seconds": null,
+    "selected_attempt": "detail_20261217_1_attempt_01",
+    "attempts": [
+      {
+        "name": "detail_20261217_1_attempt_01",
+        "url": "https://query.sse.com.cn/commonSoaQuery.do?sqlId=RZRQ_MX_INFO&beginDate=20261217&endDate=20261217&isPagination=true&pageHelp.pageSize=1500&pageHelp.pageNo=1",
+        "requested_at_utc": "2026-12-18T00:25:02.984931+00:00",
+        "status": 200,
+        "curl_exit": 0,
+        "final_url": "https://query.sse.com.cn/commonSoaQuery.do?sqlId=RZRQ_MX_INFO&beginDate=20261217&endDate=20261217&isPagination=true&pageHelp.pageSize=1500&pageHelp.pageNo=1",
+        "content_type": "application/json;charset=UTF-8",
+        "address_family": "ipv4",
+        "certificate_verification_enabled": true,
+        "client_version": "curl 8.18.0 (x86_64-pc-linux-gnu) libcurl/8.18.0 OpenSSL/3.5.5 zlib/1.3.1 brotli/1.2.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.2 libssh2/1.11.1 nghttp2/1.68.0 librtmp/2.3 mit-krb5/1.22.1 OpenLDAP/2.6.10",
+        "metrics": {
+          "remote_ip": "202.122.113.77",
+          "http_version": "1.1",
+          "ssl_verify_result": 0,
+          "time_connect": 0.006608,
+          "time_appconnect": 0.02358,
+          "time_starttransfer": 0.328774,
+          "time_total": 0.368819
+        },
+        "bytes": 499306,
+        "sha256": "e7132e07f861cf2624c08c9679f83929a1f2869e4ac2d8248c72cc640b589115",
+        "elapsed_seconds": 0.381,
+        "retry_delay_seconds": null
+      }
+    ],
+    "actual_requests": 1,
+    "receivedAt": "2026-12-18T00:25:03.365900+00:00"
+  },
+  {
+    "name": "detail_20261217_2",
+    "url": "https://query.sse.com.cn/commonSoaQuery.do?sqlId=RZRQ_MX_INFO&beginDate=20261217&endDate=20261217&isPagination=true&pageHelp.pageSize=1500&pageHelp.pageNo=2",
+    "requested_at_utc": "2026-12-18T00:25:03.384950+00:00",
+    "status": 200,
+    "curl_exit": 0,
+    "final_url": "https://query.sse.com.cn/commonSoaQuery.do?sqlId=RZRQ_MX_INFO&beginDate=20261217&endDate=20261217&isPagination=true&pageHelp.pageSize=1500&pageHelp.pageNo=2",
+    "content_type": "application/json;charset=UTF-8",
+    "address_family": "ipv4",
+    "certificate_verification_enabled": true,
+    "client_version": "curl 8.18.0 (x86_64-pc-linux-gnu) libcurl/8.18.0 OpenSSL/3.5.5 zlib/1.3.1 brotli/1.2.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.2 libssh2/1.11.1 nghttp2/1.68.0 librtmp/2.3 mit-krb5/1.22.1 OpenLDAP/2.6.10",
+    "metrics": {
+      "remote_ip": "202.122.113.77",
+      "http_version": "1.1",
+      "ssl_verify_result": 0,
+      "time_connect": 0.00746,
+      "time_appconnect": 0.03072,
+      "time_starttransfer": 0.275646,
+      "time_total": 0.29452
+    },
+    "bytes": 170446,
+    "sha256": "14117d3856ab9389cc0cb42d7bd52364d9bf689a1d3e6210a1cd0f04ab5baa34",
+    "elapsed_seconds": 0.305,
+    "retry_delay_seconds": null,
+    "selected_attempt": "detail_20261217_2_attempt_01",
+    "attempts": [
+      {
+        "name": "detail_20261217_2_attempt_01",
+        "url": "https://query.sse.com.cn/commonSoaQuery.do?sqlId=RZRQ_MX_INFO&beginDate=20261217&endDate=20261217&isPagination=true&pageHelp.pageSize=1500&pageHelp.pageNo=2",
+        "requested_at_utc": "2026-12-18T00:25:03.384950+00:00",
+        "status": 200,
+        "curl_exit": 0,
+        "final_url": "https://query.sse.com.cn/commonSoaQuery.do?sqlId=RZRQ_MX_INFO&beginDate=20261217&endDate=20261217&isPagination=true&pageHelp.pageSize=1500&pageHelp.pageNo=2",
+        "content_type": "application/json;charset=UTF-8",
+        "address_family": "ipv4",
+        "certificate_verification_enabled": true,
+        "client_version": "curl 8.18.0 (x86_64-pc-linux-gnu) libcurl/8.18.0 OpenSSL/3.5.5 zlib/1.3.1 brotli/1.2.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.2 libssh2/1.11.1 nghttp2/1.68.0 librtmp/2.3 mit-krb5/1.22.1 OpenLDAP/2.6.10",
+        "metrics": {
+          "remote_ip": "202.122.113.77",
+          "http_version": "1.1",
+          "ssl_verify_result": 0,
+          "time_connect": 0.00746,
+          "time_appconnect": 0.03072,
+          "time_starttransfer": 0.275646,
+          "time_total": 0.29452
+        },
+        "bytes": 170446,
+        "sha256": "14117d3856ab9389cc0cb42d7bd52364d9bf689a1d3e6210a1cd0f04ab5baa34",
+        "elapsed_seconds": 0.305,
+        "retry_delay_seconds": null
+      }
+    ],
+    "actual_requests": 1,
+    "receivedAt": "2026-12-18T00:25:03.689683+00:00"
+  }
+]
