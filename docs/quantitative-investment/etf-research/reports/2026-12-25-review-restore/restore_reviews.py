@@ -14,6 +14,12 @@ from previous_archive_gate import restore_paths
 
 
 def run(snapshot, primary, mirror, packages):
+    if not packages:
+        raise ValueError('Expected at least one review package')
+    for period, package in enumerate(packages, 1):
+        evidence = json.loads((package/'preparation.json').read_bytes())
+        if type(evidence.get('period')) is not int or evidence['period'] != period:
+            raise ValueError(f'Expected period {period} before any restoration')
     if primary.stat().st_dev == mirror.stat().st_dev:
         raise ValueError('Archives share a filesystem')
     _, first, manifest = read_archive_manifest(primary, snapshot)
@@ -30,7 +36,7 @@ def run(snapshot, primary, mirror, packages):
                 root = Path(tmp)
                 digest, _, count = restore_paths(store,root,snapshot,paths)
                 result = verify_package(root,package,datetime.now(timezone.utc))
-                if result['period'] != i or result['baselineStatus'] != 'files_verified':
+                if result['status'] != 'verified' or result['period'] != i or result['baselineStatus'] != 'files_verified':
                     raise ValueError('Unexpected review identity or baseline status')
                 print(json.dumps(dict(disk=label, manifest=digest, restored=count, **result)),flush=True)
 
