@@ -1,10 +1,11 @@
 """Calendar and input gates for the pre-registered historical ETF comparison."""
 from dataclasses import dataclass
-from datetime import datetime, time
+from datetime import datetime, time, timedelta
 from decimal import Decimal
 
 from .observation_experiment import (
-    HORIZON, SYMBOLS, Window, five_day_label, sleeve_inputs, total_return_levels, windows,
+    HORIZON, MIN_TRAIN, SCENARIOS, SYMBOLS, Window, five_day_label, label_vector,
+    ridge_fit, ridge_predict, sleeve_inputs, total_return_levels, windows,
 )
 from .policy_events import TZ
 
@@ -96,3 +97,62 @@ def historical_execution(data, window, *, weight, scenario):
                 return None
             opening[event.symbol] = 'known_ex_dividend_day'
     return five_day_label(data, window, opening, weight=weight, scenario=scenario)
+
+
+def reconstructed_label_ready_at(data, window):
+    """Retrospective availability proxy, never an observed archive timestamp."""
+    ready = datetime.combine(window.last, time(16), TZ)
+    for event in data.dividends:
+        if window.entry <= event.record_date <= window.last:
+            # A notice provides only its publication date, not intraday availability.
+            ready = max(ready, datetime.combine(event.announcement_date+timedelta(days=1), time.min, TZ))
+    return ready
+
+
+def historical_comparison(data):
+    """Fit once per year on mid-cost 50/50 labels, then vary execution costs only."""
+    half, zero = Decimal('.5'), Decimal(0)
+    features = {}
+    training_labels = {}
+    output = []
+    for fold in historical_folds(data.sessions):
+        if not fold.testing:
+            continue
+        test_start = fold.testing[0].entry
+        x, y = [], []
+        for window in fold.training:
+            if not training_label_visible(window, reconstructed_label_ready_at(data, window), test_start):
+                continue
+            if window not in features:
+                features[window] = historical_features(data, window)
+            if features[window] is None:
+                continue
+            if window not in training_labels:
+                training_labels[window] = historical_execution(data, window, weight=half, scenario='base')
+            label = training_labels[window]
+            if label is not None:
+                x.append(features[window])
+                y.append(label_vector(label))
+        model = ridge_fit(x, y) if len(x) >= MIN_TRAIN else None
+        rows = []
+        for window in fold.testing:
+            row = dict(entry=window.entry.isoformat(), last=window.last.isoformat())
+            rows.append(row)
+            vector = historical_features(data, window)
+            if vector is None or model is None:
+                row['excluded'] = 'missing_features' if vector is None else 'insufficient_training'
+                continue
+            predicted = float(ridge_predict(model, [vector])[0, 0])
+            risk_on = predicted > 0
+            cases = {}
+            for scenario in SCENARIOS:
+                mixed = historical_execution(data, window, weight=half, scenario=scenario)
+                bond = historical_execution(data, window, weight=zero, scenario=scenario)
+                if mixed is not None and bond is not None:
+                    cases[scenario] = dict(mixed=mixed, bond=bond, signal=mixed if risk_on else bond)
+            if len(cases) != len(SCENARIOS):
+                row['excluded'] = 'missing_execution_evidence'
+                continue
+            row.update(predicted=predicted, riskOn=risk_on, scenarios=cases)
+        output.append(dict(year=fold.year, trainingRows=len(x), candidates=len(rows), rows=rows))
+    return output

@@ -8,6 +8,7 @@ from etf_research.accounting import Dividend
 from etf_research.data import Dataset, RawBar
 from etf_research.historical_oos import (
     historical_execution, historical_features, historical_folds, training_label_visible,
+    reconstructed_label_ready_at,
 )
 from etf_research.observation_experiment import SYMBOLS, Window
 from etf_research.policy_events import TZ
@@ -89,3 +90,11 @@ class HistoricalInputTests(unittest.TestCase):
         self.assertEqual(result['orders'][SYMBOLS[0]]['reason'], 'known_ex_dividend_day')
         self.assertEqual(result['dividendReceivable'], 0)
         self.assertGreater(result['commission'], 0)
+
+    def test_reconstructed_ready_time_is_separate_from_observed_receipts(self):
+        floor = datetime.combine(self.window.last, time(16), TZ)
+        self.assertEqual(reconstructed_label_ready_at(self.data, self.window), floor)
+        event = Dividend(SYMBOLS[0], self.window.last, self.window.last,
+                         self.window.last+timedelta(days=1), self.window.last+timedelta(days=2), Decimal(1))
+        ready = reconstructed_label_ready_at(replace(self.data, dividends=(event,)), self.window)
+        self.assertFalse(training_label_visible(self.window, ready, self.window.last+timedelta(days=1)))
