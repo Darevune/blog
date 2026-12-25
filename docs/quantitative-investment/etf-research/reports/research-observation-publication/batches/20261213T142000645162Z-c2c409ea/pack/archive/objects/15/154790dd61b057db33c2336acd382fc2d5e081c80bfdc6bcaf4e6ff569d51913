@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "report": {
+    "schemaVersion": 1,
+    "asOf": "2026-12-13T12:45:00.851794+00:00",
+    "studyOrigin": {
+      "date": "2026-11-28",
+      "archiveVerifiedAt": "2026-11-28T00:25:04.935958+00:00",
+      "receiptPath": "reports/research-observation/archives/2026-11-27/20261128T002500Z-0c6cf3d5.json",
+      "receiptSha256": "0ef20de15195cc8da1e8ab9e3dc42c7d29050fb54b4dbd7bc7ffae544d14ba79",
+      "archiveSha256": "79d5094393b2c2ab13b6d254fe38122d30f46be3cad789dcd02da75d3cdd9ad7"
+    },
+    "thresholds": {
+      "pairs": 120,
+      "folds": 2,
+      "policyEvents": 20
+    },
+    "status": "observation_in_progress",
+    "midtermOn": "2027-05-28",
+    "finalOn": "2027-11-28",
+    "folds": [
+      {
+        "start": "2027-02-28",
+        "end": "2027-05-28",
+        "eligibleCalendarDays": 0,
+        "observedDecisionDays": 0,
+        "missingCalendarYear": 2027
+      },
+      {
+        "start": "2027-05-28",
+        "end": "2027-08-28",
+        "eligibleCalendarDays": 0,
+        "observedDecisionDays": 0,
+        "missingCalendarYear": 2027
+      },
+      {
+        "start": "2027-08-28",
+        "end": "2027-11-28",
+        "eligibleCalendarDays": 0,
+        "observedDecisionDays": 0,
+        "missingCalendarYear": 2027
+      }
+    ],
+    "comparisons": {
+      "policy": {
+        "score": {
+          "completedPairs": 0,
+          "quarters": 0,
+          "independentEvents": 0,
+          "status": "observation_in_progress"
+        },
+        "shortfall": {
+          "pairs": 120,
+          "folds": 2,
+          "policyEvents": 20
+        },
+        "coverage": [],
+        "foldCoverage": {
+          "2027-02-28": {
+            "sealedPairs": 0,
+            "completedPairs": 0,
+            "independentEvents": 0
+          },
+          "2027-05-28": {
+            "sealedPairs": 0,
+            "completedPairs": 0,
+            "independentEvents": 0
+          },
+          "2027-08-28": {
+            "sealedPairs": 0,
+            "completedPairs": 0,
+            "independentEvents": 0
+          }
+        },
+        "economics": {
+          "selectedWindows": 0,
+          "matchedWindows": 0,
+          "gaps": {}
+        }
+      },
+      "etf": {
+        "score": {
+          "completedPairs": 0,
+          "quarters": 0,
+          "independentEvents": 0,
+          "status": "observation_in_progress"
+        },
+        "shortfall": {
+          "pairs": 120,
+          "folds": 2,
+          "policyEvents": 0
+        },
+        "coverage": [],
+        "foldCoverage": {
+          "2027-02-28": {
+            "sealedPairs": 0,
+            "completedPairs": 0,
+            "independentEvents": 0
+          },
+          "2027-05-28": {
+            "sealedPairs": 0,
+            "completedPairs": 0,
+            "independentEvents": 0
+          },
+          "2027-08-28": {
+            "sealedPairs": 0,
+            "completedPairs": 0,
+            "independentEvents": 0
+          }
+        },
+        "economics": {
+          "selectedWindows": 0,
+          "matchedWindows": 0,
+          "gaps": {}
+        }
+      },
+      "margin": {
+        "score": {
+          "completedPairs": 0,
+          "quarters": 0,
+          "independentEvents": 0,
+          "status": "observation_in_progress"
+        },
+        "shortfall": {
+          "pairs": 120,
+          "folds": 2,
+          "policyEvents": 0
+        },
+        "coverage": [],
+        "foldCoverage": {
+          "2027-02-28": {
+            "sealedPairs": 0,
+            "completedPairs": 0,
+            "independentEvents": 0
+          },
+          "2027-05-28": {
+            "sealedPairs": 0,
+            "completedPairs": 0,
+            "independentEvents": 0
+          },
+          "2027-08-28": {
+            "sealedPairs": 0,
+            "completedPairs": 0,
+            "independentEvents": 0
+          }
+        },
+        "economics": {
+          "selectedWindows": 0,
+          "matchedWindows": 0,
+          "gaps": {}
+        }
+      },
+      "combined": {
+        "score": {
+          "completedPairs": 0,
+          "quarters": 0,
+          "independentEvents": 0,
+          "status": "observation_in_progress"
+        },
+        "shortfall": {
+          "pairs": 120,
+          "folds": 2,
+          "policyEvents": 20
+        },
+        "coverage": [],
+        "foldCoverage": {
+          "2027-02-28": {
+            "sealedPairs": 0,
+            "completedPairs": 0,
+            "independentEvents": 0
+          },
+          "2027-05-28": {
+            "sealedPairs": 0,
+            "completedPairs": 0,
+            "independentEvents": 0
+          },
+          "2027-08-28": {
+            "sealedPairs": 0,
+            "completedPairs": 0,
+            "independentEvents": 0
+          }
+        },
+        "economics": {
+          "selectedWindows": 0,
+          "matchedWindows": 0,
+          "gaps": {}
+        }
+      }
+    }
+  },
+  "invocation": "41524d277b144c9187712400e7823c1a",
+  "timer": "etf-research-evaluation.timer",
+  "computedAt": "2026-12-13T12:45:00.927252+00:00",
+  "codeSha256": {
+    "src/etf_research/exchange_calendar.py": "92f3111f6f7ddaf59e6eeec4b8daca4f16b142306228f087ef99339ce4ef1c4e",
+    "PROTOCOL_OBSERVATION_V1.md": "4ba1c8416a51e8b769d336dc86e4f42c034e52b7da744cde0001a319eefcc045",
+    "data/snapshots/2026-11-04-calendar-08/calendar.json": "950a3bfe2bab7ad484abc03aa27207bc70a49a4a144f495899cf1bd2aa10c8c6",
+    "config/research_observation.json": "c1784343ca447dff3e482656924d5bf8329e40d483b14d4709ec09a9182b8f6d",
+    "deploy/etf-research-evaluation.service": "19afb955fa30101d08872cb0d07294b74a77c4614a79094719110f80b3e40f28",
+    "deploy/etf-research-evaluation.timer": "984ad20d63e6a17e644f618ef9345cbf3dbef90314173518f72822caa993fafa",
+    "scripts/seal_observation_evaluation.py": "38f24f36fdc32eee21995d353d82651dd9ce9f3ab6bea012aecdc68f4ee26d97",
+    "scripts/observation_out_of_sample.py": "3256c29bac4808449db6a38bb3b25c279609ff0b3d899857cbf237f188bccba0",
+    "scripts/observation_status.py": "fa583a1ef1169426838d0246e56bd2288341728e231a35e8f7072ba0e351f5c9",
+    "scripts/observation_decision_status.py": "3dfe46e5d2049642b12934b6f8476a957acc310463c3d5b830c2e322454d7e31",
+    "scripts/observation_forecast_status.py": "8c50bf9ecd1ff276ca316e42df01f60af5441743ca22a6734f93ce85cb433660",
+    "scripts/observation_label_status.py": "3d57dfe9d6142c2f9696a18b9800c5ef9089d2c6ab78850db10d366f4888132c",
+    "scripts/seal_observation_forecasts.py": "e6a60cc3362fff8c5f36bbe5b6876cd0e943e0c193eae143c3b55cca378deab2",
+    "scripts/seal_observation_labels.py": "5ca58a938cd8002fab2bc488fdd8068b89ef651c07509192e21460ec35a82c86",
+    "scripts/train_observation_models.py": "69d1e75d2d15a2afe943a7e405f900023b5bf0a6958cee6c08939555c6bc3b4d",
+    "scripts/observation_labels.py": "8375257d1d7ccef420d5387413872cfee8af1ff016e642b39dfe6860bc464d44",
+    "scripts/review_policy_observations.py": "f2632fc4450d1f36b392f04166f2c7318e5f0448f44f1a7f3b0639c10685b73e",
+    "scripts/observation_archive.py": "37f331b7f1460a941c67be8204644ce64e155714bdefece9e20a2cef6c1a409d",
+    "scripts/run_research_observation.py": "8af150e70c204d356d84afd7c22fc62ca15a47ba36a02009860352b90e53fa07",
+    "src/etf_research/policy_events.py": "24536a500bdf5162300e14c145fe39f5760c11d094c12195aa2e46b184c9d283",
+    "src/etf_research/observation_experiment.py": "7bc47907d78ed9700691f7f4334803993d2740856793ae185abc773210d951f7",
+    "src/etf_research/evidence_archive.py": "3ff5dc514014388b85be831c12a4437d99c5edba4af439c407caef02c025ae93"
+  }
+}
