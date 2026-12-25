@@ -3,10 +3,7 @@ from datetime import datetime, time, timedelta
 import json
 from pathlib import Path
 
-from observation_evaluation_status import latest_evaluation
 from observation_label_run_audit import journal_time
-from observation_sample_ledger import sample_ledger
-from observation_training_coverage import training_coverage
 from seal_observation_evaluation import LOG, TIMER
 from etf_research.observation_slots import trigger_instant
 from etf_research.policy_events import TZ, instant
@@ -60,6 +57,9 @@ def completed_evaluation(day, journal, clock):
 
 
 def assessment_stages(root, store, receipt, report):
+    from observation_sample_ledger import sample_ledger
+    from observation_training_coverage import training_coverage
+
     ready, cutoff = map(instant, (receipt['archiveVerifiedAt'], report['asOf']))
     samples = sample_ledger(root, store, cutoff, assessment=(receipt, report))
     training = training_coverage(root, store, cutoff)
@@ -78,6 +78,8 @@ def assessment_stages(root, store, receipt, report):
 
 
 def assessment_progress(root, store, timing):
+    from observation_evaluation_status import latest_evaluation
+
     receipt = timing['receipt']
     ready = instant(receipt['archiveVerifiedAt'])
     current, issues = latest_evaluation(root, store, ready)
