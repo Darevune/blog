@@ -1,5 +1,7 @@
 # 项目计划与当前状态
 
+[首期复盘封存件双盘抽验](reports/2026-12-25-review-restore/dual-disk.md)各 3/3；尚非两期完整证据链的双盘验收。
+
 [逆回购接续现金门槛](reports/2026-12-25-repo-settlement/README.md#模拟现金复用门槛)覆盖时区与同秒边界，未接入冻结账户。
 
 [逆回购费用与可用性](reports/2026-12-25-repo-settlement/README.md#费用与资金可用性证据边界)区分交易所暂免费用、券商佣金与到账时点；未准入滚动净收益。
