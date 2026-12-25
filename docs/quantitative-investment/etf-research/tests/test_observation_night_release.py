@@ -55,6 +55,13 @@ class NightReleaseTests(unittest.TestCase):
                     exportTrigger=dict(unit=SERVICE,invocationId=invocation,batchId=export['batchId']))
         evidence=verify_night_jobs(day,original,journal(BACKUP,'b'*32,backup_start,copied),export)
         self.assertEqual(instant(evidence['activatedAt']),invoked)
+        restarted = journal(BACKUP,'b'*32,backup_start,copied)
+        for row in restarted:
+            row['_BOOT_ID'] = '2'*32
+        with self.assertRaisesRegex(ValueError,'not bound to the successful night export'):
+            verify_night_jobs(day,original,restarted,export)
+        with self.assertRaisesRegex(ValueError,'not bound to the successful night export'):
+            verify_night_jobs(day,original,journal(BACKUP,invocation,backup_start,copied),export)
         copied['exportTrigger']['invocationId']='c'*32
         with self.assertRaisesRegex(ValueError,'not bound to the successful night export'):
             verify_night_jobs(day,original,journal(BACKUP,'b'*32,backup_start,copied),export)

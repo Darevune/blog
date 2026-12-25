@@ -38,7 +38,7 @@ def original_job(service, journal):
         raise ValueError(f'Original {service} journal rows do not bind the same invocation and boot')
     if state!='done' or not started <= logged <= finished:
         raise ValueError(f'Original {service} invocation did not complete successfully')
-    return dict(invocationId=invocation,startedAt=started.isoformat(),loggedAt=logged.isoformat(),
+    return dict(invocationId=invocation,bootId=boot,startedAt=started.isoformat(),loggedAt=logged.isoformat(),
                 finishedAt=finished.isoformat(),result=state,summary=summary)
 
 
@@ -54,7 +54,8 @@ def verify_night_jobs(day, export_journal, backup_journal, receipt):
             or not activation <= observed <= archived <= instant(export['loggedAt'])
             or exported['status']!='sealed' or exported['latest']!=receipt):
         raise ValueError('Night batch differs from the original scheduled export')
-    if (copied['exportTrigger']!=dict(unit=SERVICE,invocationId=export['invocationId'],batchId=receipt['batchId'])
+    if (backup['bootId']!=export['bootId'] or backup['invocationId']==export['invocationId']
+            or copied['exportTrigger']!=dict(unit=SERVICE,invocationId=export['invocationId'],batchId=receipt['batchId'])
             or copied['nightExports']['manifestSha256']!=receipt['packManifestSha256']
             or instant(copied['nightExports']['through'])!=observed
             or not instant(export['finishedAt']) <= instant(backup['startedAt'])
