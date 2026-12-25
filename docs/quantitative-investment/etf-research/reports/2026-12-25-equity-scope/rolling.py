@@ -1,12 +1,14 @@
 """Provisional close-mark diagnostics with one verified distribution."""
 from bisect import bisect_left
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 from decimal import Decimal
 import json
 from pathlib import Path
 from statistics import median
 
 from etf_research.publication import verify_bundle
+from etf_research.admission import sessions_between
+from etf_research.exchange_calendar import BASE_SHA, calendar_at
 
 
 def distribution_sensitivity(days, closes, horizon):
@@ -46,7 +48,9 @@ if __name__ == '__main__':
     data = json.loads((folder/'official_510050.body').read_bytes(), parse_float=Decimal)
     rows = [(date.fromisoformat(str(r[0])), r[4]) for r in data['kline'] if 20250106 <= r[0] <= 20261030]
     days, closes = zip(*rows)
-    if data['code'] != '510050' or len(days) != 439 or tuple(sorted(set(days))) != days:
+    calendar = calendar_at(root, datetime(2026, 12, 25, 9, tzinfo=timezone.utc), pinned=BASE_SHA)
+    expected = tuple(sessions_between(calendar.ranges, date(2025, 1, 6), date(2026, 10, 30)))
+    if data['code'] != '510050' or len(expected) != 439 or days != expected:
         raise ValueError('Unexpected sample')
     for horizon in (30, 90, 365):
         n, losses, *values = measure(days, closes, horizon)
