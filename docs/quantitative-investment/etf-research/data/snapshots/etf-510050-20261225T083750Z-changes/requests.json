@@ -1,0 +1,26 @@
+[
+  {
+    "name": "change_0",
+    "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-02-09/510050_20260209_O593.pdf",
+    "referer": "https://www.sse.com.cn/",
+    "requested_at_utc": "2026-12-25T08:42:06.331009+00:00",
+    "status": 200,
+    "effective_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-02-09/510050_20260209_O593.pdf",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 471554,
+    "sha256": "8bc41aebffd7517de26ce2b79e344b5c0f471c5b8d8d2235e59ccf128a7c0758"
+  },
+  {
+    "name": "change_1",
+    "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-02-09/510050_20260209_ZNNF.pdf",
+    "referer": "https://www.sse.com.cn/",
+    "requested_at_utc": "2026-12-25T08:42:06.331338+00:00",
+    "status": 200,
+    "effective_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-02-09/510050_20260209_ZNNF.pdf",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 638128,
+    "sha256": "eeba1b628100419e90d1bc9772225b3d0801fbda4f40f837b1e21beaef47b499"
+  }
+]
