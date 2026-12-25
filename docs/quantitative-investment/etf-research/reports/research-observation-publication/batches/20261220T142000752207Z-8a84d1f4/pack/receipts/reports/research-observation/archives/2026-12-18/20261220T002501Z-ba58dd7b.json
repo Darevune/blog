@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "session": "2026-12-18",
+  "attempt": "reports/research-observation/runs/2026-12-18/20261220T002501Z-ba58dd7b",
+  "phase": "complete",
+  "resultSha256": "0d1b2d04a558488252e80a647b16a7faa09c2773ee1cdca62a1709c1598275d9",
+  "attemptManifestSha256": "ad7eb21eaef3b3e30079c184f8a7fb4c8253435b6973a0fc7aca23123b4ca63a",
+  "trigger": {
+    "unit": "etf-research-observation.timer",
+    "invocationId": "c241b98392364d6bad5c2cfe991674f9",
+    "timerRealtimeUsec": 1796989200572980,
+    "managerTimer": {
+      "lastTriggerUsec": 1797726300573029,
+      "calendar": [
+        "*-*-* 08:25:00 Asia/Shanghai",
+        "*-*-* 08:34:00 Asia/Shanghai",
+        "*-*-* 19:40:00 Asia/Shanghai"
+      ]
+    },
+    "managerTimerCheckedAt": "2026-12-20T00:25:01.082435+00:00",
+    "managerTimerError": null
+  },
+  "archive": "319de4a5980c27d858d21bc32a4cc494a617975a8142f09e1ac5757feb033785",
+  "archiveCreatedAt": "2026-12-20T00:25:05.183724+00:00",
+  "archiveVerifiedAt": "2026-12-20T00:25:05.246674+00:00",
+  "files": 140,
+  "forwardEligible": true,
+  "originReceiptSha256": "0ef20de15195cc8da1e8ab9e3dc42c7d29050fb54b4dbd7bc7ffae544d14ba79"
+}
