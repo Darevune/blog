@@ -1,0 +1,50 @@
+[
+  {
+    "name": "official_510050",
+    "url": "https://yunhq.sse.com.cn:32042/v1/sh1/dayk/510050?begin=0&end=-1&period=day",
+    "referer": "https://www.sse.com.cn/",
+    "requested_at_utc": "2026-12-25T08:37:50.086680+00:00",
+    "status": 200,
+    "effective_url": "https://yunhq.sse.com.cn:32042/v1/sh1/dayk/510050?begin=0&end=-1&period=day",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 316271,
+    "sha256": "0ee4d88e90fbb4ecae01bc70e497ab58eb66af15a94b7950c278805c20a46c84"
+  },
+  {
+    "name": "sina_510050",
+    "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData?symbol=sh510050&scale=240&ma=no&datalen=1970",
+    "referer": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData?symbol=sh510050&scale=240&ma=no&datalen=1970",
+    "requested_at_utc": "2026-12-25T08:37:50.087089+00:00",
+    "status": 200,
+    "effective_url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData?symbol=sh510050&scale=240&ma=no&datalen=1970",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 201361,
+    "sha256": "6a22655d498864f7e9d469f78b807a1ac34f40d0863834377760c98c8e0cdc10"
+  },
+  {
+    "name": "sohu_510050",
+    "url": "https://q.stock.sohu.com/hisHq?code=cn_510050&start=20241209&end=20261030&stat=1&order=D&period=d&rt=json",
+    "referer": "https://q.stock.sohu.com/hisHq?code=cn_510050&start=20241209&end=20261030&stat=1&order=D&period=d&rt=json",
+    "requested_at_utc": "2026-12-25T08:37:50.087337+00:00",
+    "status": 200,
+    "effective_url": "https://q.stock.sohu.com/hisHq?code=cn_510050&start=20241209&end=20261030&stat=1&order=D&period=d&rt=json",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 44565,
+    "sha256": "2d47bdc2f3dd0c4fe17bc58be6c6e2ca42a04e95dfd42197aa3408fab8f6a760"
+  },
+  {
+    "name": "catalog_510050",
+    "url": "https://query.sse.com.cn/commonQuery.do?sqlId=COMMON_PL_JJXX_JJGG_NEW_L&isPagination=true&pageHelp.pageSize=1000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.endPage=1&pageHelp.cacheSize=1&SECURITY_CODE=510050&TITLE=&START_DATE=2025-01-06&END_DATE=2026-10-30",
+    "referer": "https://www.sse.com.cn/",
+    "requested_at_utc": "2026-12-25T08:37:50.087590+00:00",
+    "status": 200,
+    "effective_url": "https://query.sse.com.cn/commonQuery.do?sqlId=COMMON_PL_JJXX_JJGG_NEW_L&isPagination=true&pageHelp.pageSize=1000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.endPage=1&pageHelp.cacheSize=1&SECURITY_CODE=510050&TITLE=&START_DATE=2025-01-06&END_DATE=2026-10-30",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 43252,
+    "sha256": "ec94e1f8b99c55b3e73204f02185ac0826cf0a902417beafc9b1ad617294a81d"
+  }
+]
