@@ -9,6 +9,19 @@ from statistics import median
 from etf_research.publication import verify_bundle
 
 
+def distribution_sensitivity(days, closes, horizon):
+    ex_date = date(2025, 12, 17)
+    crosses = changes = 0
+    for i, start in enumerate(days):
+        end = bisect_left(days, start + timedelta(days=horizon))
+        if end == len(days):
+            break
+        if start < ex_date <= days[end]:
+            crosses += 1
+            changes += closes[end] < closes[i] <= closes[end] + Decimal('.08')
+    return crosses, changes
+
+
 def measure(days, closes, horizon):
     results, worst = [], Decimal(0)
     record = date(2025, 12, 16)
@@ -38,3 +51,4 @@ if __name__ == '__main__':
     for horizon in (30, 90, 365):
         n, losses, *values = measure(days, closes, horizon)
         print(horizon, n, losses, *(f'{v:.4%}' for v in values))
+        print('distribution', horizon, *distribution_sensitivity(days, closes, horizon))
