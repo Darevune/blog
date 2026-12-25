@@ -28,6 +28,17 @@ AVAILABLE = datetime.fromisoformat('2026-12-22T17:00:00+08:00')
 
 
 class ExchangeCalendarTests(unittest.TestCase):
+    def test_2027_primary_notices_agree_and_validate_weekdays(self):
+        folder = ROOT/'data/snapshots/calendar-2027-20261225T100223Z'
+        expected = [['01-01','01-03'],['02-05','02-13'],['04-03','04-05'],
+                    ['05-01','05-05'],['06-09','06-09'],['09-15','09-15'],['10-01','10-07']]
+        for source in ('sse','szse'):
+            body = (folder/f'{source}.body').read_bytes()
+            self.assertEqual(parse_notice(source,body,2027),expected)
+        from etf_research.exchange_calendar import notice_day
+        with self.assertRaisesRegex(ValueError,'weekday does not match'):
+            notice_day('1月4日（周二）',2027)
+
     def setUp(self):
         temporary = tempfile.TemporaryDirectory()
         self.addCleanup(temporary.cleanup)

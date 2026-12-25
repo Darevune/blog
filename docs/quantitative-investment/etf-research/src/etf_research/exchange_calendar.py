@@ -17,7 +17,8 @@ LOADER = 'src/etf_research/exchange_calendar.py'
 SOURCES = {'sse':'www.sse.com.cn','szse':'www.szse.cn'}
 HOLIDAYS = frozenset(('元旦','春节','清明节','劳动节','端午节','中秋节','国庆节'))
 DATE = r'(?:\d{4}年)?\d{1,2}月\d{1,2}日'
-STAMP = DATE+r'(?:[（(]星期[一二三四五六日天][）)])?'
+WEEKDAY_PREFIX = r'(?:星期|周)'
+STAMP = DATE+fr'(?:[（(]{WEEKDAY_PREFIX}[一二三四五六日天][）)])?'
 CLAUSE = re.compile(fr'^(?P<lower>{STAMP})(?:至(?P<upper>{STAMP}))?休市[，,。]'
                     fr'(?P<opens>{STAMP})(?:起)?照常开市(?:[。；;]|$)')
 WEEKDAYS = '一二三四五六日'
@@ -57,7 +58,9 @@ def official_url(name,url):
 
 
 def notice_day(text, year):
-    pieces = re.fullmatch(r'(?:(\d{4})年)?(\d{1,2})月(\d{1,2})日(?:[（(]星期([一二三四五六日天])[）)])?',text)
+    pieces = re.fullmatch(fr'(?:(\d{{4}})年)?(\d{{1,2}})月(\d{{1,2}})日(?:[（(]{WEEKDAY_PREFIX}([一二三四五六日天])[）)])?',text)
+    if pieces is None:
+        raise ValueError('Unrecognized official notice date')
     explicit,month,day,weekday = pieces.groups()
     actual = date(year if explicit is None else int(explicit),int(month),int(day))
     if weekday is not None and WEEKDAYS[actual.weekday()] != weekday.replace('天','日'):
