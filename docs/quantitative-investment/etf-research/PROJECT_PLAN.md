@@ -1,5 +1,7 @@
 # 项目计划与当前状态
 
+[逆回购占款共同窗](reports/2026-12-25-repo-settlement/README.md#共同窗占款天数审计)已核两品种各439个单笔起点，非滚动收益。
+
 [逆回购官方定盘样例](reports/2026-12-25-repo-settlement/README.md#官方定盘样例不是成交利率)已与项目日历对照，不算历史成交净收益。
 
 [逆回购计息边界](reports/2026-12-25-repo-settlement/README.md)通过节假日测试，尚无实际利率和券商可用时间证据。
