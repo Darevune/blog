@@ -22,20 +22,23 @@ def original_job(service, journal):
         logged = journal_time(entry)
         if entry.get('USER_UNIT')==service and entry.get('JOB_TYPE')=='start':
             if 'JOB_RESULT' in entry:
-                terminal.append((logged,entry['JOB_RESULT']))
+                terminal.append((logged,entry['JOB_RESULT'],entry.get('USER_INVOCATION_ID'),entry.get('_BOOT_ID')))
             else:
-                starts.append(logged)
+                starts.append((logged,entry.get('USER_INVOCATION_ID'),entry.get('_BOOT_ID')))
         message = entry.get('MESSAGE','')
         if (entry.get('_SYSTEMD_USER_UNIT')==service and entry.get('_TRANSPORT')=='stdout'
                 and isinstance(message,str) and message.startswith('{')):
-            summaries.append((logged,entry['_SYSTEMD_INVOCATION_ID'],json.loads(message)))
+            summaries.append((logged,entry['_SYSTEMD_INVOCATION_ID'],entry.get('_BOOT_ID'),json.loads(message)))
     if len(starts)!=1 or len(terminal)!=1 or len(summaries)!=1:
         raise ValueError(f'Expected one complete invocation of {service}')
-    logged, invocation, summary = summaries[0]
-    finished, state = terminal[0]
-    if state!='done' or not starts[0] <= logged <= finished:
+    logged, invocation, boot, summary = summaries[0]
+    started, start_id, start_boot = starts[0]
+    finished, state, finish_id, finish_boot = terminal[0]
+    if not invocation or not boot or (start_id, start_boot) != (invocation, boot) or (finish_id, finish_boot) != (invocation, boot):
+        raise ValueError(f'Original {service} journal rows do not bind the same invocation and boot')
+    if state!='done' or not started <= logged <= finished:
         raise ValueError(f'Original {service} invocation did not complete successfully')
-    return dict(invocationId=invocation,startedAt=starts[0].isoformat(),loggedAt=logged.isoformat(),
+    return dict(invocationId=invocation,startedAt=started.isoformat(),loggedAt=logged.isoformat(),
                 finishedAt=finished.isoformat(),result=state,summary=summary)
 
 

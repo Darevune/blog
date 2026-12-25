@@ -6,7 +6,7 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'scripts'))
 
-from audit_observation_night_release import BACKUP, SERVICE, TIMER, verify_night_jobs
+from audit_observation_night_release import BACKUP, SERVICE, TIMER, original_job, verify_night_jobs
 from etf_research.policy_events import instant
 
 
@@ -16,15 +16,26 @@ def stamp(moment):
 
 def journal(service, invocation, start, output):
     return [
-        dict(__REALTIME_TIMESTAMP=str(stamp(start)), USER_UNIT=service, JOB_TYPE='start'),
+        dict(__REALTIME_TIMESTAMP=str(stamp(start)), USER_UNIT=service, JOB_TYPE='start',
+             USER_INVOCATION_ID=invocation, _BOOT_ID='1'*32),
         dict(__REALTIME_TIMESTAMP=str(stamp(start+timedelta(seconds=2))), _SYSTEMD_USER_UNIT=service,
-             _SYSTEMD_INVOCATION_ID=invocation, _TRANSPORT='stdout', MESSAGE=json.dumps(output)),
+             _SYSTEMD_INVOCATION_ID=invocation, _BOOT_ID='1'*32, _TRANSPORT='stdout', MESSAGE=json.dumps(output)),
         dict(__REALTIME_TIMESTAMP=str(stamp(start+timedelta(seconds=3))), USER_UNIT=service,
-             JOB_TYPE='start', JOB_RESULT='done'),
+             JOB_TYPE='start', JOB_RESULT='done', USER_INVOCATION_ID=invocation, _BOOT_ID='1'*32),
     ]
 
 
 class NightReleaseTests(unittest.TestCase):
+    def test_rejects_mixed_invocation_or_boot_and_missing_manager_id(self):
+        slot = instant('2026-12-25T22:20:00+08:00')
+        for row, field, value in ((0,'USER_INVOCATION_ID','b'*32), (2,'_BOOT_ID','2'*32),
+                                  (2,'USER_INVOCATION_ID',None)):
+            with self.subTest(row=row, field=field, value=value):
+                records = journal(SERVICE,'a'*32,slot,{})
+                records[row][field] = value
+                with self.assertRaisesRegex(ValueError,'same invocation and boot'):
+                    original_job(SERVICE,records)
+
     def test_the_second_disk_backup_is_tied_to_the_same_export_invocation(self):
         day=date(2026,12,9)
         slot=instant('2026-12-09T22:20:00+08:00')
