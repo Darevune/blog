@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-12-23T00:52:21.819243+00:00",
+  "files": {
+    "PROTOCOL_OBSERVATION_V1.md": {
+      "sha256": "4ba1c8416a51e8b769d336dc86e4f42c034e52b7da744cde0001a319eefcc045",
+      "bytes": 7524
+    },
+    "config/research_observation.json": {
+      "sha256": "c1784343ca447dff3e482656924d5bf8329e40d483b14d4709ec09a9182b8f6d",
+      "bytes": 100
+    },
+    "data/snapshots/2026-11-04-calendar-08/calendar.json": {
+      "sha256": "950a3bfe2bab7ad484abc03aa27207bc70a49a4a144f495899cf1bd2aa10c8c6",
+      "bytes": 42763
+    },
+    "deploy/etf-research-decision.service": {
+      "sha256": "770c4f40174e354806e8486b29d9080164aa5f4af4cd925a011118dbd114a177",
+      "bytes": 574
+    },
+    "deploy/etf-research-decision.timer": {
+      "sha256": "94ff66b4453b6ad55c37830c4ba632e8710ab58f3379c78987e3fc55ca80b919",
+      "bytes": 220
+    },
+    "reports/research-decisions/2026-12-23/ae798fabb4dc49b1882e4b9e80692a07/records/decision.json": {
+      "sha256": "e550a986e92718f94a5941befdfe4e7abbffe53f08bd585234307bbdf8d00588",
+      "bytes": 5247
+    },
+    "reports/research-decisions/2026-12-23/ae798fabb4dc49b1882e4b9e80692a07/records/inputs.json": {
+      "sha256": "50d02baabf5e06fa3fce3a86a106b156d244255e0b9214f137a07a42abf9a946",
+      "bytes": 25558
+    },
+    "reports/research-decisions/2026-12-23/ae798fabb4dc49b1882e4b9e80692a07/records/manifest.json": {
+      "sha256": "43eca90c05c7c4b3be7c144790f572ecff4b8738d08a33a07c1a59f25e6655b2",
+      "bytes": 175
+    },
+    "scripts/audit_official_close.py": {
+      "sha256": "0ee9ace7f66ca857b1a565c1f63bfd2721aed9139c8a2440884e1e61e13114d0",
+      "bytes": 3810
+    },
+    "scripts/collect_market_state_pilot.py": {
+      "sha256": "f014981ac68619d1d44a8be58d4c8589d0b64847f13920404661ae6e94bd06d7",
+      "bytes": 2738
+    },
+    "scripts/collect_policy_etf_day.py": {
+      "sha256": "d7174b49450254cede6fc43726c0c5a6eb436832facc42b9f9dd80c4aa2c7812",
+      "bytes": 10819
+    },
+    "scripts/collect_sse_research_day.py": {
+      "sha256": "d5788a8e2d87ebffc57673131276d52d58d5cfe32f4fa924f08f8d663673019f",
+      "bytes": 9452
+    },
+    "scripts/etf_share_flow.py": {
+      "sha256": "dfee146a0de804608fb6163b5a4b9f896d00aced7c43173c4fee4fb6ea66e06a",
+      "bytes": 11355
+    },
+    "scripts/market_state_pilot.py": {
+      "sha256": "98a498abbd8d33521895c4a4dfb3fc66e92d938a8d0d2ba254ff2db33ac94777",
+      "bytes": 11307
+    },
+    "scripts/observation_archive.py": {
+      "sha256": "37f331b7f1460a941c67be8204644ce64e155714bdefece9e20a2cef6c1a409d",
+      "bytes": 8130
+    },
+    "scripts/observation_decision_status.py": {
+      "sha256": "3dfe46e5d2049642b12934b6f8476a957acc310463c3d5b830c2e322454d7e31",
+      "bytes": 4596
+    },
+    "scripts/observation_inputs.py": {
+      "sha256": "bdc16c310230b8f2eb92950d42fd256c962a201050df847d3bc9caa106eee176",
+      "bytes": 11390
+    },
+    "scripts/observation_policy_inputs.py": {
+      "sha256": "05d28021389e941f124e4594a997ce8cf6b74f6c416011bc9d5e314237ec2649",
+      "bytes": 5780
+    },
+    "scripts/observation_price_inputs.py": {
+      "sha256": "654c986464d211e505373032cced7865aefa1f4f91ddb88d8ecca076e3338e3b",
+      "bytes": 7245
+    },
+    "scripts/policy_source_watch.py": {
+      "sha256": "b4dd9ffeb5d511ec6de73869606ba82756c8b2ea74a30279d3925e4e13311b9b",
+      "bytes": 5546
+    },
+    "scripts/research_day_coverage.py": {
+      "sha256": "72a2f3c2eb076ac7c3e92390395cffe0b01a8fdca49a934ddb7f4abb0e72d0ad",
+      "bytes": 3641
+    },
+    "scripts/review_policy_observations.py": {
+      "sha256": "f2632fc4450d1f36b392f04166f2c7318e5f0448f44f1a7f3b0639c10685b73e",
+      "bytes": 13650
+    },
+    "scripts/run_research_observation.py": {
+      "sha256": "8af150e70c204d356d84afd7c22fc62ca15a47ba36a02009860352b90e53fa07",
+      "bytes": 15153
+    },
+    "scripts/seal_observation_decision.py": {
+      "sha256": "99c76cb78b16850521354e54f6ee7b0fd0fe7cab4bdabd8aaa097d36e3a6abb6",
+      "bytes": 10128
+    },
+    "src/etf_research/accounting.py": {
+      "sha256": "fb84f2a01632529287a5c24c26f3ee40f124d4717bfb902c83551036b546ad56",
+      "bytes": 9546
+    },
+    "src/etf_research/admission.py": {
+      "sha256": "0dc99f829b890ee3f07e9017646e20b047a9014df7c15f7a52dbe3d666364c81",
+      "bytes": 9107
+    },
+    "src/etf_research/baselines.py": {
+      "sha256": "6670f22463069640b23c1f72b3dcc0f531160781e2bc73cc61ce9cd7d24e3f5b",
+      "bytes": 6966
+    },
+    "src/etf_research/catalog_changes.py": {
+      "sha256": "af4703d815358ebe32183c9a2d8698f1b6ad53162b4b7a4064cba97612bfbff7",
+      "bytes": 2037
+    },
+    "src/etf_research/data.py": {
+      "sha256": "53ce725951c7ffecde8384eb838879c23b5110ddd41730519cf6eb3dddf7998c",
+      "bytes": 7145
+    },
+    "src/etf_research/evidence_archive.py": {
+      "sha256": "3ff5dc514014388b85be831c12a4437d99c5edba4af439c407caef02c025ae93",
+      "bytes": 20038
+    },
+    "src/etf_research/exchange_calendar.py": {
+      "sha256": "92f3111f6f7ddaf59e6eeec4b8daca4f16b142306228f087ef99339ce4ef1c4e",
+      "bytes": 9213
+    },
+    "src/etf_research/forward.py": {
+      "sha256": "dcc7f0d7c0e043dc4d15839f002bc933092ed956fc1dbec501eafbd1f7204456",
+      "bytes": 3818
+    },
+    "src/etf_research/http_capture.py": {
+      "sha256": "d185aa1ea21d12a14d01fb1821b8804831564dbc2c182d8896b7c0ae4651d6d5",
+      "bytes": 6747
+    },
+    "src/etf_research/observation_decision_receipt.py": {
+      "sha256": "19443023ec84010c36ac6a043cc58c83388c6b4b50fb960d94ea46d542ae688a",
+      "bytes": 5641
+    },
+    "src/etf_research/observation_experiment.py": {
+      "sha256": "7bc47907d78ed9700691f7f4334803993d2740856793ae185abc773210d951f7",
+      "bytes": 17069
+    },
+    "src/etf_research/observation_slots.py": {
+      "sha256": "b449b53ed4fabede060f42350389b271593d40b01035eedd564ec9a41aaeef04",
+      "bytes": 4754
+    },
+    "src/etf_research/official_history.py": {
+      "sha256": "7e77f15c444b648819d58f63a89d66100c4afeb2cb21e1997be0404c13afd14f",
+      "bytes": 1642
+    },
+    "src/etf_research/policy_events.py": {
+      "sha256": "24536a500bdf5162300e14c145fe39f5760c11d094c12195aa2e46b184c9d283",
+      "bytes": 8792
+    },
+    "src/etf_research/publication.py": {
+      "sha256": "abab082bc7b64f82a82fb23fa9a91e3bcf0bb9c5df98e83f0c6046aadffb6e6c",
+      "bytes": 3918
+    }
+  },
+  "new_objects": 3,
+  "new_bytes": 30980,
+  "restores_only_to_new_directory": true
+}

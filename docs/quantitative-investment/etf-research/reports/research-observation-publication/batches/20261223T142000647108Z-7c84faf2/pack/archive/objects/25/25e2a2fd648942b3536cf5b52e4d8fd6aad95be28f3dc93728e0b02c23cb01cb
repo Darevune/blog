@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "checkedAt": "2026-12-23T13:35:01.093873+00:00",
+  "status": "waiting_for_both_exchanges",
+  "sources": {
+    "sse": {
+      "url": "https://www.sse.com.cn/disclosure/dealinstruc/closed/list/",
+      "receivedAt": "2026-12-23T13:35:00.891095+00:00",
+      "httpStatus": 200,
+      "sha256": "a52a694ab1df016684d20e9a9234cb1cf5a20030b8c1dc7f07dc02c7b57468f7",
+      "status": "not_listed",
+      "candidates": []
+    },
+    "szse": {
+      "url": "https://www.szse.cn/api/search/content",
+      "receivedAt": "2026-12-23T13:35:01.076342+00:00",
+      "httpStatus": 200,
+      "sha256": "937424e50edbc983d0582840884c25159b0c6a0b0542a475a63b29128cde229e",
+      "status": "candidate",
+      "candidates": [
+        {
+          "url": "https://www.szse.cn/disclosure/notice/general/t20261223_624535.html",
+          "title": "关于2027年部分节假日休市安排的通知"
+        }
+      ]
+    }
+  },
+  "annualManifestSha256": null
+}

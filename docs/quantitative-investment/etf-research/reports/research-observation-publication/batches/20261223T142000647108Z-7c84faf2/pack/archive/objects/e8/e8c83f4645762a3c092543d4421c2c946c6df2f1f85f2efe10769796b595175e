@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-22",
+  "previousDate": "2026-12-21",
+  "scope": "SSE A-share and STAR turnover, SSE exchange-wide margin",
+  "status": "full_capture",
+  "historicalPointInTime": false,
+  "researchOnly": true,
+  "receivedAt": "2026-12-23T00:25:04.109486+00:00",
+  "featureReadyAt": "2026-12-23T00:25:04.111294+00:00",
+  "checkedAt": "2026-12-23T00:25:04.111294+00:00",
+  "publishedAt": null,
+  "turnoverCny": "644756000000.00",
+  "margin": {
+    "financingBalanceCny": 1151441495267,
+    "financingBuyCny": 72618540003,
+    "financingRepaymentCny": 77825606022,
+    "balanceIdentity": {
+      "status": "mismatch",
+      "expectedBalanceCny": "1151441495268",
+      "residualCny": "-1"
+    },
+    "reconciledFinancingNetCny": null,
+    "stockFinancingBuyCny": 52983404026,
+    "financingBuyShare": "0.08217589914013983584487775220"
+  },
+  "relativeTurnover20": null,
+  "breadth": null,
+  "issues": {}
+}
