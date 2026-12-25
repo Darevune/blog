@@ -1,7 +1,10 @@
-"""Calendar-only split for the pre-registered historical ETF comparison."""
+"""Calendar and input gates for the pre-registered historical ETF comparison."""
 from dataclasses import dataclass
+from datetime import datetime, time
+from decimal import Decimal
 
-from .observation_experiment import HORIZON, Window, windows
+from .observation_experiment import HORIZON, SYMBOLS, Window, sleeve_inputs, total_return_levels, windows
+from .policy_events import TZ
 
 
 @dataclass(frozen=True)
@@ -36,3 +39,42 @@ def historical_folds(sessions, years=range(2021, 2027)):
         training = tuple(w for w in candidates if w.last < sessions[start])
         folds.append(HistoricalFold(year, training, testing, sessions[end:stop]))
     return tuple(folds)
+
+
+def historical_features(data, window):
+    """Six close-based inputs; reconstructed history is not a live receipt.
+
+    Date-only notices from the execution date cannot prove 08:55 awareness.
+    Refuse a window with a known but not yet admissible in-window distribution
+    rather than silently treating it as zero.
+    """
+    anchor = data.sessions.index(window.anchor)
+    days = data.sessions[max(anchor-20, 0):anchor+1]
+    if len(days) != 21:
+        return None
+    features = []
+    for symbol in SYMBOLS:
+        bars = [data.bars.get(symbol, {}).get(day) for day in days]
+        if any(bar is None or bar.day != day or bar.price_mode != 'unadjusted'
+               for day, bar in zip(days, bars, strict=True)):
+            return None
+        amounts = dict.fromkeys(days[1:], Decimal(0))
+        for event in data.dividends:
+            if event.symbol == symbol and event.ex_date in amounts:
+                if event.announcement_date >= window.entry:
+                    return None
+                amounts[event.ex_date] += event.per_share
+        features.extend(sleeve_inputs(total_return_levels([bar.close for bar in bars],
+                                                           list(amounts.values()))))
+    return tuple(features)
+
+
+def training_label_visible(window, ready_at, test_start):
+    """Require a completed window and strictly pre-fold evidence availability."""
+    if ready_at is None:
+        return False
+    if ready_at.utcoffset() is None:
+        raise ValueError('Label readiness must carry a time zone')
+    floor = datetime.combine(window.last, time(16), TZ)
+    boundary = datetime.combine(test_start, time.min, TZ)
+    return floor <= ready_at < boundary
