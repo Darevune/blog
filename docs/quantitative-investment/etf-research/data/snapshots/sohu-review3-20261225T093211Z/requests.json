@@ -1,0 +1,50 @@
+[
+  {
+    "name": "sohu_511010",
+    "url": "https://q.stock.sohu.com/hisHq?code=cn_511010&start=20261211&end=20261225&stat=1&order=D&period=d&rt=json",
+    "referer": "https://q.stock.sohu.com/hisHq?code=cn_511010&start=20261211&end=20261225&stat=1&order=D&period=d&rt=json",
+    "requested_at_utc": "2026-12-25T09:32:11.538799+00:00",
+    "status": 503,
+    "effective_url": "https://q.stock.sohu.com/hisHq?code=cn_511010&start=20261211&end=20261225&stat=1&order=D&period=d&rt=json",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 206,
+    "sha256": "1e2ea44c8bb71ad3a3195b4625c66b931827a2eb5e4099533860bf4270f67bcb"
+  },
+  {
+    "name": "sohu_512100",
+    "url": "https://q.stock.sohu.com/hisHq?code=cn_512100&start=20261211&end=20261225&stat=1&order=D&period=d&rt=json",
+    "referer": "https://q.stock.sohu.com/hisHq?code=cn_512100&start=20261211&end=20261225&stat=1&order=D&period=d&rt=json",
+    "requested_at_utc": "2026-12-25T09:32:11.539104+00:00",
+    "status": 503,
+    "effective_url": "https://q.stock.sohu.com/hisHq?code=cn_512100&start=20261211&end=20261225&stat=1&order=D&period=d&rt=json",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 206,
+    "sha256": "1e2ea44c8bb71ad3a3195b4625c66b931827a2eb5e4099533860bf4270f67bcb"
+  },
+  {
+    "name": "sohu_513180",
+    "url": "https://q.stock.sohu.com/hisHq?code=cn_513180&start=20261211&end=20261225&stat=1&order=D&period=d&rt=json",
+    "referer": "https://q.stock.sohu.com/hisHq?code=cn_513180&start=20261211&end=20261225&stat=1&order=D&period=d&rt=json",
+    "requested_at_utc": "2026-12-25T09:32:11.539433+00:00",
+    "status": 200,
+    "effective_url": "https://q.stock.sohu.com/hisHq?code=cn_513180&start=20261211&end=20261225&stat=1&order=D&period=d&rt=json",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 1335,
+    "sha256": "e58209bc047b9d78ad6862c144fa92b47462d77090bccc3163b3cd9fe795af1f"
+  },
+  {
+    "name": "sohu_518880",
+    "url": "https://q.stock.sohu.com/hisHq?code=cn_518880&start=20261211&end=20261225&stat=1&order=D&period=d&rt=json",
+    "referer": "https://q.stock.sohu.com/hisHq?code=cn_518880&start=20261211&end=20261225&stat=1&order=D&period=d&rt=json",
+    "requested_at_utc": "2026-12-25T09:32:11.539768+00:00",
+    "status": 503,
+    "effective_url": "https://q.stock.sohu.com/hisHq?code=cn_518880&start=20261211&end=20261225&stat=1&order=D&period=d&rt=json",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 206,
+    "sha256": "1e2ea44c8bb71ad3a3195b4625c66b931827a2eb5e4099533860bf4270f67bcb"
+  }
+]
