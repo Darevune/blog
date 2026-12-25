@@ -1,0 +1,26 @@
+[
+  {
+    "name": "sse",
+    "url": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_10841920.shtml",
+    "referer": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_10841920.shtml",
+    "requested_at_utc": "2026-12-25T10:02:23.893393+00:00",
+    "status": 200,
+    "effective_url": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_10841920.shtml",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 29114,
+    "sha256": "90ae1b77491a42aaa8054f477da772fa3a68843eff2c59b0e5b31f2de507418c"
+  },
+  {
+    "name": "szse",
+    "url": "https://www.szse.cn/disclosure/notice/t20261223_624535.html",
+    "referer": "https://www.szse.cn/disclosure/notice/t20261223_624535.html",
+    "requested_at_utc": "2026-12-25T10:02:23.893654+00:00",
+    "status": 200,
+    "effective_url": "https://www.szse.cn/disclosure/notice/t20261223_624535.html",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 41784,
+    "sha256": "ac3be094ed0e4bdc96e304b8ab294dbb73e66424eb07b104db9541bee68f50bb"
+  }
+]
