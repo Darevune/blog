@@ -43,9 +43,11 @@ if extra:
     if any(r not in days or e not in days for r,e,_ in dividends['511260']):
         raise ValueError('Distribution outside common calendar')
 
+cash_rates = (D('.01'), D('.015'), D('.02'))
 for term in (30,90,365):
     for code,series in series_by_code.items():
         returns,drawdowns=[],[]
+        cash_wins = [0]*len(cash_rates)
         for i,start in enumerate(days):
             j=bisect_left(days,start+timedelta(days=term))
             if j==len(days): break
@@ -56,5 +58,9 @@ for term in (30,90,365):
                 peak=max(peak,value)
                 loss=max(loss,1-value/peak)
             returns.append(value/series[start].close-1)
+            elapsed = (days[j]-start).days
+            for k,rate in enumerate(cash_rates):
+                cash_wins[k] += returns[-1] > rate*elapsed/365
             drawdowns.append(loss)
         print(term,code,len(returns),sum(x<0 for x in returns),*[f'{100*x:.4f}%' for x in (median(returns),min(returns),max(drawdowns))])
+        print('strictly above hypothetical cash at 1%, 1.5%, 2%:',*cash_wins)
