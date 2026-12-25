@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-16",
+  "startedAt": "2026-12-17T00:25:00.878951+00:00",
+  "trigger": {
+    "unit": "etf-research-observation.timer",
+    "invocationId": "6d241ae13bed48e589133fd87559a613",
+    "timerRealtimeUsec": 1796989200572980,
+    "managerTimer": {
+      "lastTriggerUsec": 1797467100573087,
+      "calendar": [
+        "*-*-* 08:25:00 Asia/Shanghai",
+        "*-*-* 08:34:00 Asia/Shanghai",
+        "*-*-* 19:40:00 Asia/Shanghai"
+      ]
+    },
+    "managerTimerCheckedAt": "2026-12-17T00:25:00.802904+00:00",
+    "managerTimerError": null
+  }
+}

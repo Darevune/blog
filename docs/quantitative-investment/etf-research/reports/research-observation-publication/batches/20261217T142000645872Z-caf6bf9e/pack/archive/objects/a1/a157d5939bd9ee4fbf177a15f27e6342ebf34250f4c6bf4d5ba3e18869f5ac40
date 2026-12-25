@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-17",
+  "startedAt": "2026-12-17T11:40:00.945514+00:00",
+  "trigger": {
+    "unit": "etf-research-observation.timer",
+    "invocationId": "6b772b1076b6497b9c82feec851d19c7",
+    "timerRealtimeUsec": 1796989200572980,
+    "managerTimer": {
+      "lastTriggerUsec": 1797507600572962,
+      "calendar": [
+        "*-*-* 08:25:00 Asia/Shanghai",
+        "*-*-* 08:34:00 Asia/Shanghai",
+        "*-*-* 19:40:00 Asia/Shanghai"
+      ]
+    },
+    "managerTimerCheckedAt": "2026-12-17T11:40:00.855710+00:00",
+    "managerTimerError": null
+  },
+  "finishedAt": "2026-12-17T11:40:03.692377+00:00",
+  "phase": "partial",
+  "errors": {},
+  "coverage": {
+    "schemaVersion": 1,
+    "date": "2026-12-17",
+    "decisionAt": "2026-12-17T11:40:03.224281+00:00",
+    "runKind": "validation",
+    "researchOnly": true,
+    "forwardEligible": false,
+    "policy": {
+      "status": "archived",
+      "candidateCount": 10,
+      "uniqueRevisionKeys": [
+        "0a82550147de886734dd1bd3353d21afd53fa39885ccbfc3e66257e66bafd675",
+        "2f40401cbd0cd4b8ef3318b91e2f92e2c83a433a3ed13c32eb195d092ccfc978",
+        "366d90997a11bd281bfd4be6afeb0bcdced49377e032bbcbad7cae5ea31cc1aa",
+        "39bf642c38907031839b80ce0426fa2d267b77a91c72b48a1a3af17bc6555f9a",
+        "45d922c8ec5580a84b6bfce5c9ea72108e1b9b092fcf1f0dcaa04a0c2771430e",
+        "744ccee48dd562fb5e8a7b5119f0b419a169e3ef4c6314c588273860fbf35da0",
+        "7dcd6194fc8bc0ae5505b1f7a19ffa30b96feaf72ea19c03fd842fa52d5ebc8f",
+        "986a5f3621a19b3bde44367ed8bbf7567c2f0bdbdeb951e2af21b77f73e58b53",
+        "b9c825722eff1ee5d1c5e3663d8a0d814833b7201633affb4cb49412184dee04",
+        "fc55e371391118189f9f9d5dc6b6379530609624ddca9aa0cc4a954fc85c26fa"
+      ],
+      "signalEligibleCount": 0,
+      "issues": {}
+    },
+    "etf": {
+      "510300": {
+        "status": "unknown",
+        "issues": {
+          "shares_20261217": "Cleared units absent or incomplete",
+          "nav_2026-12-17": "Same-valuation-date manager NAV is absent or unverified"
+        },
+        "estimatedNetSubscriptionCny": null,
+        "featureReadyAt": null
+      },
+      "511010": {
+        "status": "unknown",
+        "issues": {
+          "shares_20261217": "Cleared units absent or incomplete",
+          "nav_2026-12-17": "Same-valuation-date manager NAV is absent or unverified"
+        },
+        "estimatedNetSubscriptionCny": null,
+        "featureReadyAt": null
+      }
+    },
+    "market": {
+      "status": "partial_capture",
+      "turnoverCny": "624872000000.00",
+      "margin": null,
+      "featureReadyAt": "2026-12-17T11:40:03.198431+00:00",
+      "issues": {
+        "margin": "Incomplete or inconsistent adjacent-session financing summary"
+      }
+    },
+    "evidence": {
+      "policyEtf": {
+        "path": "reports/research-observation/runs/2026-12-17/20261217T114000Z-9bc2f2a1/inputs/20261217T114000Z-0909de89-policy-etf-day",
+        "manifestSha256": "8da2f632681a3f3725fab68f2ef4835fb0ff947452b8a4698dfb3de7385ddfa3"
+      },
+      "sse": {
+        "path": "reports/research-observation/runs/2026-12-17/20261217T114000Z-9bc2f2a1/inputs/20261217T114002Z-be969332-sse-research-day",
+        "manifestSha256": "e444e1299db899e34f5e14236e6ff4d8abc3cf8e9104032a602c836e2fdb2b88"
+      }
+    }
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "invocation": "966d7b5eab234b6db149de45a9ea5d45",
+  "timer": "etf-research-label.timer",
+  "computedAt": "2026-12-17T12:15:04.554790+00:00",
+  "codeSha256": {
+    "src/etf_research/exchange_calendar.py": "92f3111f6f7ddaf59e6eeec4b8daca4f16b142306228f087ef99339ce4ef1c4e",
+    "PROTOCOL_OBSERVATION_V1.md": "4ba1c8416a51e8b769d336dc86e4f42c034e52b7da744cde0001a319eefcc045",
+    "scripts/seal_observation_labels.py": "5ca58a938cd8002fab2bc488fdd8068b89ef651c07509192e21460ec35a82c86",
+    "scripts/observation_labels.py": "8375257d1d7ccef420d5387413872cfee8af1ff016e642b39dfe6860bc464d44",
+    "scripts/observe_opening_quotes.py": "3fdc86a4cf95691837e1f125e2055198f7233c7cc95373cf98b5a4bc72062e74",
+    "scripts/observation_price_inputs.py": "654c986464d211e505373032cced7865aefa1f4f91ddb88d8ecca076e3338e3b",
+    "scripts/observation_decision_status.py": "3dfe46e5d2049642b12934b6f8476a957acc310463c3d5b830c2e322454d7e31",
+    "deploy/etf-research-label.timer": "e80535a309adb9d03639e2442a0202fd0a2dea5059a1194d62414526d4e01cd1",
+    "deploy/etf-research-label.service": "ad73b25d4f6e82b2440d0aace0d32220431b836e67ae2f399eadfc14d8a22b19",
+    "scripts/audit_official_close.py": "0ee9ace7f66ca857b1a565c1f63bfd2721aed9139c8a2440884e1e61e13114d0",
+    "src/etf_research/observation_experiment.py": "7bc47907d78ed9700691f7f4334803993d2740856793ae185abc773210d951f7",
+    "src/etf_research/observation_decision_receipt.py": "19443023ec84010c36ac6a043cc58c83388c6b4b50fb960d94ea46d542ae688a",
+    "src/etf_research/admission.py": "0dc99f829b890ee3f07e9017646e20b047a9014df7c15f7a52dbe3d666364c81",
+    "src/etf_research/data.py": "53ce725951c7ffecde8384eb838879c23b5110ddd41730519cf6eb3dddf7998c",
+    "src/etf_research/official_history.py": "7e77f15c444b648819d58f63a89d66100c4afeb2cb21e1997be0404c13afd14f",
+    "src/etf_research/accounting.py": "fb84f2a01632529287a5c24c26f3ee40f124d4717bfb902c83551036b546ad56",
+    "src/etf_research/baselines.py": "6670f22463069640b23c1f72b3dcc0f531160781e2bc73cc61ce9cd7d24e3f5b",
+    "src/etf_research/forward_timer.py": "0927132b46aca370dc2999babbd270d537295513807bf3dabcf0289c0949fbb4",
+    "src/etf_research/observation_slots.py": "b449b53ed4fabede060f42350389b271593d40b01035eedd564ec9a41aaeef04",
+    "src/etf_research/policy_events.py": "24536a500bdf5162300e14c145fe39f5760c11d094c12195aa2e46b184c9d283",
+    "data/snapshots/2026-11-04-calendar-08/calendar.json": "950a3bfe2bab7ad484abc03aa27207bc70a49a4a144f495899cf1bd2aa10c8c6"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "mode": "scheduled_candidate",
+    "entryDay": "2026-12-11",
+    "anchorDay": "2026-12-10",
+    "sessions": [
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17"
+    ],
+    "lastSession": "2026-12-17",
+    "observedAt": "2026-12-17T12:15:01.169690+00:00",
+    "notBefore": "2026-12-17T16:00:00+08:00",
+    "decision": {
+      "path": "reports/research-decisions/2026-12-11/a7aa593771e9471eb65637ce8239b7cb",
+      "archiveSha256": "a9712cd4f1777f84bc53b6e14f2d828c0910b0f24266b281152586ac9443994f",
+      "receiptSha256": "98d494645b70cc7288089b7dea699aca515c0e5a651ea2f1ec2270350d487669",
+      "availableVariants": {
+        "baseline": true,
+        "policy": true,
+        "etf": true,
+        "margin": true,
+        "combined": true
+      }
+    },
+    "prices": {
+      "2026-12-10": {
+        "readyAt": "2026-12-10T09:10:18.094873+00:00",
+        "evidence": [
+          {
+            "root": "prices",
+            "path": "reports/operations/20261210T091000Z-6d9f11b0/manifest.json",
+            "sha256": "59d70590c479d54667e5c152bc039a1152712834cedf0f4aafa893d60efb1ebe"
+          },
+          {
+            "root": "prices",
+            "path": "reports/daily/20261210T171001-45ec3e86/manifest.json",
+            "sha256": "37ab2ba390d47db8d2ff1333769a8302440ca0cd7985fd6d2c4e7ba32303e208"
+          },
+          {
+            "root": "prices",
+            "path": "data/snapshots/20261210T171001-45ec3e86-prices/manifest.json",
+            "sha256": "4cb40d04991452ed7e92738169f338b2a095c72923473f5e12e08172062b1f74"
+          },
+          {
+            "root": "prices",
+            "path": "data/snapshots/20261210T171001-45ec3e86-official/manifest.json",
+            "sha256": "9d1f4130bc6532baa4815c1e99908be1a3b5b8348d9ea839524b080516129e42"
+          }
+        ]
+      },
+      "2026-12-11": {
+        "readyAt": "2026-12-11T09:10:16.901205+00:00",
+        "evidence": [
+          {
+            "root": "prices",
+            "path": "reports/operations/20261211T091000Z-fb21b046/manifest.json",
+            "sha256": "54cdd77f16f6f560c50a0a007215fdd699af5e8ed7f1c72562604678786ab3c5"
+          },
+          {
+            "root": "prices",
+            "path": "reports/daily/20261211T171001-0fafe10f/manifest.json",
+            "sha256": "1501b8d783487e2531f53d44062b549195cfa9ab6036cce297957694bd9e054d"
+          },
+          {
+            "root": "prices",
+            "path": "data/snapshots/20261211T171001-0fafe10f-prices/manifest.json",
+            "sha256": "ac2cf434089d6925f7910abe10e32e767587f0f8c3c3882798e14e642f68dfba"
+          },
+          {
+            "root": "prices",
+            "path": "data/snapshots/20261211T171001-0fafe10f-official/manifest.json",
+            "sha256": "6fdea1aaeca503d5e99159d4618322cfe0bb49fe5331a7b648f1f9f5435f7571"
+          }
+        ]
+      },
+      "2026-12-14": {
+        "readyAt": "2026-12-14T09:10:17.589440+00:00",
+        "evidence": [
+          {
+            "root": "prices",
+            "path": "reports/operations/20261214T091000Z-881a6ff4/manifest.json",
+            "sha256": "901d3b31d47b6e078ac828f5423d2aa020c5a32ed2ebb3c1024d687d6b8a916f"
+          },
+          {
+            "root": "prices",
+            "path": "reports/daily/20261214T171001-21be5604/manifest.json",
+            "sha256": "0a4c4501d176fdc60b35ad58212e7aa24051e1d64b74142d12754bd18284a154"
+          },
+          {
+            "root": "prices",
+            "path": "data/snapshots/20261214T171001-21be5604-prices/manifest.json",
+            "sha256": "03b71962620e82898564d1fce529e8c8a5677f345e946c6603ec023259c62b21"
+          },
+          {
+            "root": "prices",
+            "path": "data/snapshots/20261214T171001-21be5604-official/manifest.json",
+            "sha256": "2fe2e66a9939271d617144fc9eb063ce1ff869f3f91afbd340f1d954282c0806"
+          }
+        ]
+      },
+      "2026-12-15": {
+        "readyAt": "2026-12-15T09:10:18.829482+00:00",
+        "evidence": [
+          {
+            "root": "prices",
+            "path": "reports/operations/20261215T091000Z-8156f9dd/manifest.json",
+            "sha256": "4691dcf39038ac5ef13eced186939238a1915f7296cf02b9e30467604817fc7c"
+          },
+          {
+            "root": "prices",
+            "path": "reports/daily/20261215T171001-089666a7/manifest.json",
+            "sha256": "3570ea1d84209ae22e3ecf08f3e0f3d4ff19aaa855cb2c089919fca04d3a9bbb"
+          },
+          {
+            "root": "prices",
+            "path": "data/snapshots/20261215T171001-089666a7-prices/manifest.json",
+            "sha256": "5fe66177af200c20e35e548818c8c3fb1075a23cb9f5b036f7d55e82d0e18534"
+          },
+          {
+            "root": "prices",
+            "path": "data/snapshots/20261215T171001-089666a7-official/manifest.json",
+            "sha256": "55ef2c55d9d12c34102ffc911d8e831ebcc9ed225d59423bc94f396e61bc3696"
+          }
+        ]
+      },
+      "2026-12-16": {
+        "readyAt": "2026-12-16T09:10:19.069663+00:00",
+        "evidence": [
+          {
+            "root": "prices",
+            "path": "reports/operations/20261216T091000Z-e980f916/manifest.json",
+            "sha256": "5f629eb453f4ad4b0bd3cfcce4cbd6c309d39729366f9b75f77e90a848a707ff"
+          },
+          {
+            "root": "prices",
+            "path": "reports/daily/20261216T171001-d9740761/manifest.json",
+            "sha256": "d75539f1769a0623f64949f7bc52238a7a56f242cac94440f72e26b8b33a9669"
+          },
+          {
+            "root": "prices",
+            "path": "data/snapshots/20261216T171001-d9740761-prices/manifest.json",
+            "sha256": "81b13b39cbf0467a8c42dbbeec4b22700fceea04bd7281b586db1c2e972f6162"
+          },
+          {
+            "root": "prices",
+            "path": "data/snapshots/20261216T171001-d9740761-official/manifest.json",
+            "sha256": "891b825e73c64cc1ffd7a93c2cd962eabb7870865f0afee3eaca76f169e989de"
+          }
+        ]
+      }
+    },
+    "openingEvidence": [
+      {
+        "readyAt": "2026-12-11T01:26:01.004022+00:00",
+        "receipt": "reports/research-opening/2026-12-11/30c08a8e804042458934a9cfe6cf44d7/receipt.json",
+        "receiptSha256": "1d551726a0b6b024df724a958dbc6ee4eabd9486ef71e589c034a9e598d99b24",
+        "archiveSha256": "bf677655fe24fce5a4b90d143dc462855b50027d48c91ee45fd691c4a66f4171"
+      },
+      {
+        "readyAt": "2026-12-11T01:28:00.966780+00:00",
+        "receipt": "reports/research-opening/2026-12-11/bedaf51288444674b6c2e53776538b40/receipt.json",
+        "receiptSha256": "2d5705228dddfd3c0140cba155d6d1caa987d2cd615e6256ef7478117b4b3940",
+        "archiveSha256": "6589922bbe4866c876998ecc3ba193a86a58aec58ca2100ff0c06e21405fbe44"
+      }
+    ],
+    "openingIssues": [],
+    "opening": {},
+    "gaps": {
+      "2026-12-17": {
+        "reason": "price_evidence_not_ready"
+      }
+    },
+    "labels": null,
+    "priceEvidenceVersion": 2,
+    "status": "evidence_missing"
+  },
+  "trigger": {
+    "unit": "etf-research-label.timer",
+    "invocationId": "966d7b5eab234b6db149de45a9ea5d45",
+    "timerRealtimeUsec": 1796991300573219,
+    "startedAt": "2026-12-17T12:15:00.829936+00:00",
+    "manager_clock": {
+      "timer": "etf-research-label.timer",
+      "service": "etf-research-label.service",
+      "invocation_id": "966d7b5eab234b6db149de45a9ea5d45",
+      "last_trigger_usec": 1797509700573044,
+      "start_limit_interval_usec": 10000000
+    },
+    "manager_clock_error": null,
+    "manager_clock_checked_at": "2026-12-17T12:15:00.848128+00:00"
+  }
+}
