@@ -6,7 +6,9 @@ import unittest
 
 from etf_research.accounting import Dividend
 from etf_research.data import Dataset, RawBar
-from etf_research.historical_oos import historical_features, historical_folds, training_label_visible
+from etf_research.historical_oos import (
+    historical_execution, historical_features, historical_folds, training_label_visible,
+)
 from etf_research.observation_experiment import SYMBOLS, Window
 from etf_research.policy_events import TZ
 
@@ -66,3 +68,24 @@ class HistoricalInputTests(unittest.TestCase):
         self.assertFalse(training_label_visible(self.window, datetime.combine(start, time.min, TZ), start))
         with self.assertRaisesRegex(ValueError, 'time zone'):
             training_label_visible(self.window, floor.replace(tzinfo=None), start)
+
+    def test_execution_distinguishes_missing_marks_from_range_rejection(self):
+        run = lambda data: historical_execution(data, self.window, weight=Decimal('.5'), scenario='base')
+        self.assertIsNone(run(self.data))
+        for series in self.data.bars.values():
+            for day in self.window.sessions:
+                series[day] = RawBar(day, *(Decimal(100),)*4)
+        result = run(self.data)
+        self.assertEqual(result['terminalReturn'], 0)
+        self.assertEqual({order['reason'] for order in result['orders'].values()}, {'outside_daily_range'})
+
+    def test_known_ex_date_blocks_entry_without_early_dividend_entitlement(self):
+        for series in self.data.bars.values():
+            for day in self.window.sessions:
+                series[day] = RawBar(day, Decimal(100), Decimal(101), Decimal(99), Decimal(100))
+        event = Dividend(SYMBOLS[0], self.days[19], self.days[20], self.days[21], self.days[22], Decimal(1))
+        result = historical_execution(replace(self.data, dividends=(event,)), self.window,
+                                      weight=Decimal('.5'), scenario='base')
+        self.assertEqual(result['orders'][SYMBOLS[0]]['reason'], 'known_ex_dividend_day')
+        self.assertEqual(result['dividendReceivable'], 0)
+        self.assertGreater(result['commission'], 0)

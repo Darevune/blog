@@ -3,7 +3,9 @@ from dataclasses import dataclass
 from datetime import datetime, time
 from decimal import Decimal
 
-from .observation_experiment import HORIZON, SYMBOLS, Window, sleeve_inputs, total_return_levels, windows
+from .observation_experiment import (
+    HORIZON, SYMBOLS, Window, five_day_label, sleeve_inputs, total_return_levels, windows,
+)
 from .policy_events import TZ
 
 
@@ -78,3 +80,19 @@ def training_label_visible(window, ready_at, test_start):
     floor = datetime.combine(window.last, time(16), TZ)
     boundary = datetime.combine(test_start, time.min, TZ)
     return floor <= ready_at < boundary
+
+
+def historical_execution(data, window, *, weight, scenario):
+    """Daily-bar execution sensitivity, not independently confirmed opening fills.
+
+    In the absence of archived opening status, a verified opening print is
+    the scenario input. A date-only ex-date notice on entry is ambiguous;
+    exclude that entire paired window rather than assume tradability.
+    """
+    opening = dict.fromkeys(SYMBOLS, 'tradable')
+    for event in data.dividends:
+        if event.symbol in opening and event.ex_date == window.entry:
+            if event.announcement_date >= window.entry:
+                return None
+            opening[event.symbol] = 'known_ex_dividend_day'
+    return five_day_label(data, window, opening, weight=weight, scenario=scenario)
