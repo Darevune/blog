@@ -38,6 +38,12 @@ for d in (11, 14, 15, 16, 17):
     old = read(obs/'reports/research-labels'/str(entry)/'1a6dfaf1a1324f2197bf1ac7080b35f3/records/label.json')['payload']
     x = assemble_label(price, obs, archive, entry, instant(old['observedAt']),
                        decision_folder=obs/old['decision']['path'], allow_catchup=True)
+    if sys.argv[5:] == ['expect-changed-distribution']:
+        assert x['status'] == 'evidence_missing' and x['labels'] is None
+        assert x['gaps']['2026-12-17'] == {
+            'reason': 'price_evidence_invalid', 'error': 'Reviewed distribution evidence changed'}
+        print('Altered distribution response rejected in the isolated replay')
+        break
     assert x['status'] == 'evidence_complete' and x['labels'] and not x['gaps']
     assert (x['decision'], x['sessions']) == (old['decision'], old['sessions'])
     print(entry, hashlib.sha256(encoded(x)).hexdigest())
@@ -86,11 +92,19 @@ def main():
         isolated = ['bwrap', '--unshare-net', '--clearenv', '--chdir', '/']
         for path in mounts:
             isolated += ['--ro-bind', path, path]
-        result = subprocess.check_output(isolated + ['--ro-bind', str(restored), '/replay', '--']
-                                         + python + ['/replay/0', '/replay/1', '/replay/2', ''])
+        mounted = isolated + ['--ro-bind', str(restored), '/replay']
+        replay = ['--'] + python + ['/replay/0', '/replay/1', '/replay/2', '']
+        result = subprocess.check_output(mounted + replay)
         assert result == baseline
+        response = '0/data/snapshots/20261217T125608Z-511010-fhsp/response.body'
+        assert (restored/response).stat().st_size > 0
+        empty = work/'empty-response'
+        empty.touch(exist_ok=False)
+        rejected = subprocess.check_output(mounted + ['--ro-bind', str(empty), '/replay/'+response]
+                                           + replay + ['expect-changed-distribution'])
         print(len(files), size, sealed['snapshot'])
         print(result.decode(), end='')
+        print(rejected.decode(), end='')
 
 
 if __name__ == '__main__':
