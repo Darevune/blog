@@ -1,5 +1,7 @@
 # 项目计划与当前状态
 
+[逆回购接续现金门槛](reports/2026-12-25-repo-settlement/README.md#模拟现金复用门槛)覆盖时区与同秒边界，未接入冻结账户。
+
 [逆回购费用与可用性](reports/2026-12-25-repo-settlement/README.md#费用与资金可用性证据边界)区分交易所暂免费用、券商佣金与到账时点；未准入滚动净收益。
 
 [逆回购费用情景](reports/2026-12-25-repo-settlement/README.md#费用情景)已算，券商实费及成交仍待补证。
