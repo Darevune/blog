@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "checkedAt": "2026-12-24T13:35:01.307151+00:00",
+  "status": "annual_pair_unverified",
+  "sources": {
+    "sse": {
+      "url": "https://www.sse.com.cn/disclosure/dealinstruc/closed/list/",
+      "receivedAt": "2026-12-24T13:35:00.757489+00:00",
+      "httpStatus": 200,
+      "sha256": "947bfc77a73cb9ea917ca63bee75e309a17507cfc093d8a82abcdd9363741d2c",
+      "status": "candidate",
+      "candidates": [
+        {
+          "url": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_10841920.shtml",
+          "title": "关于上海证券交易所2027年部分节假日休市安排的通知"
+        }
+      ]
+    },
+    "szse": {
+      "url": "https://www.szse.cn/api/search/content",
+      "receivedAt": "2026-12-24T13:35:00.943617+00:00",
+      "httpStatus": 200,
+      "sha256": "937424e50edbc983d0582840884c25159b0c6a0b0542a475a63b29128cde229e",
+      "status": "candidate",
+      "candidates": [
+        {
+          "url": "https://www.szse.cn/disclosure/notice/general/t20261223_624535.html",
+          "title": "关于2027年部分节假日休市安排的通知"
+        }
+      ]
+    }
+  },
+  "annualManifestSha256": null
+}

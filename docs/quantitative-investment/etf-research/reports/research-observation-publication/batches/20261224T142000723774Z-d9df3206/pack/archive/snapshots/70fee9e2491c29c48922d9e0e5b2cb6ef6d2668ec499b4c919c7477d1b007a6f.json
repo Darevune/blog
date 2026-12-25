@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-12-24T01:28:00.877699+00:00",
+  "files": {
+    "config/collection.json": {
+      "sha256": "bfd38c5197c1cbd10cd5264a4499d43599c9a6546412d6ad896a65de12ccffe8",
+      "bytes": 376
+    },
+    "data/snapshots/2026-11-04-calendar-08/calendar.json": {
+      "sha256": "950a3bfe2bab7ad484abc03aa27207bc70a49a4a144f495899cf1bd2aa10c8c6",
+      "bytes": 42763
+    },
+    "reports/research-opening/2026-12-24/0f149dff76d945cbbd32b18af306970d/records/510300.body": {
+      "sha256": "ae3432c265d12fced671c6aa8b2d781c4c20882b895e933e8f652290d04ccbd1",
+      "bytes": 127
+    },
+    "reports/research-opening/2026-12-24/0f149dff76d945cbbd32b18af306970d/records/510300_attempt_01.body": {
+      "sha256": "ae3432c265d12fced671c6aa8b2d781c4c20882b895e933e8f652290d04ccbd1",
+      "bytes": 127
+    },
+    "reports/research-opening/2026-12-24/0f149dff76d945cbbd32b18af306970d/records/511010.body": {
+      "sha256": "b60c5a29cfdf002b8d6e94fb761f30a89626c0f5ac700d3f5f1a49511d717a03",
+      "bytes": 144
+    },
+    "reports/research-opening/2026-12-24/0f149dff76d945cbbd32b18af306970d/records/511010_attempt_01.body": {
+      "sha256": "b60c5a29cfdf002b8d6e94fb761f30a89626c0f5ac700d3f5f1a49511d717a03",
+      "bytes": 144
+    },
+    "reports/research-opening/2026-12-24/0f149dff76d945cbbd32b18af306970d/records/capture.json": {
+      "sha256": "eca5c9039a1246d5c3986af8ec09fd97dfeaff92d67d89548314bc83c0586bb4",
+      "bytes": 1059
+    },
+    "reports/research-opening/2026-12-24/0f149dff76d945cbbd32b18af306970d/records/http_capture.py": {
+      "sha256": "d185aa1ea21d12a14d01fb1821b8804831564dbc2c182d8896b7c0ae4651d6d5",
+      "bytes": 6747
+    },
+    "reports/research-opening/2026-12-24/0f149dff76d945cbbd32b18af306970d/records/manifest.json": {
+      "sha256": "c891d036a4ebcea2405103fa2a8adcb74d2ed84e7fbdd55c0888b317ab737551",
+      "bytes": 722
+    },
+    "reports/research-opening/2026-12-24/0f149dff76d945cbbd32b18af306970d/records/requests.json": {
+      "sha256": "07b9fe220dce09fd715d924ae4ee27fc5c3e9ea1081f6dc969f01c6345661b7d",
+      "bytes": 5199
+    },
+    "reports/research-opening/2026-12-24/0f149dff76d945cbbd32b18af306970d/records/transport_policy.json": {
+      "sha256": "fea5d92c0ada9c9013cb9e59523d5c1919c8e6eafa81d58c093d7212ab7c78f3",
+      "bytes": 380
+    },
+    "scripts/observe_opening_quotes.py": {
+      "sha256": "3fdc86a4cf95691837e1f125e2055198f7233c7cc95373cf98b5a4bc72062e74",
+      "bytes": 10159
+    },
+    "src/etf_research/exchange_calendar.py": {
+      "sha256": "92f3111f6f7ddaf59e6eeec4b8daca4f16b142306228f087ef99339ce4ef1c4e",
+      "bytes": 9213
+    },
+    "src/etf_research/observation_slots.py": {
+      "sha256": "b449b53ed4fabede060f42350389b271593d40b01035eedd564ec9a41aaeef04",
+      "bytes": 4754
+    }
+  },
+  "new_objects": 5,
+  "new_bytes": 7251,
+  "restores_only_to_new_directory": true
+}

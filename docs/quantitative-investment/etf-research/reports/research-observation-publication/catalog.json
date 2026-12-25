@@ -166,10 +166,16 @@
       "pack": "reports/research-observation-publication/batches/20261223T142000647108Z-7c84faf2/pack",
       "receipt": "reports/research-observation-publication/batches/20261223T142000647108Z-7c84faf2/receipt.json",
       "receiptSha256": "3cefe3a7c320565ea80a3a0cb7b4280c2a13db7a0c4492d3eb19df3df6e29d04"
+    },
+    {
+      "batchId": "20261224T142000723774Z-d9df3206",
+      "pack": "reports/research-observation-publication/batches/20261224T142000723774Z-d9df3206/pack",
+      "receipt": "reports/research-observation-publication/batches/20261224T142000723774Z-d9df3206/receipt.json",
+      "receiptSha256": "40e505d1f98abfe7ab9dc631f41facd595fb9e8325a11e212798540f9f06e8fe"
     }
   ],
   "head": {
-    "batchId": "20261223T142000647108Z-7c84faf2",
-    "manifestSha256": "b27c7eae464fd637aad6ca126f2f606ebd0dcdc53e35976574e312a2084249e4"
+    "batchId": "20261224T142000723774Z-d9df3206",
+    "manifestSha256": "af5bcd3a59fd0cde81deee3d6db55dc663cdbcc7756a052c23303a33ceea044f"
   }
 }

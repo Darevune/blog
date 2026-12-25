@@ -1,0 +1,21 @@
+{
+  "annual/failure.json": "eb2a705e4eb4dc9728de48304c0ca5816a9ef5be4f9fe0a0c7b2db737fa7ec99",
+  "annual/http_capture.py": "d185aa1ea21d12a14d01fb1821b8804831564dbc2c182d8896b7c0ae4651d6d5",
+  "annual/manifest.json": "b52290f234a8fd32f344a213a45f962af9a4447169feb2bd9b36ab19a8697af7",
+  "annual/requests.json": "f8e35db0627634462373d4627830c24566794d925180b6480b974e7eab09e4aa",
+  "annual/sse.body": "90ae1b77491a42aaa8054f477da772fa3a68843eff2c59b0e5b31f2de507418c",
+  "annual/sse_attempt_01.body": "90ae1b77491a42aaa8054f477da772fa3a68843eff2c59b0e5b31f2de507418c",
+  "annual/szse.body": "74ca2fad790512948f4827aa96990d89367314957b7b0fddcc13b84337324d5c",
+  "annual/szse_attempt_01.body": "74ca2fad790512948f4827aa96990d89367314957b7b0fddcc13b84337324d5c",
+  "annual/transport_policy.json": "3c8f68ffb1e664ea4562fb160e861c6e3ed2ad70dc1a5009d8fbc136c5ceb319",
+  "annual-error.json": "c2b8223340aa6d48a96eefbd9f2e1fbb47bc7793e7e26ba90765f7ccf2ce572f",
+  "http_capture.py": "d185aa1ea21d12a14d01fb1821b8804831564dbc2c182d8896b7c0ae4651d6d5",
+  "requests.json": "35774e4e40c89ee0cfa16493c636f8b1d6a03f7c33b37d8895324ba92f41a27f",
+  "result.json": "a33e29e32e77d727bb08e46ed105a81e7b00106c9e7d5a15e396c09d18482834",
+  "sse.body": "947bfc77a73cb9ea917ca63bee75e309a17507cfc093d8a82abcdd9363741d2c",
+  "sse_attempt_01.body": "947bfc77a73cb9ea917ca63bee75e309a17507cfc093d8a82abcdd9363741d2c",
+  "started.json": "0ad1d9e52c01af6d5d696edb7c5ddcf09e9ce7bd7ddb7735664ccd5571abe6d7",
+  "szse.body": "937424e50edbc983d0582840884c25159b0c6a0b0542a475a63b29128cde229e",
+  "szse_attempt_01.body": "937424e50edbc983d0582840884c25159b0c6a0b0542a475a63b29128cde229e",
+  "transport_policy.json": "3c8f68ffb1e664ea4562fb160e861c6e3ed2ad70dc1a5009d8fbc136c5ceb319"
+}
