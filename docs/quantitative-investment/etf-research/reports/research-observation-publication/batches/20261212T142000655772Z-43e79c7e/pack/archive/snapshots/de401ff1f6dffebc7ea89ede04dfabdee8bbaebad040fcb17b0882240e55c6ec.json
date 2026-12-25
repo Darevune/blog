@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-12-12T00:05:01.091377+00:00",
+  "files": {
+    "config/research_observation.json": {
+      "sha256": "c1784343ca447dff3e482656924d5bf8329e40d483b14d4709ec09a9182b8f6d",
+      "bytes": 100
+    },
+    "data/snapshots/2026-11-04-calendar-08/calendar.json": {
+      "sha256": "950a3bfe2bab7ad484abc03aa27207bc70a49a4a144f495899cf1bd2aa10c8c6",
+      "bytes": 42763
+    },
+    "deploy/etf-research-calendar-watch.service": {
+      "sha256": "7fba90f8e93a26787187d9c94f2df83ff4e937e4466de90c7c7647fbe7c1910a",
+      "bytes": 467
+    },
+    "deploy/etf-research-calendar-watch.timer": {
+      "sha256": "d607b05e906c805735f01bae928c7e8400fb1e348a84ee744e810861c0a9066f",
+      "bytes": 277
+    },
+    "reports/research-calendar-watch/2027/20261212T000500Z-e862ec4b/records/http_capture.py": {
+      "sha256": "d185aa1ea21d12a14d01fb1821b8804831564dbc2c182d8896b7c0ae4651d6d5",
+      "bytes": 6747
+    },
+    "reports/research-calendar-watch/2027/20261212T000500Z-e862ec4b/records/manifest.json": {
+      "sha256": "ceb4fd22d36ac0c9eac7f76e5d800a04fc61cc958a488004c70fcd4c6c685441",
+      "bytes": 797
+    },
+    "reports/research-calendar-watch/2027/20261212T000500Z-e862ec4b/records/requests.json": {
+      "sha256": "c46a2a3f30e0d765c699087f5b764b69ca35944900efa2725741ab99c58ad831",
+      "bytes": 5274
+    },
+    "reports/research-calendar-watch/2027/20261212T000500Z-e862ec4b/records/result.json": {
+      "sha256": "92e8446c2b635802c85b1392c861b963cb36074fb734571ca39a483a20f2eaf2",
+      "bytes": 792
+    },
+    "reports/research-calendar-watch/2027/20261212T000500Z-e862ec4b/records/sse.body": {
+      "sha256": "36d8dd35dcf1379c504473a14666868e9452caaa165971ff04d96af4b69d74ac",
+      "bytes": 31672
+    },
+    "reports/research-calendar-watch/2027/20261212T000500Z-e862ec4b/records/sse_attempt_01.body": {
+      "sha256": "36d8dd35dcf1379c504473a14666868e9452caaa165971ff04d96af4b69d74ac",
+      "bytes": 31672
+    },
+    "reports/research-calendar-watch/2027/20261212T000500Z-e862ec4b/records/started.json": {
+      "sha256": "a2e5917eba241808b862e1b63631a804004bb04f1fec30b732149cc8309fbfed",
+      "bytes": 237
+    },
+    "reports/research-calendar-watch/2027/20261212T000500Z-e862ec4b/records/szse.body": {
+      "sha256": "f5abb12ea220c4226853409dc38b6ee9f335d8a77ae2e168095273e562b0d457",
+      "bytes": 55
+    },
+    "reports/research-calendar-watch/2027/20261212T000500Z-e862ec4b/records/szse_attempt_01.body": {
+      "sha256": "f5abb12ea220c4226853409dc38b6ee9f335d8a77ae2e168095273e562b0d457",
+      "bytes": 55
+    },
+    "reports/research-calendar-watch/2027/20261212T000500Z-e862ec4b/records/transport_policy.json": {
+      "sha256": "3c8f68ffb1e664ea4562fb160e861c6e3ed2ad70dc1a5009d8fbc136c5ceb319",
+      "bytes": 388
+    },
+    "scripts/capture_exchange_calendar.py": {
+      "sha256": "322e5adfc64f076b7b26a9e0a7076f59462f1c6ac2f8558405c78240f6f7ed84",
+      "bytes": 3432
+    },
+    "scripts/discover_exchange_calendar.py": {
+      "sha256": "fe011b4059e42b03e5038d81a08a949870bb2bd73ca7ca2a94f8523fdf63600d",
+      "bytes": 10790
+    },
+    "src/etf_research/exchange_calendar.py": {
+      "sha256": "92f3111f6f7ddaf59e6eeec4b8daca4f16b142306228f087ef99339ce4ef1c4e",
+      "bytes": 9213
+    },
+    "src/etf_research/http_capture.py": {
+      "sha256": "d185aa1ea21d12a14d01fb1821b8804831564dbc2c182d8896b7c0ae4651d6d5",
+      "bytes": 6747
+    }
+  },
+  "new_objects": 4,
+  "new_bytes": 7100,
+  "restores_only_to_new_directory": true
+}

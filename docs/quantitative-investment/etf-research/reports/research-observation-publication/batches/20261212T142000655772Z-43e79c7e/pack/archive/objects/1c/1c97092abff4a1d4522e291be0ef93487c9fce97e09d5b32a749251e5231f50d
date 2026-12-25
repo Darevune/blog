@@ -1,0 +1,9 @@
+{
+  "year": 2027,
+  "startedAt": "2026-12-12T13:35:00.654888+00:00",
+  "trigger": {
+    "unit": "etf-research-calendar-watch.timer",
+    "invocationId": "c4122c2512d14aaa93396fd4c4f55a93",
+    "timerRealtimeUsec": 1796996100573455
+  }
+}
