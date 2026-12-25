@@ -1,6 +1,7 @@
 from datetime import date, datetime, timezone
 from decimal import Decimal
 import unittest
+from itertools import permutations
 
 from valuation import Observation, percentile
 
@@ -21,8 +22,10 @@ class WindowTest(unittest.TestCase):
         days = [date(2026,12,d) for d in (21,22)]
         at = datetime(2026,12,22,tzinfo=timezone.utc)
         rows = [Observation(days[0],at,Decimal(v)) for v in (10,20)]
-        with self.assertRaisesRegex(ValueError,'Conflicting'):
-            percentile(rows,days,datetime(2026,12,23,tzinfo=timezone.utc))
+        later = Observation(days[0],datetime(2026,12,23,tzinfo=timezone.utc),Decimal(30))
+        for ordered in permutations(rows+[later]):
+            with self.assertRaisesRegex(ValueError,'Conflicting'):
+                percentile(ordered,days,datetime(2026,12,24,tzinfo=timezone.utc))
 
 
 if __name__=='__main__':

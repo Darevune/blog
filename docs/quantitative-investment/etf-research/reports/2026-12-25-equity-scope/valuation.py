@@ -17,6 +17,7 @@ def percentile(rows, sessions, cutoff):
     if len(sessions)<2 or tuple(sorted(set(sessions)))!=sessions or cutoff.utcoffset() is None:
         raise ValueError('Need ordered sessions and timezone-aware cutoff')
     visible = {}
+    versions = {}
     for row in rows:
         if row.session not in sessions:
             continue
@@ -24,9 +25,13 @@ def percentile(rows, sessions, cutoff):
             raise ValueError('Publication time must include timezone')
         if row.published >= cutoff:
             continue
+        key = (row.session, row.published)
+        if key in versions and versions[key].as_tuple() != row.pe.as_tuple():
+            prior = versions[key]
+            if not (prior.is_finite() and row.pe.is_finite() and prior == row.pe):
+                raise ValueError('Conflicting PE at the same publication time')
+        versions[key] = row.pe
         old = visible.get(row.session)
-        if old and row.published == old.published and row.pe != old.pe:
-            raise ValueError('Conflicting PE at the same publication time')
         if not old or row.published > old.published:
             visible[row.session] = row
     if any(t not in visible or not visible[t].pe.is_finite() or visible[t].pe<=0 for t in sessions):
