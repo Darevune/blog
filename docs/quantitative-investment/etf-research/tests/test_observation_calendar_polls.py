@@ -30,7 +30,7 @@ class CalendarPollTests(unittest.TestCase):
         result = dict(status='waiting_for_both_exchanges',sources={'sse':source,'szse':source})
         frozen = dict(result,attempt='attempt')
         journal = [
-            entry(slot, USER_UNIT=SERVICE, JOB_TYPE='start'),
+            entry(slot, USER_UNIT=SERVICE, JOB_TYPE='start', USER_INVOCATION_ID=invocation, _BOOT_ID='1'*32),
             entry(ready+timedelta(seconds=1), _SYSTEMD_USER_UNIT=SERVICE, _TRANSPORT='stdout',
                   _SYSTEMD_INVOCATION_ID=invocation, _BOOT_ID='1'*32, MESSAGE=json.dumps(dict(result,receipt=receipt))),
             entry(ready+timedelta(seconds=2), USER_UNIT=SERVICE, JOB_TYPE='start', JOB_RESULT='done',
@@ -46,6 +46,11 @@ class CalendarPollTests(unittest.TestCase):
                 cutoff = ready+timedelta(seconds=3)
                 ready_view = poll_continuity(root,root,root,date(2026,12,9),2027,cutoff,journal)
                 incomplete = poll_continuity(root,root,root,date(2026,12,9),2027,cutoff,journal[:-1])
+                for index, fields in ((0,dict(USER_INVOCATION_ID='d'*32)), (2,dict(_BOOT_ID='2'*32))):
+                    mixed = journal.copy()
+                    mixed[index] = dict(mixed[index], **fields)
+                    with self.subTest(index=index), self.assertRaisesRegex(ValueError,'inconsistent manager job'):
+                        poll_continuity(root,root,root,date(2026,12,9),2027,cutoff,mixed)
         self.assertEqual(ready_view['counts'],{'archive_reconciled':1})
         self.assertEqual(ready_view['archiveWithoutMatchedJournal'],[])
         self.assertEqual(ready_view['sources']['sse']['statuses'],{'not_listed':1})

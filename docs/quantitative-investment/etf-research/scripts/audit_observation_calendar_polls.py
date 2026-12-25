@@ -46,19 +46,22 @@ def poll_continuity(project, root, store, start, year, cutoff, journal):
                     continue
                 if entry.get('USER_UNIT') == SERVICE and entry.get('JOB_TYPE') == 'start':
                     if 'JOB_RESULT' in entry:
-                        completions.append((logged,entry['JOB_RESULT']))
+                        completions.append((logged,entry['JOB_RESULT'],entry.get('USER_INVOCATION_ID'),entry.get('_BOOT_ID')))
                     else:
-                        starts.append(logged)
+                        starts.append((logged,entry.get('USER_INVOCATION_ID'),entry.get('_BOOT_ID')))
                 message = entry.get('MESSAGE','')
                 if (entry.get('_SYSTEMD_USER_UNIT') == SERVICE and entry.get('_TRANSPORT') == 'stdout'
                         and isinstance(message,str) and message.startswith('{')):
-                    outputs.append((logged, entry.get('_SYSTEMD_INVOCATION_ID'), json.loads(message)))
+                    outputs.append((logged, entry.get('_SYSTEMD_INVOCATION_ID'), entry.get('_BOOT_ID'), json.loads(message)))
             row = dict(slot=slot.isoformat(), state='journal_incomplete', observed=None)
             if len(starts) == len(completions) == len(outputs) == 1:
-                logged, invocation, result = outputs[0]
-                finished, exit_state = completions[0]
-                if (exit_state != 'done' or not slot <= starts[0] < slot+timedelta(minutes=1)
-                        or not starts[0] <= logged <= finished):
+                logged, invocation, boot, result = outputs[0]
+                started, start_id, start_boot = starts[0]
+                finished, exit_state, finish_id, finish_boot = completions[0]
+                if (not invocation or not boot or (start_id,start_boot)!=(invocation,boot)
+                        or (finish_id,finish_boot)!=(invocation,boot)
+                        or exit_state != 'done' or not slot <= started < slot+timedelta(minutes=1)
+                        or not started <= logged <= finished):
                     raise ValueError(f'Calendar poll has an inconsistent manager job at {slot}')
                 receipt = result.pop('receipt', None)
                 if receipt is None:
@@ -80,7 +83,7 @@ def poll_continuity(project, root, store, start, year, cutoff, journal):
                         row.update(state='archive_reconciled', observed=dict(
                             invocationId=invocation, archiveSha256=receipt['archiveSha256'],
                             archiveVerifiedAt=receipt['archiveVerifiedAt'], result=result['status'],
-                            journalStartedAt=starts[0].isoformat(), managerFinishedAt=finished.isoformat(),
+                             journalStartedAt=started.isoformat(), managerFinishedAt=finished.isoformat(),
                             inheritedTimerAt=inherited.isoformat() if inherited else None,
                             inheritedTimerMatchesSlot=slot <= inherited < slot+timedelta(minutes=1) if inherited else None,
                             sources={key:dict(status=source['status'],sha256=source['sha256'],
