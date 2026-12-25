@@ -1,0 +1,14 @@
+[
+  {
+    "name": "q3",
+    "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-10-27/510050_20261027_DO1O.pdf",
+    "referer": "https://www.sse.com.cn/",
+    "requested_at_utc": "2026-12-25T08:53:16.857784+00:00",
+    "status": 200,
+    "effective_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-10-27/510050_20261027_DO1O.pdf",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 276322,
+    "sha256": "530da6da3ca330148bc4c252f674c5f0fc7b6e836a87ddbe6fc56d96f4b8b293"
+  }
+]
