@@ -1,0 +1,62 @@
+[
+  {
+    "name": "div_20260915",
+    "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-09-15/511260_20260915_8V2W.pdf",
+    "referer": "https://www.sse.com.cn/",
+    "requested_at_utc": "2026-12-25T07:46:37.318178+00:00",
+    "status": 200,
+    "effective_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-09-15/511260_20260915_8V2W.pdf",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 111765,
+    "sha256": "30749d71a7c2cee94fc5b7d414784e8f1474fc3e0d1b01af4c2f5c9a9b65a55b"
+  },
+  {
+    "name": "div_20260622",
+    "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-06-22/511260_20260622_BWI3.pdf",
+    "referer": "https://www.sse.com.cn/",
+    "requested_at_utc": "2026-12-25T07:46:37.318477+00:00",
+    "status": 200,
+    "effective_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-06-22/511260_20260622_BWI3.pdf",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 130858,
+    "sha256": "989e2e77f4cddc8e839d80a72f6569fa575b993ed879a2db2bd5dba0b1b98d20"
+  },
+  {
+    "name": "div_20260320",
+    "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-20/511260_20260320_QYES.pdf",
+    "referer": "https://www.sse.com.cn/",
+    "requested_at_utc": "2026-12-25T07:46:37.318805+00:00",
+    "status": 200,
+    "effective_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-20/511260_20260320_QYES.pdf",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 123716,
+    "sha256": "7790158723692d951aee24bfae92c969cd8258bbcbb997ff71885cff93f07529"
+  },
+  {
+    "name": "div_20251223",
+    "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-12-23/511260_20251223_ZED8.pdf",
+    "referer": "https://www.sse.com.cn/",
+    "requested_at_utc": "2026-12-25T07:46:37.319136+00:00",
+    "status": 200,
+    "effective_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-12-23/511260_20251223_ZED8.pdf",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 125502,
+    "sha256": "f4133587e9a40c2b5d9321837ba02eccce02b2c7e9505a0f0b5ae6430d22593e"
+  },
+  {
+    "name": "div_20250918",
+    "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-09-18/511260_20250918_HDYX.pdf",
+    "referer": "https://www.sse.com.cn/",
+    "requested_at_utc": "2026-12-25T07:46:37.319434+00:00",
+    "status": 200,
+    "effective_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-09-18/511260_20250918_HDYX.pdf",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 125892,
+    "sha256": "196b4161ac1f27f88b5a7281527715c01894e0e379110677bf346a3842c08956"
+  }
+]
