@@ -2,6 +2,10 @@
 
 ## 估值时点原型
 
+收盘 PE 的发布时间不得早于上海时间 15:00；达到 15:00 不意味着数据一定已公开，仍需真实发布时间，并严格早于决策时点。新增 UTC 表示的盘前记录拒绝测试。
+
+来源复核：[中证上证50 factsheet](https://www.csindex.com.cn/uploads/indices/detail/files/zh_CN/15_000016_Fact_Sheet_cn.pdf)提供滚动市盈率点值；[CEIC 日频目录](https://www.ceicdata.com/zh-hans/china/shanghai-stock-exchange-pe-and-pb-ratio-daily)不足以证明逐日首次发布时间或修订历史。独立查验发现旧 XLS 地址返回 HTML 而非工作簿。三者均未准入，不默认收盘或次日开盘可用。
+
 同一交易日、同一发布时间的冲突，即使已有较新修订也拒绝；测试枚举三条记录的六种输入顺序。
 
 `valuation.py` 对单一口径 PE 用预先指定的历史交易日计算中秩分位（低于当前值的数量加并列数量的一半，再除以历史日数）。只用严格早于决策时点公布的版本，修订不回填旧决策；缺失或无效 PE 不输出分位。`python -B test_valuation.py` 测试未来修订、同秒、缺日及冲突。仅用合成证据，尚未决定实际 PE 口径、窗口长度或采集历史原件。

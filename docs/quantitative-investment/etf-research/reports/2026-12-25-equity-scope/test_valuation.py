@@ -18,9 +18,15 @@ class WindowTest(unittest.TestCase):
         self.assertEqual(percentile(rows+[newer],days,at(26)), Decimal('.25'))
         self.assertIsNone(percentile(rows[1:],days,at(24)))
 
+    def test_reject_premature_closing_pe(self):
+        days = [date(2026,12,i) for i in (21,22)]
+        rows = [Observation(days[1],datetime.fromisoformat('2026-12-22T06:59:59+00:00'),Decimal(12))]
+        with self.assertRaisesRegex(ValueError,'before session close'):
+            percentile(rows,days,datetime.fromisoformat('2026-12-22T15:01:00+08:00'))
+
     def test_conflicting_revision(self):
         days = [date(2026,12,d) for d in (21,22)]
-        at = datetime(2026,12,22,tzinfo=timezone.utc)
+        at = datetime(2026,12,22,8,tzinfo=timezone.utc)
         rows = [Observation(days[0],at,Decimal(v)) for v in (10,20)]
         later = Observation(days[0],datetime(2026,12,23,tzinfo=timezone.utc),Decimal(30))
         for ordered in permutations(rows+[later]):

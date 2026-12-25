@@ -1,7 +1,9 @@
 """Point-in-time percentile for a single, externally verified PE series."""
 from dataclasses import dataclass
-from datetime import date, datetime
+from datetime import date, datetime, time, timedelta, timezone
 from decimal import Decimal
+
+SHANGHAI = timezone(timedelta(hours=8))
 
 
 @dataclass(frozen=True)
@@ -25,6 +27,8 @@ def percentile(rows, sessions, cutoff):
             raise ValueError('Publication time must include timezone')
         if row.published >= cutoff:
             continue
+        if row.published < datetime.combine(row.session, time(15), SHANGHAI):
+            raise ValueError('Closing PE cannot be published before session close')
         key = (row.session, row.published)
         if key in versions and versions[key].as_tuple() != row.pe.as_tuple():
             prior = versions[key]
