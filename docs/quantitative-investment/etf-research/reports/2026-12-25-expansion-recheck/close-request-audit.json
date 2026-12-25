@@ -1,0 +1,542 @@
+{
+  "cutoff": "2026-12-25T09:37:00+00:00",
+  "sessions": [
+    {
+      "counts": {
+        "failed_sohu_requests": 5,
+        "passed": 7,
+        "sohu_503_fund_days": 5
+      },
+      "manifestSha256": "02434f694da922b5e76c3bd22b30a24ccda75f6e0e52f3ff32b8748c07315a09",
+      "missing": {
+        "511010": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "511160": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "512100": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "513180": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "518880": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        }
+      },
+      "receipt": "etf-expansion-2026-12-11-close-20261211T093000Z-7a1d7603",
+      "session": "2026-12-11"
+    },
+    {
+      "counts": {
+        "failed_sohu_requests": 5,
+        "passed": 7,
+        "sohu_503_fund_days": 5
+      },
+      "manifestSha256": "72ac7725096ea996794ec10a159c1630b78f5f7393784261d676f50b1158d098",
+      "missing": {
+        "511010": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "511160": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "512100": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "513180": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "518880": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        }
+      },
+      "receipt": "etf-expansion-2026-12-14-close-20261214T093000Z-1429bfc3",
+      "session": "2026-12-14"
+    },
+    {
+      "counts": {
+        "failed_sohu_requests": 4,
+        "passed": 8,
+        "sohu_503_fund_days": 4
+      },
+      "manifestSha256": "d7b78cb4ebc724012574cfe95f5468bb6d010a671d88aaa7e040611f3f58c22a",
+      "missing": {
+        "511010": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "511160": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "513180": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "518880": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        }
+      },
+      "receipt": "etf-expansion-2026-12-15-close-20261215T093000Z-0a575716",
+      "session": "2026-12-15"
+    },
+    {
+      "counts": {
+        "failed_sohu_requests": 5,
+        "passed": 7,
+        "sohu_503_fund_days": 5
+      },
+      "manifestSha256": "fba7e494d996f51c0063b33b83ee10ef371185175ae4a3732d21e93a88faea96",
+      "missing": {
+        "511010": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "511130": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "511160": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "512100": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "513180": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        }
+      },
+      "receipt": "etf-expansion-2026-12-16-close-20261216T093000Z-3970d88c",
+      "session": "2026-12-16"
+    },
+    {
+      "counts": {
+        "failed_sohu_requests": 5,
+        "passed": 7,
+        "sohu_503_fund_days": 5
+      },
+      "manifestSha256": "f4393b78322af97c7f99bdba119cee6e58e132cbaf6f2fb5a898be66cf0b018b",
+      "missing": {
+        "511010": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "511160": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "512100": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "513180": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "518880": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        }
+      },
+      "receipt": "etf-expansion-2026-12-17-close-20261217T093000Z-a51117c0",
+      "session": "2026-12-17"
+    },
+    {
+      "counts": {
+        "failed_sohu_requests": 4,
+        "passed": 8,
+        "sohu_503_fund_days": 4
+      },
+      "manifestSha256": "b77b6353e6d1666a59ec5e9f5bd0fa794c4eb0ba3fef2d3ca8c0f9bfb2a21404",
+      "missing": {
+        "511010": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "511160": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "513180": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "518880": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        }
+      },
+      "receipt": "etf-expansion-2026-12-18-close-20261218T093000Z-9e6f89ca",
+      "session": "2026-12-18"
+    },
+    {
+      "counts": {
+        "failed_sohu_requests": 4,
+        "passed": 8,
+        "sohu_503_fund_days": 4
+      },
+      "manifestSha256": "ac9c859989ba801ff8e6b99c75afb19d9868a85a708d164603cf0b82ab039828",
+      "missing": {
+        "511010": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "511130": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "512100": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "513100": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        }
+      },
+      "receipt": "etf-expansion-2026-12-21-close-20261221T093000Z-3c1383e3",
+      "session": "2026-12-21"
+    },
+    {
+      "counts": {
+        "failed_sohu_requests": 4,
+        "passed": 8,
+        "sohu_503_fund_days": 4
+      },
+      "manifestSha256": "6719b0394774eee2eb6ead393c7c5204b91b0a23922a6c92b616318cf61699f8",
+      "missing": {
+        "511160": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "512100": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "513500": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "518880": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        }
+      },
+      "receipt": "etf-expansion-2026-12-22-close-20261222T093000Z-ca55954d",
+      "session": "2026-12-22"
+    },
+    {
+      "counts": {
+        "failed_sohu_requests": 5,
+        "passed": 7,
+        "sohu_503_fund_days": 5
+      },
+      "manifestSha256": "fdbadd02adef99884888eff14dd136f38700d00ddeb3a475a8b04da456b4907f",
+      "missing": {
+        "510500": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "510880": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "511130": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "513100": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "518880": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        }
+      },
+      "receipt": "etf-expansion-2026-12-23-close-20261223T093000Z-a949faf1",
+      "session": "2026-12-23"
+    },
+    {
+      "counts": {
+        "failed_sohu_requests": 5,
+        "passed": 7,
+        "sohu_503_fund_days": 5
+      },
+      "manifestSha256": "a31a00c9ffa1772de784f136c11dd6af28cfe11ba8fb67db22ff7b2e03b3121f",
+      "missing": {
+        "511010": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "511160": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "512100": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "513180": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "518880": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        }
+      },
+      "receipt": "etf-expansion-2026-12-24-close-20261224T093000Z-72e5dc1e",
+      "session": "2026-12-24"
+    },
+    {
+      "counts": {
+        "failed_sohu_requests": 4,
+        "passed": 8,
+        "sohu_503_fund_days": 4
+      },
+      "manifestSha256": "5d759203dcace0dcc096e2241f62d8d6f94429861fe64eafa4a558af6f1ec827",
+      "missing": {
+        "511010": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "512100": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "513180": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        },
+        "518880": {
+          "issues": [
+            "sohu: missing completed quote"
+          ],
+          "sohuStatuses": [
+            503
+          ]
+        }
+      },
+      "receipt": "etf-expansion-2026-12-25-close-20261225T093000Z-532ab13e",
+      "session": "2026-12-25"
+    }
+  ],
+  "totals": {
+    "failed_sohu_requests": 50,
+    "passed": 82,
+    "sohu_503_fund_days": 50
+  }
+}
