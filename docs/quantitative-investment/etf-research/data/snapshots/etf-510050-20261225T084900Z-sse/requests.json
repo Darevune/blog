@@ -1,0 +1,14 @@
+[
+  {
+    "name": "sse_distribution",
+    "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-12-10/510050_20251210_C3NC.pdf",
+    "referer": "https://www.sse.com.cn/",
+    "requested_at_utc": "2026-12-25T08:49:02.207994+00:00",
+    "status": 200,
+    "effective_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-12-10/510050_20251210_C3NC.pdf",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 208205,
+    "sha256": "fe7b2281f1727640d65e51fd333231d2c2c7ed71698f48b5d9b322d1432632ab"
+  }
+]
