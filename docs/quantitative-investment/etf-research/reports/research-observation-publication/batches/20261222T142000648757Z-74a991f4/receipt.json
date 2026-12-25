@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "batchId": "20261222T142000648757Z-74a991f4",
+  "after": "2026-12-21T14:20:00.676592+00:00",
+  "asOf": "2026-12-22T14:20:00.648757+00:00",
+  "sealedAt": "2026-12-22T14:20:11.900610+00:00",
+  "trigger": {
+    "unit": "etf-research-observation-export.timer",
+    "invocationId": "74a991f4809d451ab7244e94b3fc55f6",
+    "timerRealtimeUsec": 1796998800007532,
+    "manager_clock": {
+      "timer": "etf-research-observation-export.timer",
+      "service": "etf-research-observation-export.service",
+      "invocation_id": "74a991f4809d451ab7244e94b3fc55f6",
+      "last_trigger_usec": 1797949200573041,
+      "start_limit_interval_usec": 10000000
+    },
+    "manager_clock_error": null,
+    "manager_clock_checked_at": "2026-12-22T14:20:00.665484+00:00"
+  },
+  "previousManifestSha256": "ba7d247f1460f9a02639db6ae34c7ff71d3877e0c120135e5832aec51ea221df",
+  "packManifestSha256": "e5b4a3182851fcfaa293ab16976c594898bb97d81a34c3a8c4a6b4dd73fffd0c",
+  "receipts": {
+    "calendar-watch": 2,
+    "decisions": 1,
+    "evaluation": 1,
+    "labels": 4,
+    "observation": 2,
+    "opening": 2
+  },
+  "archives": 12
+}

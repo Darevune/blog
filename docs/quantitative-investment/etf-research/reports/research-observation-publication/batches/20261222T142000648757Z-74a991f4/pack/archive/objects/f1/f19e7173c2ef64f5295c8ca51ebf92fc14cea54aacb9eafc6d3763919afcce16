@@ -1,0 +1,580 @@
+{
+  "schemaVersion": 1,
+  "runKind": "decision_input",
+  "inputSealedForForecast": false,
+  "entryDay": "2026-12-22",
+  "anchorDay": "2026-12-21",
+  "observedAt": "2026-12-22T00:52:01.193504+00:00",
+  "computedAt": "2026-12-22T00:52:22.594763+00:00",
+  "deadline": "2026-12-22T08:55:00+08:00",
+  "evidenceCutoff": "2026-12-22T00:52:01.193504+00:00",
+  "lookbackSessions": [
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21"
+  ],
+  "cells": {
+    "stockReturn5": null,
+    "stockReturn20": null,
+    "stockVol20": null,
+    "bondReturn5": null,
+    "bondReturn20": null,
+    "bondVol20": null,
+    "turnover20": {
+      "asOf": "2026-12-21",
+      "value": 0.8067036053091237,
+      "verified": true,
+      "receivedAt": "2026-12-22T00:25:03.715449+00:00",
+      "dependencyReadyAt": [
+        "2026-11-27T08:09:50.595717+00:00",
+        "2026-11-27T09:02:29.654016+00:00",
+        "2026-11-30T00:25:05.304559+00:00",
+        "2026-12-01T00:25:05.048853+00:00",
+        "2026-12-02T00:25:05.895790+00:00",
+        "2026-12-03T00:25:04.823721+00:00",
+        "2026-12-04T00:25:04.525969+00:00",
+        "2026-12-07T00:25:04.612335+00:00",
+        "2026-12-08T00:25:05.062468+00:00",
+        "2026-12-09T00:25:04.915770+00:00",
+        "2026-12-10T00:25:05.266289+00:00",
+        "2026-12-11T00:25:05.356581+00:00",
+        "2026-12-14T00:25:04.864545+00:00",
+        "2026-12-15T00:25:04.637715+00:00",
+        "2026-12-16T00:25:04.607584+00:00",
+        "2026-12-17T00:25:04.778316+00:00",
+        "2026-12-18T00:25:04.869358+00:00",
+        "2026-12-21T00:25:04.600008+00:00",
+        "2026-12-22T00:25:04.688863+00:00"
+      ],
+      "evidence": [
+        {
+          "root": "prices",
+          "path": "data/snapshots/20261127T080707Z-sse-market-state/manifest.json",
+          "sha256": "6d495446303a0eb9eb71c9e86b76c840747d6de3f874e15a3583f07ca5d19c8c"
+        },
+        {
+          "root": "observations",
+          "path": "reports/research-observation/runs/2026-11-26/20261127T090225Z-a951fbbd/manifest.json",
+          "sha256": "2630e7163904f105d7011bbdd01539b96e82687d377c94e6f38e23af10a61356"
+        },
+        {
+          "root": "archive",
+          "path": "snapshots/087b1492e77ab8721b55bfbda631293729ca09b4595ef3a5c9c3a77bf8052936.json",
+          "sha256": "087b1492e77ab8721b55bfbda631293729ca09b4595ef3a5c9c3a77bf8052936"
+        },
+        {
+          "root": "observations",
+          "path": "reports/research-observation/runs/2026-11-27/20261130T002500Z-05c12c1d/manifest.json",
+          "sha256": "a0ed45b91fcb063c7b28c6c283645a7183bc2c8e468a7d767dfcb4286711d2d6"
+        },
+        {
+          "root": "archive",
+          "path": "snapshots/b3c08cc883896dcaf143a9a256e50b8a48c476409e81d6daa56b28a96da79c9d.json",
+          "sha256": "b3c08cc883896dcaf143a9a256e50b8a48c476409e81d6daa56b28a96da79c9d"
+        },
+        {
+          "root": "observations",
+          "path": "reports/research-observation/runs/2026-11-30/20261201T002500Z-f1f8da7a/manifest.json",
+          "sha256": "af8e5d813fc5711dd62eacd698a0006f29539f790f0526534bbc40f2f9befb04"
+        },
+        {
+          "root": "archive",
+          "path": "snapshots/6ad07a4e98ca0bf96d629c425314281c4aeb3a0cc14fc41c6e9e4aeb17e9b0be.json",
+          "sha256": "6ad07a4e98ca0bf96d629c425314281c4aeb3a0cc14fc41c6e9e4aeb17e9b0be"
+        },
+        {
+          "root": "observations",
+          "path": "reports/research-observation/runs/2026-12-01/20261202T002500Z-4bb083ad/manifest.json",
+          "sha256": "1384618e923c9683907ea4d4ae4157eccd74f222726a349516d42dda1319d670"
+        },
+        {
+          "root": "archive",
+          "path": "snapshots/f75cf0090f3b34275c7ffa4d875d3a8f93969a9f8ae4586193caa9f0f1385705.json",
+          "sha256": "f75cf0090f3b34275c7ffa4d875d3a8f93969a9f8ae4586193caa9f0f1385705"
+        },
+        {
+          "root": "observations",
+          "path": "reports/research-observation/runs/2026-12-02/20261203T002500Z-fca95fde/manifest.json",
+          "sha256": "c781cb4ae6a59e6ee6ec64c159978954d3b081f580c037cfa0cab8527f2ff36c"
+        },
+        {
+          "root": "archive",
+          "path": "snapshots/2c47d78ceb552f5acb78037fa9fb22eaeca6a57a93932fb8f41a992b50589350.json",
+          "sha256": "2c47d78ceb552f5acb78037fa9fb22eaeca6a57a93932fb8f41a992b50589350"
+        },
+        {
+          "root": "observations",
+          "path": "reports/research-observation/runs/2026-12-03/20261204T002500Z-9dc3b830/manifest.json",
+          "sha256": "75d72c3092af7f1368ed4ddd34333fb6adac50fbf22663e4f7d527dea18895a9"
+        },
+        {
+          "root": "archive",
+          "path": "snapshots/9dbc448a7ab760e58539dee94e9e10b936808168af7994395454ef5398f59379.json",
+          "sha256": "9dbc448a7ab760e58539dee94e9e10b936808168af7994395454ef5398f59379"
+        },
+        {
+          "root": "observations",
+          "path": "reports/research-observation/runs/2026-12-04/20261207T002500Z-31b1997c/manifest.json",
+          "sha256": "b6cb7420848b634d41f9a09f6702fa37b6d55f06ce32635a74527b688d143bae"
+        },
+        {
+          "root": "archive",
+          "path": "snapshots/a7c1075513bebc741999efebd6c468a618de7318c8832dcdd98c7bff6fc3ffaf.json",
+          "sha256": "a7c1075513bebc741999efebd6c468a618de7318c8832dcdd98c7bff6fc3ffaf"
+        },
+        {
+          "root": "observations",
+          "path": "reports/research-observation/runs/2026-12-07/20261208T002500Z-6b2a2a45/manifest.json",
+          "sha256": "13906ea4750cc8b4277b6eca7e97d022f716fcd9d8367929ec7a130f61ba4750"
+        },
+        {
+          "root": "archive",
+          "path": "snapshots/d37ec579f5fd6d92e87a40f620872a3cec8c7adde0236910d8b85ba44f9bf271.json",
+          "sha256": "d37ec579f5fd6d92e87a40f620872a3cec8c7adde0236910d8b85ba44f9bf271"
+        },
+        {
+          "root": "observations",
+          "path": "reports/research-observation/runs/2026-12-08/20261209T002500Z-72a01c47/manifest.json",
+          "sha256": "164bdf5590b075120689afa7821bdcadf7c78336a944ed59d13afcb25d4439ed"
+        },
+        {
+          "root": "archive",
+          "path": "snapshots/d3690d2b3618596b5c84acd2f26e692a6e1cf3b574bf1571fcfa5f79aba82e07.json",
+          "sha256": "d3690d2b3618596b5c84acd2f26e692a6e1cf3b574bf1571fcfa5f79aba82e07"
+        },
+        {
+          "root": "observations",
+          "path": "reports/research-observation/runs/2026-12-09/20261210T002500Z-222c10e6/manifest.json",
+          "sha256": "fdab0e4426342040e69791a6b686916b7212e7d751764d06876f08307effec1c"
+        },
+        {
+          "root": "archive",
+          "path": "snapshots/5217ebffe68f096683181183644ca2c719802312a52b8ca07bdd768b15724561.json",
+          "sha256": "5217ebffe68f096683181183644ca2c719802312a52b8ca07bdd768b15724561"
+        },
+        {
+          "root": "observations",
+          "path": "reports/research-observation/runs/2026-12-10/20261211T002501Z-d3d3111e/manifest.json",
+          "sha256": "002d0b6fe81bee86a2c92f0dfc8666186a38cc9cee218b2418410bcc2b159294"
+        },
+        {
+          "root": "archive",
+          "path": "snapshots/5791ca66046fe847a724194ea2523b37823e28a43b7b101a7ba340b40bac71d7.json",
+          "sha256": "5791ca66046fe847a724194ea2523b37823e28a43b7b101a7ba340b40bac71d7"
+        },
+        {
+          "root": "observations",
+          "path": "reports/research-observation/runs/2026-12-11/20261214T002500Z-4bcee5df/manifest.json",
+          "sha256": "3f0cac7540e999e5548a25f95a8a8848d033849bcac3b697365bad02c8b35c9d"
+        },
+        {
+          "root": "archive",
+          "path": "snapshots/9b1ca2f37eeab33429b18f039e271ec4569109923583b54e43a79ec3722f8fb0.json",
+          "sha256": "9b1ca2f37eeab33429b18f039e271ec4569109923583b54e43a79ec3722f8fb0"
+        },
+        {
+          "root": "observations",
+          "path": "reports/research-observation/runs/2026-12-14/20261215T002500Z-46495bc7/manifest.json",
+          "sha256": "5d7e640b5519b239066e87c06e3bc908d9cd2c5d00d5ecf373be8c3a54750140"
+        },
+        {
+          "root": "archive",
+          "path": "snapshots/139e3ba93e714a031108024ca28b0081df1c5c024571b9af06aa8addb08ffb21.json",
+          "sha256": "139e3ba93e714a031108024ca28b0081df1c5c024571b9af06aa8addb08ffb21"
+        },
+        {
+          "root": "observations",
+          "path": "reports/research-observation/runs/2026-12-15/20261216T002500Z-9b1e852d/manifest.json",
+          "sha256": "a0aeca7bd7c56e5903e6b04aa32da7f8cd20c48614d324358905c6bce1608c77"
+        },
+        {
+          "root": "archive",
+          "path": "snapshots/e2c14982f03825d6d10f753c64e37959cfe5136f298dfd488ea3a083537d9329.json",
+          "sha256": "e2c14982f03825d6d10f753c64e37959cfe5136f298dfd488ea3a083537d9329"
+        },
+        {
+          "root": "observations",
+          "path": "reports/research-observation/runs/2026-12-16/20261217T002500Z-4bdab781/manifest.json",
+          "sha256": "ab2d94ddf1890bbdf366f6969c54d3d95aff6bdf33de1b0a63c99224b4e53a86"
+        },
+        {
+          "root": "archive",
+          "path": "snapshots/cc1229bf4b2df6bd6f26233a3a046826261285e344135d552cba206a5ee841f5.json",
+          "sha256": "cc1229bf4b2df6bd6f26233a3a046826261285e344135d552cba206a5ee841f5"
+        },
+        {
+          "root": "observations",
+          "path": "reports/research-observation/runs/2026-12-17/20261218T002500Z-399240c1/manifest.json",
+          "sha256": "81f3dc28bf5a4a6bc768ecb6875bbf737513136de262424d18532455a9e5b5e9"
+        },
+        {
+          "root": "archive",
+          "path": "snapshots/e3051046a61ea570392412190898bc6f100a5894a44ff21c2ce6a77402f627af.json",
+          "sha256": "e3051046a61ea570392412190898bc6f100a5894a44ff21c2ce6a77402f627af"
+        },
+        {
+          "root": "observations",
+          "path": "reports/research-observation/runs/2026-12-18/20261221T002500Z-bfa8a0f8/manifest.json",
+          "sha256": "b7d1178338ed080af0a293d93eeeb0e1a4e9d1c8651e7dd0f8597505efeb68ab"
+        },
+        {
+          "root": "archive",
+          "path": "snapshots/d18dc368c6f9ac2f739f2f86055d7a640bb9baa6e4de81d7e478a9f0edce1d0a.json",
+          "sha256": "d18dc368c6f9ac2f739f2f86055d7a640bb9baa6e4de81d7e478a9f0edce1d0a"
+        },
+        {
+          "root": "observations",
+          "path": "reports/research-observation/runs/2026-12-21/20261222T002500Z-a581d872/manifest.json",
+          "sha256": "c95ac28889eee060ad8213bfeb51a04891a0fa677de5ad9a28e12d4338cd389f"
+        },
+        {
+          "root": "archive",
+          "path": "snapshots/3cd845eb20d48191a97e1fca7ef7bdf08b43b529ac5f36920110f4f9c4116465.json",
+          "sha256": "3cd845eb20d48191a97e1fca7ef7bdf08b43b529ac5f36920110f4f9c4116465"
+        }
+      ],
+      "readyAt": "2026-12-22T00:52:22.594763+00:00"
+    },
+    "policyActiveCount": null,
+    "stockShareFlow": {
+      "asOf": "2026-12-21",
+      "value": "0.01253570862195626766775804163",
+      "verified": true,
+      "receivedAt": "2026-12-22T00:25:01.840435+00:00",
+      "dependencyReadyAt": [
+        "2026-12-22T00:25:01.844553+00:00",
+        "2026-12-22T00:25:04.688863+00:00"
+      ],
+      "evidence": [
+        {
+          "root": "observations",
+          "path": "reports/research-observation/runs/2026-12-21/20261222T002500Z-a581d872/manifest.json",
+          "sha256": "c95ac28889eee060ad8213bfeb51a04891a0fa677de5ad9a28e12d4338cd389f"
+        },
+        {
+          "root": "archive",
+          "path": "snapshots/3cd845eb20d48191a97e1fca7ef7bdf08b43b529ac5f36920110f4f9c4116465.json",
+          "sha256": "3cd845eb20d48191a97e1fca7ef7bdf08b43b529ac5f36920110f4f9c4116465"
+        }
+      ],
+      "readyAt": "2026-12-22T00:52:22.594763+00:00"
+    },
+    "bondShareFlow": {
+      "asOf": "2026-12-21",
+      "value": "0.005395558093518437279685624545",
+      "verified": true,
+      "receivedAt": "2026-12-22T00:25:01.840435+00:00",
+      "dependencyReadyAt": [
+        "2026-12-22T00:25:01.844553+00:00",
+        "2026-12-22T00:25:04.688863+00:00"
+      ],
+      "evidence": [
+        {
+          "root": "observations",
+          "path": "reports/research-observation/runs/2026-12-21/20261222T002500Z-a581d872/manifest.json",
+          "sha256": "c95ac28889eee060ad8213bfeb51a04891a0fa677de5ad9a28e12d4338cd389f"
+        },
+        {
+          "root": "archive",
+          "path": "snapshots/3cd845eb20d48191a97e1fca7ef7bdf08b43b529ac5f36920110f4f9c4116465.json",
+          "sha256": "3cd845eb20d48191a97e1fca7ef7bdf08b43b529ac5f36920110f4f9c4116465"
+        }
+      ],
+      "readyAt": "2026-12-22T00:52:22.594763+00:00"
+    },
+    "stockFinancingBuyShare": {
+      "asOf": "2026-12-21",
+      "value": "0.08851301251488999635347028078",
+      "verified": true,
+      "receivedAt": "2026-12-22T00:25:03.715449+00:00",
+      "dependencyReadyAt": [
+        "2026-12-22T00:25:03.719910+00:00",
+        "2026-12-22T00:25:04.688863+00:00"
+      ],
+      "evidence": [
+        {
+          "root": "observations",
+          "path": "reports/research-observation/runs/2026-12-21/20261222T002500Z-a581d872/manifest.json",
+          "sha256": "c95ac28889eee060ad8213bfeb51a04891a0fa677de5ad9a28e12d4338cd389f"
+        },
+        {
+          "root": "archive",
+          "path": "snapshots/3cd845eb20d48191a97e1fca7ef7bdf08b43b529ac5f36920110f4f9c4116465.json",
+          "sha256": "3cd845eb20d48191a97e1fca7ef7bdf08b43b529ac5f36920110f4f9c4116465"
+        }
+      ],
+      "readyAt": "2026-12-22T00:52:22.594763+00:00"
+    }
+  },
+  "gaps": {
+    "stockReturn5": "price_publication_proof_invalid",
+    "stockReturn20": "price_publication_proof_invalid",
+    "stockVol20": "price_publication_proof_invalid",
+    "bondReturn5": "price_publication_proof_invalid",
+    "bondReturn20": "price_publication_proof_invalid",
+    "bondVol20": "price_publication_proof_invalid",
+    "policyActiveCount": {
+      "reason": "five_decision_intervals_without_certified_review",
+      "capturedCandidateCount": 10,
+      "evidence": [
+        {
+          "root": "observations",
+          "path": "reports/research-observation/runs/2026-12-21/20261222T002500Z-a581d872/manifest.json",
+          "sha256": "c95ac28889eee060ad8213bfeb51a04891a0fa677de5ad9a28e12d4338cd389f"
+        },
+        {
+          "root": "archive",
+          "path": "snapshots/3cd845eb20d48191a97e1fca7ef7bdf08b43b529ac5f36920110f4f9c4116465.json",
+          "sha256": "3cd845eb20d48191a97e1fca7ef7bdf08b43b529ac5f36920110f4f9c4116465"
+        }
+      ],
+      "reviewedScope": {
+        "coveredIntervals": 0,
+        "expectedIntervals": 5,
+        "intervals": [
+          {
+            "startAt": "2026-12-15T08:55:00+08:00",
+            "endAt": "2026-12-16T08:55:00+08:00",
+            "sourceScope": "gov-list-csrc-home",
+            "complete": false,
+            "missingPolls": [],
+            "upcomingPolls": [],
+            "pendingReviews": [
+              {
+                "slot": "2026-12-15T19:40:00+08:00",
+                "unreviewedRevisions": [
+                  "366d90997a11bd281bfd4be6afeb0bcdced49377e032bbcbad7cae5ea31cc1aa",
+                  "45d922c8ec5580a84b6bfce5c9ea72108e1b9b092fcf1f0dcaa04a0c2771430e",
+                  "744ccee48dd562fb5e8a7b5119f0b419a169e3ef4c6314c588273860fbf35da0"
+                ],
+                "emptyCaptureUnchecked": false
+              },
+              {
+                "slot": "2026-12-16T08:25:00+08:00",
+                "unreviewedRevisions": [
+                  "366d90997a11bd281bfd4be6afeb0bcdced49377e032bbcbad7cae5ea31cc1aa",
+                  "45d922c8ec5580a84b6bfce5c9ea72108e1b9b092fcf1f0dcaa04a0c2771430e",
+                  "744ccee48dd562fb5e8a7b5119f0b419a169e3ef4c6314c588273860fbf35da0"
+                ],
+                "emptyCaptureUnchecked": false
+              }
+            ]
+          },
+          {
+            "startAt": "2026-12-16T08:55:00+08:00",
+            "endAt": "2026-12-17T08:55:00+08:00",
+            "sourceScope": "gov-list-csrc-home",
+            "complete": false,
+            "missingPolls": [],
+            "upcomingPolls": [],
+            "pendingReviews": [
+              {
+                "slot": "2026-12-16T19:40:00+08:00",
+                "unreviewedRevisions": [
+                  "366d90997a11bd281bfd4be6afeb0bcdced49377e032bbcbad7cae5ea31cc1aa",
+                  "45d922c8ec5580a84b6bfce5c9ea72108e1b9b092fcf1f0dcaa04a0c2771430e",
+                  "744ccee48dd562fb5e8a7b5119f0b419a169e3ef4c6314c588273860fbf35da0"
+                ],
+                "emptyCaptureUnchecked": false
+              },
+              {
+                "slot": "2026-12-17T08:25:00+08:00",
+                "unreviewedRevisions": [
+                  "366d90997a11bd281bfd4be6afeb0bcdced49377e032bbcbad7cae5ea31cc1aa",
+                  "45d922c8ec5580a84b6bfce5c9ea72108e1b9b092fcf1f0dcaa04a0c2771430e",
+                  "744ccee48dd562fb5e8a7b5119f0b419a169e3ef4c6314c588273860fbf35da0"
+                ],
+                "emptyCaptureUnchecked": false
+              }
+            ]
+          },
+          {
+            "startAt": "2026-12-17T08:55:00+08:00",
+            "endAt": "2026-12-18T08:55:00+08:00",
+            "sourceScope": "gov-list-csrc-home",
+            "complete": false,
+            "missingPolls": [],
+            "upcomingPolls": [],
+            "pendingReviews": [
+              {
+                "slot": "2026-12-17T19:40:00+08:00",
+                "unreviewedRevisions": [
+                  "366d90997a11bd281bfd4be6afeb0bcdced49377e032bbcbad7cae5ea31cc1aa",
+                  "45d922c8ec5580a84b6bfce5c9ea72108e1b9b092fcf1f0dcaa04a0c2771430e",
+                  "744ccee48dd562fb5e8a7b5119f0b419a169e3ef4c6314c588273860fbf35da0"
+                ],
+                "emptyCaptureUnchecked": false
+              },
+              {
+                "slot": "2026-12-18T08:25:00+08:00",
+                "unreviewedRevisions": [
+                  "366d90997a11bd281bfd4be6afeb0bcdced49377e032bbcbad7cae5ea31cc1aa",
+                  "45d922c8ec5580a84b6bfce5c9ea72108e1b9b092fcf1f0dcaa04a0c2771430e",
+                  "744ccee48dd562fb5e8a7b5119f0b419a169e3ef4c6314c588273860fbf35da0"
+                ],
+                "emptyCaptureUnchecked": false
+              }
+            ]
+          },
+          {
+            "startAt": "2026-12-18T08:55:00+08:00",
+            "endAt": "2026-12-21T08:55:00+08:00",
+            "sourceScope": "gov-list-csrc-home",
+            "complete": false,
+            "missingPolls": [],
+            "upcomingPolls": [],
+            "pendingReviews": [
+              {
+                "slot": "2026-12-18T19:40:00+08:00",
+                "unreviewedRevisions": [
+                  "366d90997a11bd281bfd4be6afeb0bcdced49377e032bbcbad7cae5ea31cc1aa",
+                  "45d922c8ec5580a84b6bfce5c9ea72108e1b9b092fcf1f0dcaa04a0c2771430e",
+                  "744ccee48dd562fb5e8a7b5119f0b419a169e3ef4c6314c588273860fbf35da0"
+                ],
+                "emptyCaptureUnchecked": false
+              },
+              {
+                "slot": "2026-12-19T08:25:00+08:00",
+                "unreviewedRevisions": [
+                  "366d90997a11bd281bfd4be6afeb0bcdced49377e032bbcbad7cae5ea31cc1aa",
+                  "744ccee48dd562fb5e8a7b5119f0b419a169e3ef4c6314c588273860fbf35da0",
+                  "c12fde6d598bb16e12ed47f4a745a4e79aec9683d01a0ddf6efc8d4f9ad7aafa"
+                ],
+                "emptyCaptureUnchecked": false
+              },
+              {
+                "slot": "2026-12-19T19:40:00+08:00",
+                "unreviewedRevisions": [
+                  "366d90997a11bd281bfd4be6afeb0bcdced49377e032bbcbad7cae5ea31cc1aa",
+                  "744ccee48dd562fb5e8a7b5119f0b419a169e3ef4c6314c588273860fbf35da0",
+                  "c12fde6d598bb16e12ed47f4a745a4e79aec9683d01a0ddf6efc8d4f9ad7aafa"
+                ],
+                "emptyCaptureUnchecked": false
+              },
+              {
+                "slot": "2026-12-20T08:25:00+08:00",
+                "unreviewedRevisions": [
+                  "366d90997a11bd281bfd4be6afeb0bcdced49377e032bbcbad7cae5ea31cc1aa",
+                  "744ccee48dd562fb5e8a7b5119f0b419a169e3ef4c6314c588273860fbf35da0",
+                  "c12fde6d598bb16e12ed47f4a745a4e79aec9683d01a0ddf6efc8d4f9ad7aafa"
+                ],
+                "emptyCaptureUnchecked": false
+              },
+              {
+                "slot": "2026-12-20T19:40:00+08:00",
+                "unreviewedRevisions": [
+                  "366d90997a11bd281bfd4be6afeb0bcdced49377e032bbcbad7cae5ea31cc1aa",
+                  "744ccee48dd562fb5e8a7b5119f0b419a169e3ef4c6314c588273860fbf35da0",
+                  "c12fde6d598bb16e12ed47f4a745a4e79aec9683d01a0ddf6efc8d4f9ad7aafa"
+                ],
+                "emptyCaptureUnchecked": false
+              },
+              {
+                "slot": "2026-12-21T08:25:00+08:00",
+                "unreviewedRevisions": [
+                  "366d90997a11bd281bfd4be6afeb0bcdced49377e032bbcbad7cae5ea31cc1aa",
+                  "744ccee48dd562fb5e8a7b5119f0b419a169e3ef4c6314c588273860fbf35da0",
+                  "c12fde6d598bb16e12ed47f4a745a4e79aec9683d01a0ddf6efc8d4f9ad7aafa"
+                ],
+                "emptyCaptureUnchecked": false
+              }
+            ]
+          },
+          {
+            "startAt": "2026-12-21T08:55:00+08:00",
+            "endAt": "2026-12-22T08:55:00+08:00",
+            "sourceScope": "gov-list-csrc-home",
+            "complete": false,
+            "missingPolls": [],
+            "upcomingPolls": [],
+            "pendingReviews": [
+              {
+                "slot": "2026-12-21T19:40:00+08:00",
+                "unreviewedRevisions": [
+                  "366d90997a11bd281bfd4be6afeb0bcdced49377e032bbcbad7cae5ea31cc1aa",
+                  "744ccee48dd562fb5e8a7b5119f0b419a169e3ef4c6314c588273860fbf35da0",
+                  "c12fde6d598bb16e12ed47f4a745a4e79aec9683d01a0ddf6efc8d4f9ad7aafa"
+                ],
+                "emptyCaptureUnchecked": false
+              },
+              {
+                "slot": "2026-12-22T08:25:00+08:00",
+                "unreviewedRevisions": [
+                  "366d90997a11bd281bfd4be6afeb0bcdced49377e032bbcbad7cae5ea31cc1aa",
+                  "744ccee48dd562fb5e8a7b5119f0b419a169e3ef4c6314c588273860fbf35da0",
+                  "c12fde6d598bb16e12ed47f4a745a4e79aec9683d01a0ddf6efc8d4f9ad7aafa"
+                ],
+                "emptyCaptureUnchecked": false
+              }
+            ]
+          }
+        ],
+        "observedReviewedEventIds": [],
+        "relatedFollowups": [
+          {
+            "parentEventId": "state-council-2026-11-27-stabilization",
+            "url": "https://www.csrc.gov.cn/csrc/c100028/c7673674/content.shtml",
+            "publishedAt": "2026-11-27T19:10:03+08:00",
+            "sha256": "6fdb865ccdbd2037c13d0bd0d5b6907db54f9c7a1ded75e1280712c5bede65f1",
+            "reviewedAt": "2026-11-27T12:25:15.443387+00:00",
+            "evidencePath": "reports/research-observation/runs/2026-11-27/20261127T115450Z-c4c154d1/inputs/20261127T115450Z-562e98af-policy-etf-day/policy_054d847ad3b60d82979c.body"
+          }
+        ],
+        "count": null,
+        "eventIds": [],
+        "reviewEvidence": [
+          {
+            "root": "observations",
+            "path": "reports/research-policy-reviews/2026-11-27-capture-092054/receipt.json",
+            "sha256": "12da3de8ac1978104967168f49f3dcf5044fdf786956f99542fdf6adbea628ed"
+          },
+          {
+            "root": "observations",
+            "path": "reports/research-observation/runs/2026-11-27/20261127T092054Z-465a8da5/manifest.json",
+            "sha256": "cf95a0fc952a00f5b3b1c0881587ec88be3acca67e09d696c863d6d7e54aebcd"
+          },
+          {
+            "root": "archive",
+            "path": "snapshots/edfe0c5bcded6feefe0cb2b14b8907eec2ebba7e6929582cc1546e2e5963e495.json",
+            "sha256": "edfe0c5bcded6feefe0cb2b14b8907eec2ebba7e6929582cc1546e2e5963e495"
+          },
+          {
+            "root": "observations",
+            "path": "reports/research-policy-reviews/2026-11-27-evening-followup/receipt.json",
+            "sha256": "04c6897b5b0f0c40591696d1094e1a5f5e0ad1f06607ed1e49f87d7a982fb4f4"
+          },
+          {
+            "root": "observations",
+            "path": "reports/research-observation/runs/2026-11-27/20261127T115450Z-c4c154d1/manifest.json",
+            "sha256": "f3a81e8dbccc11b4244bf139ad218e87c69c3f48f910174e6031bc7056bd4b32"
+          },
+          {
+            "root": "archive",
+            "path": "snapshots/f1720ee003dbe33d7b6286245e5c0ecac3bd442eef31c946b9fca23660c6b746.json",
+            "sha256": "f1720ee003dbe33d7b6286245e5c0ecac3bd442eef31c946b9fca23660c6b746"
+          }
+        ],
+        "reviewReadyAt": "2026-11-27T12:25:15.443387+00:00"
+      }
+    }
+  },
+  "transportRecoveryVersion": 1
+}

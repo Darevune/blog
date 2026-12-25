@@ -1,0 +1,37 @@
+{
+  "day": "2026-12-22",
+  "startedAt": "2026-12-22T01:28:00.708756+00:00",
+  "finishedAt": "2026-12-22T01:28:00.845832+00:00",
+  "trigger": {
+    "unit": "etf-research-opening.timer",
+    "id": "1beb5245c06d434ab0d446f97cecd58c",
+    "realtimeUsec": 1797038760572990,
+    "managerTimer": {
+      "lastTriggerUsec": 1797902880572996,
+      "calendar": [
+        "*-*-* 09:26:00 Asia/Shanghai",
+        "*-*-* 09:28:00 Asia/Shanghai"
+      ]
+    },
+    "managerTimerCheckedAt": "2026-12-22T01:28:00.708745+00:00",
+    "managerTimerError": null
+  },
+  "quotes": {
+    "510300": {
+      "status": "tradable",
+      "openingPrice": "4.0600",
+      "reference": "4.0650",
+      "phase": "T111    ",
+      "exchangeAt": "2026-12-22T09:28:00+08:00",
+      "requestedAt": "2026-12-22T09:28:00.718744+08:00"
+    },
+    "511010": {
+      "status": "tradable",
+      "openingPrice": "140.8070",
+      "reference": "140.8140",
+      "phase": "T111    ",
+      "exchangeAt": "2026-12-22T09:28:00+08:00",
+      "requestedAt": "2026-12-22T09:28:00.718960+08:00"
+    }
+  }
+}
