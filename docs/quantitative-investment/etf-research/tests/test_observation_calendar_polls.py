@@ -32,8 +32,9 @@ class CalendarPollTests(unittest.TestCase):
         journal = [
             entry(slot, USER_UNIT=SERVICE, JOB_TYPE='start'),
             entry(ready+timedelta(seconds=1), _SYSTEMD_USER_UNIT=SERVICE, _TRANSPORT='stdout',
-                  _SYSTEMD_INVOCATION_ID=invocation, MESSAGE=json.dumps(dict(result,receipt=receipt))),
-            entry(ready+timedelta(seconds=2), USER_UNIT=SERVICE, JOB_TYPE='start', JOB_RESULT='done'),
+                  _SYSTEMD_INVOCATION_ID=invocation, _BOOT_ID='1'*32, MESSAGE=json.dumps(dict(result,receipt=receipt))),
+            entry(ready+timedelta(seconds=2), USER_UNIT=SERVICE, JOB_TYPE='start', JOB_RESULT='done',
+                  USER_INVOCATION_ID=invocation, _BOOT_ID='1'*32),
         ]
         with TemporaryDirectory() as scratch:
             root = Path(scratch)

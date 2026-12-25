@@ -32,16 +32,17 @@ def completed_timer_output(day, scheduled, timer, service, journal, clock):
         if logged < activated:
             continue
         if entry.get('USER_UNIT') == service and entry.get('JOB_TYPE') == 'start' and 'JOB_RESULT' in entry:
-            completions.append((logged, entry['JOB_RESULT']))
+            completions.append((logged, entry['JOB_RESULT'], entry.get('USER_INVOCATION_ID'), entry.get('_BOOT_ID')))
         message = entry.get('MESSAGE', '')
         if (entry.get('_SYSTEMD_USER_UNIT') == service and entry.get('_TRANSPORT') == 'stdout'
                 and isinstance(message, str) and message.startswith('{')):
-            stdout.append((logged, entry.get('_SYSTEMD_INVOCATION_ID'), json.loads(message)))
+            stdout.append((logged, entry.get('_SYSTEMD_INVOCATION_ID'), entry.get('_BOOT_ID'), json.loads(message)))
     if len(stdout) != 1 or len(completions) != 1:
         raise ValueError('Expected one service stdout and one manager completion')
-    logged, producer, output = stdout[0]
-    finished, result = completions[0]
-    if producer != invocation or result != 'done' or not activated <= logged <= finished:
+    logged, producer, boot, output = stdout[0]
+    finished, result, completed_invocation, completed_boot = completions[0]
+    if (not invocation or producer != invocation or completed_invocation != invocation
+            or not boot or boot != completed_boot or result != 'done' or not activated <= logged <= finished):
         raise ValueError('Service stdout or manager job differs from the completed invocation')
     timing = dict(scheduledAt=slot.isoformat(), activatedAt=activated.isoformat(),
                   latestStartAt=(activated+window).isoformat(), loggedAt=logged.isoformat(),
