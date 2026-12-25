@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "previousDate": "2026-12-11",
+  "scope": "SSE A-share and STAR turnover, SSE exchange-wide margin",
+  "status": "partial_capture",
+  "historicalPointInTime": false,
+  "researchOnly": true,
+  "receivedAt": "2026-12-14T11:40:03.575384+00:00",
+  "featureReadyAt": "2026-12-14T11:40:03.580251+00:00",
+  "checkedAt": "2026-12-14T11:40:03.580251+00:00",
+  "publishedAt": null,
+  "turnoverCny": "714917000000.00",
+  "margin": null,
+  "relativeTurnover20": null,
+  "breadth": null,
+  "issues": {
+    "margin": "Incomplete or inconsistent adjacent-session financing summary"
+  }
+}

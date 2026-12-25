@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "path": "reports/research-calendar-watch/2027/20261214T000500Z-ad924661",
+  "year": 2027,
+  "status": "waiting_for_both_exchanges",
+  "trigger": {
+    "unit": "etf-research-calendar-watch.timer",
+    "invocationId": "ad7976fa386a4b55be951d6eced5eac1",
+    "timerRealtimeUsec": 1796996100573455
+  },
+  "archiveSha256": "ee3da3226cd120d15e815f10f426f20d1ac45a8be570e7d9d50185c86ce10b1b",
+  "manifestSha256": "a1d662ee2b20761b73a3d2cbcaf12218e9ed6ef7444645a4283336baea3c8769",
+  "archiveVerifiedAt": "2026-12-14T00:05:01.303277+00:00"
+}
