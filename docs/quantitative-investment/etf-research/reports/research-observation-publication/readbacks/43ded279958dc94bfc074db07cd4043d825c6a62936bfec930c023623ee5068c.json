@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "commit": "51217ec8821e46c7435729a4f15aa999a846e35b",
+  "through": "2026-12-15T14:20:00.642020+00:00",
+  "catalogSha256": "43ded279958dc94bfc074db07cd4043d825c6a62936bfec930c023623ee5068c",
+  "manifestSha256": "9f67f0023a803ac6c11182e58fb1cbd6eb15654443a1ffed629a8128332e53c5",
+  "batchCount": 19,
+  "batchId": "20261215T142000642020Z-743e97ee",
+  "readbackScope": "complete_evidence_chain",
+  "filesReadBack": 3698,
+  "inventorySha256": "ddf7a03cdbf19e0d7f8b508795b41c76f2cee9d155ebe648130664fd42d39663",
+  "readbackTransport": "git",
+  "readbackBranchTip": "51217ec8821e46c7435729a4f15aa999a846e35b",
+  "verifiedAt": "2026-12-25T14:57:10.660819+00:00",
+  "verificationClock": {
+    "source": "ssh_ntp",
+    "ntpSynchronized": true,
+    "sampledAt": "2026-12-25T14:57:10.660819+00:00",
+    "requestStartedAt": "2026-12-25T14:57:06.426565+00:00",
+    "responseReceivedAt": "2026-12-25T14:57:07.075882+00:00",
+    "roundTripMs": 657
+  }
+}
