@@ -7,11 +7,7 @@ import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from audit_observation_night_release import matching_files, verify_night_jobs
-from audit_observation_repository import audit
-from backup_independent_observations import recover
 from observation_label_run_audit import read_journal
-from observation_public_readback import public_readback_selection
 from pack_observation_evidence import review_files
 from etf_research.evidence_archive import safe_path
 from etf_research.policy_events import TZ, instant
@@ -71,6 +67,11 @@ def verify_night_reviews(source, exported, backed_up, names):
 
 
 def reconcile(project, store, observed, export_journal, backup_journal, *, manifest=None):
+    from audit_observation_night_release import matching_files, verify_night_jobs
+    from audit_observation_repository import audit
+    from backup_independent_observations import recover
+    from observation_public_readback import public_readback_selection
+
     readback, catalog = public_readback_selection(project, observed)
     if catalog is None or not catalog['batches']:
         raise ValueError('No scheduled public batch with a verified GitHub read-back at the requested time')
