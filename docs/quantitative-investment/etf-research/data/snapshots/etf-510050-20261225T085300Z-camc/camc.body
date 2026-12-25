@@ -1,0 +1,285 @@
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta name="keywords" content="" />
+	<meta name="description" content="" />
+	<meta name="author" content="www.fractal-technology.com" />
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+	<meta name="renderer" content="webkit">
+	<title>分红情况</title>
+	<link href="/product/static/new2/css/global.css?v=20250804" rel="stylesheet" type="text/css" />
+	<link rel="stylesheet" href="/product/static/new2/css/laydate.css?v=20250804" type="text/css">
+	<link href="/product/static/new2/css/animate.css?v=20250804" rel="stylesheet" type="text/css" />
+	<link href="/product/static/new2/css/page.css?v=20250804 " rel="stylesheet" type="text/css" />
+	<link href="/product/static/new2/css/iframe.css?v=20250804 " rel="stylesheet" type="text/css" />
+	<script src="/product/static/new2/js/laydate.js?v=20250804"></script>
+	<script src="/product/static/new2/js/jquery-1.11.3.min.js?v=20250804"></script>
+	<script src="/product/static/new2/js/global.js?v=20250804"></script>
+	<script src="/product/static/new2/js/sortList.js?v=20250804"></script>
+	<script src="/product/static/new2/js/px.js?v=20250804"></script>
+	<script src="/product/static/new2/js/indexfundvalue.js?v=20250804"></script>
+</head>
+<body>
+<div class="fund_overview2 historical_worth2">
+	<div class="block">
+		<div class="con clearfix">
+			<div class="l j-l">
+				<div class="list2">
+					<div class="tit">分红情况</div>
+					<div class="liner3 border">
+						<form id="queryForm" name="queryForm" action="fundLishifenhong.do" method="post">
+							<input name="fundcode" type="hidden" value="510050">
+						</form>
+								<div class="t_head middle-box">
+									<table class="table-head middle-cont" id="hoverBox1">
+										<thead>
+										<tr>
+											<th><span class="s1">年份</span></th>
+											<th><span class="s1">权益登记日</span></th>
+											<th><span class="s1">每份分红（元）</span></th>
+											<th><span class="s1">分红发放日</span></th>
+										</tr>
+										</thead>
+									</table>
+								</div>
+								<div class="t_cont">
+									<table class="table-cont" id="hoverBox1_1">
+										<tbody>
+										
+											
+												<tr>
+													<td>2026 </td>
+													<td>2026-12-01</td>
+													<td>0.0520</td>
+													<td>2026-12-07</td>
+												</tr>
+											
+												<tr>
+													<td>2025 </td>
+													<td>2025-12-16</td>
+													<td>0.0800</td>
+													<td>2025-12-22</td>
+												</tr>
+											
+												<tr>
+													<td>2024 </td>
+													<td>2024-11-29</td>
+													<td>0.0550</td>
+													<td>2024-12-05</td>
+												</tr>
+											
+												<tr>
+													<td>2023 </td>
+													<td>2023-11-24</td>
+													<td>0.0390</td>
+													<td>2023-11-30</td>
+												</tr>
+											
+												<tr>
+													<td>2022 </td>
+													<td>2022-11-30</td>
+													<td>0.0370</td>
+													<td>2022-12-06</td>
+												</tr>
+											
+												<tr>
+													<td>2021 </td>
+													<td>2021-11-26</td>
+													<td>0.0410</td>
+													<td>2021-12-02</td>
+												</tr>
+											
+												<tr>
+													<td>2020 </td>
+													<td>2020-11-27</td>
+													<td>0.0510</td>
+													<td>2020-12-03</td>
+												</tr>
+											
+												<tr>
+													<td>2019 </td>
+													<td>2019-11-29</td>
+													<td>0.0470</td>
+													<td>2019-12-05</td>
+												</tr>
+											
+												<tr>
+													<td>2018 </td>
+													<td>2018-11-30</td>
+													<td>0.0490</td>
+													<td>2018-12-06</td>
+												</tr>
+											
+												<tr>
+													<td>2017 </td>
+													<td>2017-11-27</td>
+													<td>0.0540</td>
+													<td>2017-12-01</td>
+												</tr>
+											
+												<tr>
+													<td>2016 </td>
+													<td>2016-11-28</td>
+													<td>0.0530</td>
+													<td>2016-12-02</td>
+												</tr>
+											
+												<tr>
+													<td>2014 </td>
+													<td>2014-11-14</td>
+													<td>0.0430</td>
+													<td>2014-11-20</td>
+												</tr>
+											
+												<tr>
+													<td>2013 </td>
+													<td>2013-11-14</td>
+													<td>0.0530</td>
+													<td>2013-11-20</td>
+												</tr>
+											
+												<tr>
+													<td>2012 </td>
+													<td>2012-11-12</td>
+													<td>0.0370</td>
+													<td>2012-11-16</td>
+												</tr>
+											
+												<tr>
+													<td>2012 </td>
+													<td>2012-05-15</td>
+													<td>0.0110</td>
+													<td>2012-05-21</td>
+												</tr>
+											
+												<tr>
+													<td>2010 </td>
+													<td>2010-11-15</td>
+													<td>0.0260</td>
+													<td>2010-11-19</td>
+												</tr>
+											
+												<tr>
+													<td>2008 </td>
+													<td>2008-11-18</td>
+													<td>0.0600</td>
+													<td>2008-11-24</td>
+												</tr>
+											
+												<tr>
+													<td>2006 </td>
+													<td>2006-11-15</td>
+													<td>0.0370</td>
+													<td>2006-11-21</td>
+												</tr>
+											
+												<tr>
+													<td>2006 </td>
+													<td>2006-05-18</td>
+													<td>0.0240</td>
+													<td>2006-05-24</td>
+												</tr>
+											
+												<tr>
+													<td> </td>
+													<td></td>
+													<td>合计:0.8490</td>
+													<td></td>
+												</tr>
+											
+										
+										</tbody>
+									</table>
+								</div>
+					</div>
+					<!-- 分页 -->
+					<div class="page-mod">
+						<ul class="page-box p-show clearfix">
+							<li class="page-item prev page-arrow">
+								<a id="prev" href="javascript:void(0);" onclick="upPage();"></a>
+							</li>
+							<li  class="page-item"><a href="javascript:void(0)"  class="cur"  onclick="thisPage(1)" >1</a> </li>
+							<li class="page-item next page-arrow">
+								<a id="next" href="javascript:void(0)" onclick="nextPage();"></a>
+							</li>
+							<li class="page-item jump">
+								<a class="clearfix">
+									<div class="page-input"><input type="text" id="goNum"></div>
+									<button type="submit" class="page-btn" onclick="goPage()">GO</button>
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<script type="text/javascript">
+	window.onload = function() {
+		let totalPage = '1';
+		let currentPage = '1';
+		let next = document.querySelector("#next");
+		if (totalPage == currentPage) {
+			next.style.cursor = "no-drop";
+			next.style.opacity = 0.5;
+		} else {
+			next.style.cursor = "pointer";
+			next.style.opacity = 1;
+		}
+		let prev = document.querySelector("#prev");
+		if (currentPage == 1) {
+			prev.style.cursor = "no-drop";
+			prev.style.opacity = 0.5;
+		} else {
+			prev.style.cursor = "pointer";
+			prev.style.opacity = 1;
+		}
+	}
+</script>
+<script type="text/javascript">
+	//下一页
+	function nextPage(){
+		let totalPage = '1';
+		let currentPage = '1';
+		if (totalPage != currentPage) {
+			var hidden = "<input type='hidden' name='pageIndex' value='2' />";
+			$("#queryForm").append(hidden).submit();
+		}
+	}
+
+	//上一页
+	function upPage(){
+		let currentPage = '1';
+		if (currentPage != 1) {
+			var hidden = "<input type='hidden' name='pageIndex' value='0' />";
+			$("#queryForm").append(hidden).submit();
+		}
+	}
+
+	//点击当前页
+	function thisPage(num){
+		var hidden = "<input type='hidden' name='pageIndex' value='"+num+"' />";
+		$("#queryForm").append(hidden).submit();
+	}
+
+	//点击当前页
+	function goPage(){
+		var goNum=$("#goNum").val();
+		let totalPage = '1';
+		if (goNum > totalPage) {
+			return;
+		}
+		var hidden = "<input type='hidden' name='pageIndex' value='"+goNum+"' />";
+		$("#queryForm").append(hidden).submit();
+	}
+
+</script>
+</body>
+
+</html>

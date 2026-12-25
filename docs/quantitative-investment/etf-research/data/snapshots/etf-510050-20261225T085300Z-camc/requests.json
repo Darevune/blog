@@ -1,0 +1,14 @@
+[
+  {
+    "name": "camc",
+    "url": "https://fund.chinaamc.com/product/fundLishifenhong.do?fundcode=510050",
+    "referer": "https://fund.chinaamc.com/",
+    "requested_at_utc": "2026-12-25T08:54:55.935691+00:00",
+    "status": 200,
+    "effective_url": "https://fund.chinaamc.com/product/fundLishifenhong.do?fundcode=510050",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 8115,
+    "sha256": "0ef5d737fea305dd77653ecc63a765c8a1635e5cbb63a187927aa75cee98c169"
+  }
+]
