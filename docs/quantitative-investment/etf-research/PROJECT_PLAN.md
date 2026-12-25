@@ -1,5 +1,7 @@
 # 项目计划与当前状态
 
+双盘覆盖预检已增补跨期路径冲突及未准备证据包的回归测试；未提前通过第二期实物恢复。
+
 [首期复盘双盘恢复](reports/2026-12-25-review-restore/dual-disk.md)首期完整依赖恢复通过；双期覆盖预检可复跑，第二期待新归档。[容量观测](reports/2026-12-25-review-restore/capacity.md)显示主盘仅余约 3.7 GiB，暂不扩大采集。
 
 [首期复盘封存件双盘抽验](reports/2026-12-25-review-restore/dual-disk.md)各 3/3；尚非两期完整证据链的双盘验收。
