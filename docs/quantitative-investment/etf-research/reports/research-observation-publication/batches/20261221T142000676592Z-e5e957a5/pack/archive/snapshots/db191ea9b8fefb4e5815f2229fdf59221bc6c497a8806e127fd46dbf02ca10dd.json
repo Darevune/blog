@@ -1,0 +1,561 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-12-21T11:40:04.029662+00:00",
+  "files": {
+    "config/collection.json": {
+      "sha256": "bfd38c5197c1cbd10cd5264a4499d43599c9a6546412d6ad896a65de12ccffe8",
+      "bytes": 376
+    },
+    "config/research_observation.json": {
+      "sha256": "c1784343ca447dff3e482656924d5bf8329e40d483b14d4709ec09a9182b8f6d",
+      "bytes": 100
+    },
+    "data/snapshots/2026-11-04-calendar-08/calendar.json": {
+      "sha256": "950a3bfe2bab7ad484abc03aa27207bc70a49a4a144f495899cf1bd2aa10c8c6",
+      "bytes": 42763
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/catalog_510300.body": {
+      "sha256": "9fce0729f1d183fcc9ea4d353040641d61592585ead492076e1641b1b9198d44",
+      "bytes": 204133
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/catalog_510300_attempt_01.body": {
+      "sha256": "9fce0729f1d183fcc9ea4d353040641d61592585ead492076e1641b1b9198d44",
+      "bytes": 204133
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/catalog_511010.body": {
+      "sha256": "0a6284491e607f6e20b8bbcb24247dcd7f2da94188f5f1f118445367d6149c07",
+      "bytes": 174523
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/catalog_511010_attempt_01.body": {
+      "sha256": "0a6284491e607f6e20b8bbcb24247dcd7f2da94188f5f1f118445367d6149c07",
+      "bytes": 174523
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/collector.py": {
+      "sha256": "734461195e903999297e75456cd272c8ee5f8c563126b7f8957791172bc19ec2",
+      "bytes": 2587
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/conversion_510300.body": {
+      "sha256": "1dfbe8fba6307a0df3a29e4efffe0914221e549a2d95d768985904d1525c3aff",
+      "bytes": 44822
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/conversion_510300_attempt_01.body": {
+      "sha256": "1dfbe8fba6307a0df3a29e4efffe0914221e549a2d95d768985904d1525c3aff",
+      "bytes": 44822
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/conversion_511010.body": {
+      "sha256": "f740849c413f92abb95916659d4e46703ca17f59c0f6c9852e416ad7b941e418",
+      "bytes": 43327
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/conversion_511010_attempt_01.body": {
+      "sha256": "f740849c413f92abb95916659d4e46703ca17f59c0f6c9852e416ad7b941e418",
+      "bytes": 43327
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/definition_510300.body": {
+      "sha256": "75920ec2b7b297efa88962beec1e8f23ded5a9812c73e5a1fbe1d47c55b88bdf",
+      "bytes": 260605
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/definition_510300_attempt_01.body": {
+      "sha256": "75920ec2b7b297efa88962beec1e8f23ded5a9812c73e5a1fbe1d47c55b88bdf",
+      "bytes": 260605
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/definition_511010.body": {
+      "sha256": "9aa0a0725d6a17917e0a02b2b289229da10e426f2ac82e83e6ab006cb3b04fdc",
+      "bytes": 497138
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/definition_511010_attempt_01.body": {
+      "sha256": "9aa0a0725d6a17917e0a02b2b289229da10e426f2ac82e83e6ab006cb3b04fdc",
+      "bytes": 497138
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/http_capture.py": {
+      "sha256": "ba877468ec284d90d48b04674a02e1595992ba16506e9ed086e95811214efabf",
+      "bytes": 6258
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/manifest.json": {
+      "sha256": "d7b9fccb9dc451646d62c61387803405e751c88b16aec7bf2a27231b1bae4b2c",
+      "bytes": 3172
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/nav_510300.body": {
+      "sha256": "12211ca0f1af628529557d431b2ebfa7dbc5ef8941c4fda5d3f83e08eb572640",
+      "bytes": 1653
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/nav_510300_attempt_01.body": {
+      "sha256": "12211ca0f1af628529557d431b2ebfa7dbc5ef8941c4fda5d3f83e08eb572640",
+      "bytes": 1653
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/nav_511010_20261125.body": {
+      "sha256": "ff90b8daca832a3102ff8b2b136dee6baa13aeb2272f32eb0e44974509abc05c",
+      "bytes": 2489
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/nav_511010_20261125_attempt_01.body": {
+      "sha256": "ff90b8daca832a3102ff8b2b136dee6baa13aeb2272f32eb0e44974509abc05c",
+      "bytes": 2489
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/nav_511010_20261126.body": {
+      "sha256": "11af8616cd0da664a547947566cd67e102f869c5defbb95adf6fc8a171a5b1ab",
+      "bytes": 2489
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/nav_511010_20261126_attempt_01.body": {
+      "sha256": "11af8616cd0da664a547947566cd67e102f869c5defbb95adf6fc8a171a5b1ab",
+      "bytes": 2489
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/nav_511010_20261127.body": {
+      "sha256": "c131ab194adc07989aa1d09461811666026924c96c33578f522cf100779c7cb8",
+      "bytes": 2491
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/nav_511010_20261127_attempt_01.body": {
+      "sha256": "c131ab194adc07989aa1d09461811666026924c96c33578f522cf100779c7cb8",
+      "bytes": 2491
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/requests.json": {
+      "sha256": "81629016d09028d182be9587460102431253b89149d8931b0ac7d61ff1f51ffe",
+      "bytes": 38666
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/shares_20261124.body": {
+      "sha256": "8b07b7edf2a6f695bd7b9a3f6d6f89b739769ef6abda2c3c36a56dbe6d0ce535",
+      "bytes": 232295
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/shares_20261124_attempt_01.body": {
+      "sha256": "8b07b7edf2a6f695bd7b9a3f6d6f89b739769ef6abda2c3c36a56dbe6d0ce535",
+      "bytes": 232295
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/shares_20261125.body": {
+      "sha256": "2944cefbd1b638d4ba188fe42dda025b9fd5be6eae2f94a264da818dae418a1f",
+      "bytes": 232301
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/shares_20261125_attempt_01.body": {
+      "sha256": "2944cefbd1b638d4ba188fe42dda025b9fd5be6eae2f94a264da818dae418a1f",
+      "bytes": 232301
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/shares_20261126.body": {
+      "sha256": "af12630802dec153110a4c1a67afb0ae6cf216f6eaf2d684678a3560cec1a397",
+      "bytes": 232297
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/shares_20261126_attempt_01.body": {
+      "sha256": "af12630802dec153110a4c1a67afb0ae6cf216f6eaf2d684678a3560cec1a397",
+      "bytes": 232297
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/shares_20261127.body": {
+      "sha256": "16cef32ea2026cf12441c8d32d7ece571c87f837733a05a1234e18023c044543",
+      "bytes": 507
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/shares_20261127_attempt_01.body": {
+      "sha256": "16cef32ea2026cf12441c8d32d7ece571c87f837733a05a1234e18023c044543",
+      "bytes": 507
+    },
+    "data/snapshots/20261127T1605-official-etf-flow/transport_policy.json": {
+      "sha256": "3c8f68ffb1e664ea4562fb160e861c6e3ed2ad70dc1a5009d8fbc136c5ceb319",
+      "bytes": 388
+    },
+    "deploy/etf-research-observation.service": {
+      "sha256": "c0ae79af95e482949ffbbe0af4efc1545dd4443bb3f324730ffb54b0b1fb77ce",
+      "bytes": 446
+    },
+    "deploy/etf-research-observation.timer": {
+      "sha256": "29e2157130f02b0db0d4900b0d1cc21e8c577de94312d07b96888d9f39357fe4",
+      "bytes": 316
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/catalog_510300.body": {
+      "sha256": "9fce0729f1d183fcc9ea4d353040641d61592585ead492076e1641b1b9198d44",
+      "bytes": 204133
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/catalog_510300_attempt_01.body": {
+      "sha256": "9fce0729f1d183fcc9ea4d353040641d61592585ead492076e1641b1b9198d44",
+      "bytes": 204133
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/catalog_511010.body": {
+      "sha256": "50903c45793371bf26d04462e9b327ed6742812a07a86e1b27212561649478ed",
+      "bytes": 175237
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/catalog_511010_attempt_01.body": {
+      "sha256": "50903c45793371bf26d04462e9b327ed6742812a07a86e1b27212561649478ed",
+      "bytes": 175237
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/csrc_home.body": {
+      "sha256": "28934715b8e12ff567ab36acf1c25ef5692cdfdbcb160906db214127f9e35715",
+      "bytes": 220992
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/csrc_home_attempt_01.body": {
+      "sha256": "28934715b8e12ff567ab36acf1c25ef5692cdfdbcb160906db214127f9e35715",
+      "bytes": 220992
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/gov_list.body": {
+      "sha256": "7a76a6aab34b36fbcfc780c8750c31af950ce8fd4cd9041b16dbdb5ebc259f5a",
+      "bytes": 93930
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/gov_list_attempt_01.body": {
+      "sha256": "7a76a6aab34b36fbcfc780c8750c31af950ce8fd4cd9041b16dbdb5ebc259f5a",
+      "bytes": 93930
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/http_capture.py": {
+      "sha256": "d185aa1ea21d12a14d01fb1821b8804831564dbc2c182d8896b7c0ae4651d6d5",
+      "bytes": 6747
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/manifest.json": {
+      "sha256": "bb16852ceb2f5de4d4cdfe0459101567370faaba49e52869da1a503dddda08e5",
+      "bytes": 4438
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/nav_510300.body": {
+      "sha256": "bd87ed4d24f746401078a381b1764754f799adb7116e8e1483407e965e423bdf",
+      "bytes": 596
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/nav_510300_attempt_01.body": {
+      "sha256": "bd87ed4d24f746401078a381b1764754f799adb7116e8e1483407e965e423bdf",
+      "bytes": 596
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/nav_511010_20261221.body": {
+      "sha256": "4ebacf94b06031f1ca52909f44c439c9d69d4977bde462f1bd4142d807019aef",
+      "bytes": 2815
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/nav_511010_20261221_attempt_01.body": {
+      "sha256": "4ebacf94b06031f1ca52909f44c439c9d69d4977bde462f1bd4142d807019aef",
+      "bytes": 2815
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/nav_511010_20261222.body": {
+      "sha256": "55c79e9067ac3bf48b919aa68a5866c4e886a81c2d0ed21cd1f2433e6408eded",
+      "bytes": 38
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/nav_511010_20261222_attempt_01.body": {
+      "sha256": "55c79e9067ac3bf48b919aa68a5866c4e886a81c2d0ed21cd1f2433e6408eded",
+      "bytes": 38
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/policy_05d9ba0886988a2e3b63.body": {
+      "sha256": "f583adc143e7da57ce9d2590328ccd0cf2ddb50fb2495be660fd02caead14dde",
+      "bytes": 11893
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/policy_05d9ba0886988a2e3b63_attempt_01.body": {
+      "sha256": "f583adc143e7da57ce9d2590328ccd0cf2ddb50fb2495be660fd02caead14dde",
+      "bytes": 11893
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/policy_14fec406cea16cfe7e4b.body": {
+      "sha256": "8ea2f24a8308074fa96942aa3d72fd7270b8d74853461258841eb514a1ba0826",
+      "bytes": 25062
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/policy_14fec406cea16cfe7e4b_attempt_01.body": {
+      "sha256": "8ea2f24a8308074fa96942aa3d72fd7270b8d74853461258841eb514a1ba0826",
+      "bytes": 25062
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/policy_3b3b0e272950dbd4369e.body": {
+      "sha256": "1fd332eb2e4276b9afae971d81618d558004eef80be21a47a48c663efaa35a5c",
+      "bytes": 15799
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/policy_3b3b0e272950dbd4369e_attempt_01.body": {
+      "sha256": "1fd332eb2e4276b9afae971d81618d558004eef80be21a47a48c663efaa35a5c",
+      "bytes": 15799
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/policy_6b3184bd749f0575cd24.body": {
+      "sha256": "c8dee6d007156429c6bc35c20bb801b22486fb66f21297ba8582e2a4bca15021",
+      "bytes": 15590
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/policy_6b3184bd749f0575cd24_attempt_01.body": {
+      "sha256": "c8dee6d007156429c6bc35c20bb801b22486fb66f21297ba8582e2a4bca15021",
+      "bytes": 15590
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/policy_7b3766824aa5871fcba9.body": {
+      "sha256": "027af961883dcac727a0e1d0cc26d691fb9a0c932308b6e0e7de8ba975a4ea26",
+      "bytes": 27132
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/policy_7b3766824aa5871fcba9_attempt_01.body": {
+      "sha256": "027af961883dcac727a0e1d0cc26d691fb9a0c932308b6e0e7de8ba975a4ea26",
+      "bytes": 27132
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/policy_8270bd2602496739a236.body": {
+      "sha256": "db1600b90fbdd6a44b9af6b493b39e7adc78f23db7aabdde6bb783ee23d7061f",
+      "bytes": 12010
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/policy_8270bd2602496739a236_attempt_01.body": {
+      "sha256": "db1600b90fbdd6a44b9af6b493b39e7adc78f23db7aabdde6bb783ee23d7061f",
+      "bytes": 12010
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/policy_a617d770c9edd3b224af.body": {
+      "sha256": "e6114f0b8ef0471a544bf126863331b36559a242761958c30fa0f39765c86bd0",
+      "bytes": 20405
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/policy_a617d770c9edd3b224af_attempt_01.body": {
+      "sha256": "e6114f0b8ef0471a544bf126863331b36559a242761958c30fa0f39765c86bd0",
+      "bytes": 20405
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/policy_d46d06ad616d295ae96f.body": {
+      "sha256": "a7bc0f9653ccf4ce94982659d7d5779a190759cea96d3d9413f7b9b7321e262d",
+      "bytes": 24268
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/policy_d46d06ad616d295ae96f_attempt_01.body": {
+      "sha256": "a7bc0f9653ccf4ce94982659d7d5779a190759cea96d3d9413f7b9b7321e262d",
+      "bytes": 24268
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/policy_dccf6243fa7e366d22f6.body": {
+      "sha256": "2769abd7a8aa180b54ed90506a069c36af872f88e4d517442b76465f660c2b38",
+      "bytes": 19587
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/policy_dccf6243fa7e366d22f6_attempt_01.body": {
+      "sha256": "2769abd7a8aa180b54ed90506a069c36af872f88e4d517442b76465f660c2b38",
+      "bytes": 19587
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/policy_e4981f44254ee719a4f6.body": {
+      "sha256": "99e1bd8170cc8686976f21abde7c32b8b15288dedbdabc49c66871d86d4b7b99",
+      "bytes": 11841
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/policy_e4981f44254ee719a4f6_attempt_01.body": {
+      "sha256": "99e1bd8170cc8686976f21abde7c32b8b15288dedbdabc49c66871d86d4b7b99",
+      "bytes": 11841
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/requests.json": {
+      "sha256": "1b491c6a4a02ea5c113da035b644c1f893969b9d77579199b024175c42cbe50a",
+      "bytes": 48710
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/result.json": {
+      "sha256": "41a057bf9e1b0ff9ecf68ad36898ab86af8ded830094388704366aefd1a651a5",
+      "bytes": 10365
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/run.json": {
+      "sha256": "41e47a50e5eb0b46158888396f760d0dd0030dc53a39b8efa65770587c3eee3b",
+      "bytes": 320
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/shares_20261218.body": {
+      "sha256": "0a681a550acdb566de51c2211c01d5113c3ec28705d49c53d4198c33a5789f0b",
+      "bytes": 234255
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/shares_20261218_attempt_01.body": {
+      "sha256": "0a681a550acdb566de51c2211c01d5113c3ec28705d49c53d4198c33a5789f0b",
+      "bytes": 234255
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/shares_20261221.body": {
+      "sha256": "16cef32ea2026cf12441c8d32d7ece571c87f837733a05a1234e18023c044543",
+      "bytes": 507
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/shares_20261221_attempt_01.body": {
+      "sha256": "16cef32ea2026cf12441c8d32d7ece571c87f837733a05a1234e18023c044543",
+      "bytes": 507
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114000Z-a9346b44-policy-etf-day/transport_policy.json": {
+      "sha256": "3c8f68ffb1e664ea4562fb160e861c6e3ed2ad70dc1a5009d8fbc136c5ceb319",
+      "bytes": 388
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114002Z-a09a27ff-sse-research-day/detail_20261221_1.body": {
+      "sha256": "3258a392459610b62707df027800a1a5e233387af4937f42c7e4ec9712279036",
+      "bytes": 481
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114002Z-a09a27ff-sse-research-day/detail_20261221_1_attempt_01.body": {
+      "sha256": "3258a392459610b62707df027800a1a5e233387af4937f42c7e4ec9712279036",
+      "bytes": 481
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114002Z-a09a27ff-sse-research-day/http_capture.py": {
+      "sha256": "d185aa1ea21d12a14d01fb1821b8804831564dbc2c182d8896b7c0ae4651d6d5",
+      "bytes": 6747
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114002Z-a09a27ff-sse-research-day/manifest.json": {
+      "sha256": "0323a8378db5c7a3f46d623722cc54c36e8fe5dbc399795c67303a1d9f92443b",
+      "bytes": 1024
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114002Z-a09a27ff-sse-research-day/margin.body": {
+      "sha256": "90a843b55332201998c4f9d87ec1a21db0d01aaaf100f1a71082ddc882dce513",
+      "bytes": 805
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114002Z-a09a27ff-sse-research-day/margin_attempt_01.body": {
+      "sha256": "90a843b55332201998c4f9d87ec1a21db0d01aaaf100f1a71082ddc882dce513",
+      "bytes": 805
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114002Z-a09a27ff-sse-research-day/market_20261221.body": {
+      "sha256": "5a6c1d7fb734a2b38f9c4193eb5de7727b4bc730486bbf05f4dc92041ad5e9a2",
+      "bytes": 2660
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114002Z-a09a27ff-sse-research-day/market_20261221_attempt_01.body": {
+      "sha256": "5a6c1d7fb734a2b38f9c4193eb5de7727b4bc730486bbf05f4dc92041ad5e9a2",
+      "bytes": 2660
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114002Z-a09a27ff-sse-research-day/requests.json": {
+      "sha256": "f667a4a9ebb3bfd6d1017152d30a54bb22179d605dcf67c7a03d8c0c27b4d2e6",
+      "bytes": 8139
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114002Z-a09a27ff-sse-research-day/result.json": {
+      "sha256": "3e2b60c97aa7397f4a66e88ce4dd8fdeac6e9b3b24103e76066a83193633fa01",
+      "bytes": 622
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114002Z-a09a27ff-sse-research-day/run.json": {
+      "sha256": "f758b54ac17ac41deb54475ababaddc8791a64487604f1528fae1224945a5bfa",
+      "bytes": 220
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/inputs/20261221T114002Z-a09a27ff-sse-research-day/transport_policy.json": {
+      "sha256": "3c8f68ffb1e664ea4562fb160e861c6e3ed2ad70dc1a5009d8fbc136c5ceb319",
+      "bytes": 388
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/manifest.json": {
+      "sha256": "eb55eb1ad319e976c41a9c44790e55d53226c754cccae1cefae1e506af2987d9",
+      "bytes": 8516
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/result.json": {
+      "sha256": "6ac1812988287df7aa02873e4fe139a54c27b237a9c27b5bdf83b1d5ed30bc0e",
+      "bytes": 3287
+    },
+    "reports/research-observation/runs/2026-12-21/20261221T114000Z-4ca69a7d/started.json": {
+      "sha256": "ea230df7fdfd6c9eded3e5445f11c143dcab324ff18f4a76a778afb6dca0e4c2",
+      "bytes": 579
+    },
+    "scripts/collect_market_state_pilot.py": {
+      "sha256": "f014981ac68619d1d44a8be58d4c8589d0b64847f13920404661ae6e94bd06d7",
+      "bytes": 2738
+    },
+    "scripts/collect_policy_etf_day.py": {
+      "sha256": "d7174b49450254cede6fc43726c0c5a6eb436832facc42b9f9dd80c4aa2c7812",
+      "bytes": 10819
+    },
+    "scripts/collect_sse_research_day.py": {
+      "sha256": "d5788a8e2d87ebffc57673131276d52d58d5cfe32f4fa924f08f8d663673019f",
+      "bytes": 9452
+    },
+    "scripts/etf_share_flow.py": {
+      "sha256": "dfee146a0de804608fb6163b5a4b9f896d00aced7c43173c4fee4fb6ea66e06a",
+      "bytes": 11355
+    },
+    "scripts/market_state_pilot.py": {
+      "sha256": "98a498abbd8d33521895c4a4dfb3fc66e92d938a8d0d2ba254ff2db33ac94777",
+      "bytes": 11307
+    },
+    "scripts/policy_source_watch.py": {
+      "sha256": "b4dd9ffeb5d511ec6de73869606ba82756c8b2ea74a30279d3925e4e13311b9b",
+      "bytes": 5546
+    },
+    "scripts/research_day_coverage.py": {
+      "sha256": "72a2f3c2eb076ac7c3e92390395cffe0b01a8fdca49a934ddb7f4abb0e72d0ad",
+      "bytes": 3641
+    },
+    "scripts/run_research_observation.py": {
+      "sha256": "8af150e70c204d356d84afd7c22fc62ca15a47ba36a02009860352b90e53fa07",
+      "bytes": 15153
+    },
+    "src/etf_research/__init__.py": {
+      "sha256": "0e5b3291772ca5ff38d19a19ea965f144e38bc6bfe653b69657ee3668b4d0f26",
+      "bytes": 76
+    },
+    "src/etf_research/accounting.py": {
+      "sha256": "fb84f2a01632529287a5c24c26f3ee40f124d4717bfb902c83551036b546ad56",
+      "bytes": 9546
+    },
+    "src/etf_research/admission.py": {
+      "sha256": "0dc99f829b890ee3f07e9017646e20b047a9014df7c15f7a52dbe3d666364c81",
+      "bytes": 9107
+    },
+    "src/etf_research/backtrader_adapter.py": {
+      "sha256": "e7f6264ba56db6ee5925a41945c775bc5e5e27d86a106b73058e8ae4cb9b5a6a",
+      "bytes": 12403
+    },
+    "src/etf_research/baselines.py": {
+      "sha256": "6670f22463069640b23c1f72b3dcc0f531160781e2bc73cc61ce9cd7d24e3f5b",
+      "bytes": 6966
+    },
+    "src/etf_research/bond_issues.py": {
+      "sha256": "3b548ed18bf1297b5a1a0657389e67bd9dcd334ba522fdd657a4597e41d31b21",
+      "bytes": 2091
+    },
+    "src/etf_research/catalog_changes.py": {
+      "sha256": "af4703d815358ebe32183c9a2d8698f1b6ad53162b4b7a4064cba97612bfbff7",
+      "bytes": 2037
+    },
+    "src/etf_research/data.py": {
+      "sha256": "53ce725951c7ffecde8384eb838879c23b5110ddd41730519cf6eb3dddf7998c",
+      "bytes": 7145
+    },
+    "src/etf_research/evaluation.py": {
+      "sha256": "da4a39731ff32f6135969cab4b8ff2f1dbd0b684f05f0b4f4b26bc56de8e725f",
+      "bytes": 2229
+    },
+    "src/etf_research/evidence_archive.py": {
+      "sha256": "3ff5dc514014388b85be831c12a4437d99c5edba4af439c407caef02c025ae93",
+      "bytes": 20038
+    },
+    "src/etf_research/exchange_calendar.py": {
+      "sha256": "92f3111f6f7ddaf59e6eeec4b8daca4f16b142306228f087ef99339ce4ef1c4e",
+      "bytes": 9213
+    },
+    "src/etf_research/first_session_plan.py": {
+      "sha256": "a47e132cbeddc7364c8e5d3285d6e1c143c2fa077de26f696be3914cdf1a0c61",
+      "bytes": 4986
+    },
+    "src/etf_research/forward.py": {
+      "sha256": "dcc7f0d7c0e043dc4d15839f002bc933092ed956fc1dbec501eafbd1f7204456",
+      "bytes": 3818
+    },
+    "src/etf_research/forward_timer.py": {
+      "sha256": "0927132b46aca370dc2999babbd270d537295513807bf3dabcf0289c0949fbb4",
+      "bytes": 3869
+    },
+    "src/etf_research/health.py": {
+      "sha256": "8b6cb600812be69e46e30a9aadcaabfb9e93ee296b1d03aada83e95bccbdc02b",
+      "bytes": 3452
+    },
+    "src/etf_research/holding_horizons.py": {
+      "sha256": "2ba506ef340d1efddacfe1f03dcdd5d16d9c359960b6e0502aea7cdf3b8acd3d",
+      "bytes": 2649
+    },
+    "src/etf_research/http_capture.py": {
+      "sha256": "d185aa1ea21d12a14d01fb1821b8804831564dbc2c182d8896b7c0ae4651d6d5",
+      "bytes": 6747
+    },
+    "src/etf_research/long_history.py": {
+      "sha256": "eaf4bc4b5e8fdebcd0ce738c8e13e62ab176df5e5cb22b9471af842da64bfdd7",
+      "bytes": 6600
+    },
+    "src/etf_research/monthly.py": {
+      "sha256": "9d8e8bc6c377c053081302bbf58ea78d6750e687e45a2c9345434ba789365eb2",
+      "bytes": 3521
+    },
+    "src/etf_research/notice_review.py": {
+      "sha256": "940a70be1a68e2132b96f35db877fc6419d9a2ffac9f0c85d5bb816b75ef3a23",
+      "bytes": 2959
+    },
+    "src/etf_research/notice_workflow.py": {
+      "sha256": "9fc9af074add57d19fac9135f38573e34a1b2a89fdad1662463dcdae12b4c06d",
+      "bytes": 6708
+    },
+    "src/etf_research/observation_decision_receipt.py": {
+      "sha256": "19443023ec84010c36ac6a043cc58c83388c6b4b50fb960d94ea46d542ae688a",
+      "bytes": 5641
+    },
+    "src/etf_research/observation_experiment.py": {
+      "sha256": "7bc47907d78ed9700691f7f4334803993d2740856793ae185abc773210d951f7",
+      "bytes": 17069
+    },
+    "src/etf_research/observation_slots.py": {
+      "sha256": "b449b53ed4fabede060f42350389b271593d40b01035eedd564ec9a41aaeef04",
+      "bytes": 4754
+    },
+    "src/etf_research/official_history.py": {
+      "sha256": "7e77f15c444b648819d58f63a89d66100c4afeb2cb21e1997be0404c13afd14f",
+      "bytes": 1642
+    },
+    "src/etf_research/policy_events.py": {
+      "sha256": "24536a500bdf5162300e14c145fe39f5760c11d094c12195aa2e46b184c9d283",
+      "bytes": 8792
+    },
+    "src/etf_research/publication.py": {
+      "sha256": "abab082bc7b64f82a82fb23fa9a91e3bcf0bb9c5df98e83f0c6046aadffb6e6c",
+      "bytes": 3918
+    },
+    "src/etf_research/reviewed_catalog.py": {
+      "sha256": "d8af128f7a8d367d6b0207e01c90806f187269fcdc24a6825cc67e12da94dccd",
+      "bytes": 3108
+    },
+    "src/etf_research/risk_extensions.py": {
+      "sha256": "3bae0e8704115c78ebb20d27b6cfc2b5d9edcb1c1542c2a2e8fe8541896765dd",
+      "bytes": 2347
+    },
+    "src/etf_research/risk_monitor.py": {
+      "sha256": "97c4e5524e8e432979ccfdc7c6df70e0421f2c53140598d9959f8405a87befb5",
+      "bytes": 4886
+    },
+    "src/etf_research/rolling_alerts.py": {
+      "sha256": "6acd38d7a8867f1f717583149b2e68b23bddbefad35df4826ba53a3a35b58e27",
+      "bytes": 3966
+    },
+    "src/etf_research/signal_audit.py": {
+      "sha256": "5e612b1811b06b6c549de578b1ed76ea23d589660c43e360711cf1e32962724b",
+      "bytes": 3245
+    },
+    "src/etf_research/workbench_assets.py": {
+      "sha256": "b5fef9077b8596a4ae832b4a1472d485d4a06a2f680146077d43b2e6cdc4cb16",
+      "bytes": 1167
+    }
+  },
+  "new_objects": 16,
+  "new_bytes": 405203,
+  "restores_only_to_new_directory": true
+}
