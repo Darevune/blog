@@ -8,7 +8,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from observation_label_run_audit import read_journal
-from pack_observation_evidence import review_files
+from pack_observation_evidence import receipt_ready, review_files
 from etf_research.evidence_archive import safe_path
 from etf_research.policy_events import TZ, instant
 from etf_research.publication import read, sha
@@ -64,6 +64,23 @@ def verify_night_reviews(source, exported, backed_up, names):
                 raise ValueError('Night policy review bytes differ: ' + name)
         result[name] = sha(safe_path(source, files[1]))
     return result
+
+
+def verify_review_interval(source, pack, backed_up, names):
+    """Require each nominated review to be indexed in this particular export."""
+    index = read(pack/'index.json')
+    lower = instant(index['after']) if index['after'] is not None else None
+    upper = instant(index['asOf'])
+    names = tuple(names)
+    for name in names:
+        path = safe_path(source, name)
+        ready = receipt_ready('policy_review', read(path))
+        rows = [row for row in index['receipts'] if row['receipt'] == name]
+        if (len(rows) != 1 or ready > upper or (lower is not None and ready <= lower)
+                or rows[0]['kind'] != 'policy_review' or rows[0]['archive'] is not None
+                or instant(rows[0]['verifiedAt']) != ready or rows[0]['sha256'] != sha(path)):
+            raise ValueError('Required policy review not bound to the export interval: ' + name)
+    return verify_night_reviews(source, pack/'receipts', backed_up, names)
 
 
 def reconcile(project, store, observed, export_journal, backup_journal, *, manifest=None):

@@ -3,15 +3,41 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import sys
 import unittest
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'scripts'))
 
-from audit_night_backup import receipt_coverage, verify_night_reviews
+from audit_night_backup import receipt_coverage, verify_night_reviews, verify_review_interval
 from etf_research.policy_events import instant
-from etf_research.publication import create, sha
+from etf_research.publication import create, read, sha
 
 
 class NightBackupReceiptTests(unittest.TestCase):
+    def test_required_review_must_be_indexed_inside_the_exact_interval(self):
+        name = 'reports/research-policy-reviews/example/receipt.json'
+        lower = '2026-12-24T22:20:00+08:00'
+        ready = '2026-12-25T19:09:00+08:00'
+        with TemporaryDirectory() as scratch:
+            source, pack, backup = (Path(scratch)/p for p in ('source','pack','backup'))
+            for root in (source, pack/'receipts', backup):
+                records = (root/name).parent/'records'
+                records.mkdir(parents=True)
+                create(records/'review.json', {'review':'original'})
+                create(records/'manifest.json', {'review.json':sha(records/'review.json')})
+                create(root/name, dict(sealedAt=ready, manifestSha256=sha(records/'manifest.json')))
+            row = dict(receipt=name, kind='policy_review', archive=None, verifiedAt=ready, sha256=sha(source/name))
+            index = dict(after=lower, asOf=ready, receipts=[row])
+            create(pack/'index.json', index)
+            self.assertIn(name, verify_review_interval(source,pack,backup,[name]))
+            for changes in (dict(receipts=[]), dict(receipts=[row,row]), dict(after=ready),
+                            dict(receipts=[dict(row,sha256='0'*64)])):
+                # Separate fixtures; do not overwrite an immutable evidence index.
+                def changed_read(path):
+                    return dict(index, **changes) if path == pack/'index.json' else read(path)
+                with self.subTest(changes=changes), patch('audit_night_backup.read',side_effect=changed_read):
+                    with self.assertRaisesRegex(ValueError, 'not bound to the export interval'):
+                        verify_review_interval(source,pack,backup,[name])
+
     def test_review_rejects_a_different_but_internally_consistent_copy(self):
         name = 'reports/research-policy-reviews/example/receipt.json'
         with TemporaryDirectory() as scratch:
