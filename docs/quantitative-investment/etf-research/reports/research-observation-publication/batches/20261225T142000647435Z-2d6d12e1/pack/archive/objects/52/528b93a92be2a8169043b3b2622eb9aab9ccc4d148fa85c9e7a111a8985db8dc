@@ -1,0 +1,20 @@
+{
+  "annual/calendar.json": "9854193d38648acf20b12678f1d49e8c3f6a565e79d3525dab7487060412f6ba",
+  "annual/http_capture.py": "d185aa1ea21d12a14d01fb1821b8804831564dbc2c182d8896b7c0ae4651d6d5",
+  "annual/manifest.json": "221eba02d5964ee4a111dc5db58e06278a8216aea14e7f940479bec1000a50fc",
+  "annual/requests.json": "3fd7c9f55640765b6ed16174cd73a396e8f4682393b11d954fdc0c302c92b719",
+  "annual/sse.body": "90ae1b77491a42aaa8054f477da772fa3a68843eff2c59b0e5b31f2de507418c",
+  "annual/sse_attempt_01.body": "90ae1b77491a42aaa8054f477da772fa3a68843eff2c59b0e5b31f2de507418c",
+  "annual/szse.body": "74ca2fad790512948f4827aa96990d89367314957b7b0fddcc13b84337324d5c",
+  "annual/szse_attempt_01.body": "74ca2fad790512948f4827aa96990d89367314957b7b0fddcc13b84337324d5c",
+  "annual/transport_policy.json": "3c8f68ffb1e664ea4562fb160e861c6e3ed2ad70dc1a5009d8fbc136c5ceb319",
+  "http_capture.py": "d185aa1ea21d12a14d01fb1821b8804831564dbc2c182d8896b7c0ae4651d6d5",
+  "requests.json": "af152189a6a48a821de6f8101cbfca4b9de4a3535fbe2eb2567683f0c340360b",
+  "result.json": "b1cc095cc507d90ca620ee1ad0481a3eb9cb8f5105e27576181fd3e91568dee7",
+  "sse.body": "947bfc77a73cb9ea917ca63bee75e309a17507cfc093d8a82abcdd9363741d2c",
+  "sse_attempt_01.body": "947bfc77a73cb9ea917ca63bee75e309a17507cfc093d8a82abcdd9363741d2c",
+  "started.json": "b0a7d7c37b7db4ad9210f5d7a55f36923ee6e45b08ec17c10373362a379dcbb2",
+  "szse.body": "937424e50edbc983d0582840884c25159b0c6a0b0542a475a63b29128cde229e",
+  "szse_attempt_01.body": "937424e50edbc983d0582840884c25159b0c6a0b0542a475a63b29128cde229e",
+  "transport_policy.json": "3c8f68ffb1e664ea4562fb160e861c6e3ed2ad70dc1a5009d8fbc136c5ceb319"
+}

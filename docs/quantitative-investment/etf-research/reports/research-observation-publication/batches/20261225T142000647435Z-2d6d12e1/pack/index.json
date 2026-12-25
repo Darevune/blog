@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-25T14:20:00.647435+00:00",
+  "after": "2026-12-24T14:20:00.723774+00:00",
+  "receipts": [
+    {
+      "receipt": "reports/research-calendar-watch/2027/20261225T000500Z-26d8ecea/receipt.json",
+      "kind": "calendar-watch",
+      "sha256": "15a72762bcb0c13b4633d045281888ec52a17d74b2a18f7cbe54d09900b2353c",
+      "verifiedAt": "2026-12-25T00:05:01.714152+00:00",
+      "archive": "d52bef6ae856308cc80a27dfd085a6e41f5ffe829de0279167207b8542f27bd2"
+    },
+    {
+      "receipt": "reports/research-calendar-watch/2027/20261225T133500Z-e5b0148c/receipt.json",
+      "kind": "calendar-watch",
+      "sha256": "e2fab5e6d6751965a52011a3c13e51680405b57a3e3f6e08b3c1519f36d485be",
+      "verifiedAt": "2026-12-25T13:35:01.735977+00:00",
+      "archive": "b4d5e7776b8c530b1c17a4b21f37913f683b5a7376b8ddee17127ce4be28abf8"
+    },
+    {
+      "receipt": "reports/research-decisions/2026-12-25/b6cc3834bf1c4b67ab59810053589892/receipt.json",
+      "kind": "decisions",
+      "sha256": "90584a35873d346b0f75c60428262febab0ff4c64048c03c5523ebb70b88bde7",
+      "verifiedAt": "2026-12-25T00:52:22.848169+00:00",
+      "archive": "37e602ee191287c3c0743dcb39ba08dc2479d2e69618fabb10542eb2666b2d5c"
+    },
+    {
+      "receipt": "reports/research-evaluation/2026-12-25/45325a3b75cb40d5b93fa866157d9d6e/receipt.json",
+      "kind": "evaluation",
+      "sha256": "cdb2e0933a3c64d50b9c0ce16a76dcb6f59cecb1f34262c793626a66e1ccd8ee",
+      "verifiedAt": "2026-12-25T12:45:01.001017+00:00",
+      "archive": "dda3fef3efc56226e81400f31b62f20cf5589e23bc93c19248289340f6f44fb4"
+    },
+    {
+      "receipt": "reports/research-labels/2026-12-11/e07213ff77c54175a5ac56ff86d721d2/receipt.json",
+      "kind": "labels",
+      "sha256": "d5fe99b3eecdffcbab88c4ff6252d1573430897b26d5b814220516fc516c49d0",
+      "verifiedAt": "2026-12-25T12:15:17.381392+00:00",
+      "archive": "51e8da5e0f992112178cc972b7784424b76f5e3facec95de051ba4e24f2b133f"
+    },
+    {
+      "receipt": "reports/research-labels/2026-12-14/e07213ff77c54175a5ac56ff86d721d2/receipt.json",
+      "kind": "labels",
+      "sha256": "3a60722f9cc3eb96c0820c0bafdb178167767da044ac36a34d62dcf6a6b751ee",
+      "verifiedAt": "2026-12-25T12:15:13.728245+00:00",
+      "archive": "ca1a4275aa0919d384f3cd6e805c0d18e263e34129a831812e6bea47a39152bc"
+    },
+    {
+      "receipt": "reports/research-labels/2026-12-15/e07213ff77c54175a5ac56ff86d721d2/receipt.json",
+      "kind": "labels",
+      "sha256": "6440782cb4efdc2a4d79d44b6ef6ff0bb5386dc4e78ae57a0d84a7f392917f37",
+      "verifiedAt": "2026-12-25T12:15:10.206272+00:00",
+      "archive": "00f62abd0afb1edef337c085f310bacac882455de7f2667f0bb9916f99df4dbc"
+    },
+    {
+      "receipt": "reports/research-labels/2026-12-16/e07213ff77c54175a5ac56ff86d721d2/receipt.json",
+      "kind": "labels",
+      "sha256": "be6bd201c8c9e44820b201cc683e595d2e5ca0cd65e88f2d4e17bcf6997ffbf0",
+      "verifiedAt": "2026-12-25T12:15:07.021118+00:00",
+      "archive": "f8ecf8430fe54e41033498e3f62a9ddc6ec7ae612731badf836dc172f97d4d74"
+    },
+    {
+      "receipt": "reports/research-labels/2026-12-17/e07213ff77c54175a5ac56ff86d721d2/receipt.json",
+      "kind": "labels",
+      "sha256": "449c4748a535bff96d6a4882de37d3a2ba80abcd5e65c1e907b0706e56582a5d",
+      "verifiedAt": "2026-12-25T12:15:04.129354+00:00",
+      "archive": "f78be968fb9d7ca786526b10ab2afea4e3f654e4acc693049556344d9b58d822"
+    },
+    {
+      "receipt": "reports/research-observation/archives/2026-12-24/20261225T002501Z-2f7acefc.json",
+      "kind": "observation",
+      "sha256": "084f0b4da55fdb72f743312ab71a0613d7f165958663d82fae2fc3d68a33e257",
+      "verifiedAt": "2026-12-25T00:25:04.953597+00:00",
+      "archive": "efa7b272ab895d70acf16deccb6130478a31aef2c7769c01c1b6a80a7d3b37cb"
+    },
+    {
+      "receipt": "reports/research-observation/archives/2026-12-25/20261225T114000Z-d1ae3669.json",
+      "kind": "observation",
+      "sha256": "a1db3b73df119ebb774342fb4ca88900221fa07bff92d1a1b49acf01474cf01e",
+      "verifiedAt": "2026-12-25T11:40:04.321594+00:00",
+      "archive": "47cc6bf17b206a6c1f5fd07f765ab866ce4ca035fd939fce77c38bcda8345224"
+    },
+    {
+      "receipt": "reports/research-opening/2026-12-25/0dcd26b523e94f5a81ea5c6098a1aa8b/receipt.json",
+      "kind": "opening",
+      "sha256": "2341c989aae19f071828e49a02e9441f7bef51dfce71f62f4cf8f14fd1f20a8f",
+      "verifiedAt": "2026-12-25T01:28:00.879549+00:00",
+      "archive": "2fd8df56b965ba18f68a7bdd7580bc2186b5cf1924274018410e335089c4c03c"
+    },
+    {
+      "receipt": "reports/research-opening/2026-12-25/4abc5b992ecf4cd8a0af342d276b61d4/receipt.json",
+      "kind": "opening",
+      "sha256": "cbbbe0bfd26d85f6f1903c3513b6dd8e776db0debd64c3210efa5be63807d6b8",
+      "verifiedAt": "2026-12-25T01:26:00.878202+00:00",
+      "archive": "2424d48f2fce759c48004a1d03676eb57bac6b8010e13a54d57d05cef9d11fb3"
+    },
+    {
+      "receipt": "reports/research-policy-reviews/2026-12-25-20261211T114000Z-13b8fbfd/receipt.json",
+      "kind": "policy_review",
+      "sha256": "1f4161ff3734dd2b0fc0a77b8dad61cb667d8cafe95cb5c4715cddcc3fa27793",
+      "verifiedAt": "2026-12-25T11:09:23.806467+00:00",
+      "archive": null
+    },
+    {
+      "receipt": "reports/research-policy-reviews/2026-12-25-20261219T002501Z-f3588376/receipt.json",
+      "kind": "policy_review",
+      "sha256": "e07a178e62a3f7fc5ca8f871d2f1f2f586787e657e468e8186ae7d7be17a75cd",
+      "verifiedAt": "2026-12-25T11:09:26.403799+00:00",
+      "archive": null
+    }
+  ]
+}
