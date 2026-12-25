@@ -11,6 +11,16 @@ import audit_observation_evening_sources as audit
 
 
 class EveningSourceTests(unittest.TestCase):
+    def test_request_index_rejects_duplicate_names_instead_of_overwriting(self):
+        first = dict(name='margin', sha256='a'*64)
+        second = dict(name='market_20261225', sha256='b'*64)
+        with patch.object(audit,'read',return_value=[first,second]):
+            self.assertEqual(audit.requests(Path('.')),{'margin':first,second['name']:second})
+        for duplicate in (dict(first),dict(first,sha256='c'*64)):
+            with patch.object(audit,'read',return_value=[first,second,duplicate]):
+                with self.assertRaisesRegex(ValueError,'Duplicate request name.*margin'):
+                    audit.requests(Path('.'))
+
     def test_value_comparison_keeps_missing_zero_and_equal_scale_distinct(self):
         self.assertEqual(audit.value_change(None,None)['state'],'unknown_both')
         self.assertEqual(audit.value_change(None,'0.00')['state'],'new_value')

@@ -20,7 +20,13 @@ def request(row):
 
 
 def requests(folder):
-    return {row['name']: row for row in read(folder/'requests.json')}
+    rows = {}
+    for row in read(folder/'requests.json'):
+        name = row['name']
+        if name in rows:
+            raise ValueError(f'Duplicate request name in source capture: {name}')
+        rows[name] = row
+    return rows
 
 
 def value_change(before, after):
