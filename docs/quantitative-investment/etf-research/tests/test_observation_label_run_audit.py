@@ -28,7 +28,7 @@ def summary(*, results=(), issues=(), invocation=INVOCATION, clock=None):
     if clock is not None:
         report['timerEvidence'] = clock
     return journal_row(SLOT+timedelta(seconds=2), _SYSTEMD_USER_UNIT=SERVICE, _TRANSPORT='stdout',
-                       _SYSTEMD_INVOCATION_ID=invocation, MESSAGE=json.dumps(report))
+                       _SYSTEMD_INVOCATION_ID=invocation, _BOOT_ID='1'*32, MESSAGE=json.dumps(report))
 
 
 def evidence(*, attempts=(), unresolved=()):
@@ -49,7 +49,8 @@ class LabelRunAuditTests(unittest.TestCase):
                      })
         receipt = dict(entryDay=ENTRY, path=f'reports/research-labels/{ENTRY}/{INVOCATION}',
                        archiveVerifiedAt=(SLOT+timedelta(seconds=1)).isoformat(), timerEvidence=clock)
-        done = journal_row(SLOT+timedelta(seconds=3), USER_UNIT=SERVICE, JOB_TYPE='start', JOB_RESULT='done')
+        done = journal_row(SLOT+timedelta(seconds=3), USER_UNIT=SERVICE, JOB_TYPE='start', JOB_RESULT='done',
+                           USER_INVOCATION_ID=INVOCATION, _BOOT_ID='1'*32)
         prematurely = summary(results=[receipt], clock=clock)
         with self.assertRaisesRegex(ValueError, 'timer activation or manager completion'):
             completed_label_slot([prematurely, done], SLOT.date(), instant(CUTOFF))
@@ -59,9 +60,15 @@ class LabelRunAuditTests(unittest.TestCase):
         stdout = summary(results=[receipt], clock=clock)
         with self.assertRaisesRegex(ValueError, 'one manager completion'):
             completed_label_slot([stdout], SLOT.date(), instant(CUTOFF))
-        accepted = completed_label_slot([stdout, done], SLOT.date(), instant(CUTOFF))
+        null_message = dict(stdout, MESSAGE=None)
+        null_message['__REALTIME_TIMESTAMP'] = str(int(stdout['__REALTIME_TIMESTAMP'])-1)
+        accepted = completed_label_slot([null_message, stdout, done], SLOT.date(), instant(CUTOFF))
         self.assertEqual(accepted['managerResult'], 'done')
         self.assertEqual(accepted['results'], [receipt])
+        for wrong in (dict(done, USER_INVOCATION_ID='c'*32), dict(done, _BOOT_ID='2'*32),
+                      dict(done, USER_INVOCATION_ID=None)):
+            with self.assertRaisesRegex(ValueError, 'same invocation and boot'):
+                completed_label_slot([stdout, wrong], SLOT.date(), instant(CUTOFF))
         receipt['archiveVerifiedAt'] = (SLOT+timedelta(seconds=4)).isoformat()
         with self.assertRaisesRegex(ValueError, 'disagrees with its original invocation'):
             completed_label_slot([summary(results=[receipt], clock=clock), done], SLOT.date(), instant(CUTOFF))

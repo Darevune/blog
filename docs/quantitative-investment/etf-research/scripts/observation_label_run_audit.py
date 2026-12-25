@@ -39,7 +39,8 @@ def label_runs(journal_entries, slot, cutoff):
             continue
         invocation = item.get('_SYSTEMD_INVOCATION_ID', '')
         message = item.get('MESSAGE', '')
-        if not INVOCATION.fullmatch(invocation) or not message.startswith('{'):
+        if (not isinstance(invocation, str) or not INVOCATION.fullmatch(invocation)
+                or not isinstance(message, str) or not message.startswith('{')):
             continue
         result = json.loads(message)
         if not {'observedAt', 'due', 'results', 'issues'} <= result.keys():
@@ -67,6 +68,14 @@ def completed_label_slot(journal_entries, day, cutoff):
     job, = jobs
     observed, logged, finished = map(instant, (run['observedAt'], run['loggedAt'], job['at']))
     invocation = run['invocationId']
+    candidates = [entry for entry in entries if entry.get('_SYSTEMD_USER_UNIT') == SERVICE
+               and entry.get('_TRANSPORT') == 'stdout' and entry.get('_SYSTEMD_INVOCATION_ID') == invocation
+               and journal_time(entry) == logged]
+    completion, = [entry for entry in entries if entry.get('USER_UNIT') == SERVICE
+                   and 'JOB_RESULT' in entry and journal_time(entry) == finished]
+    boot = candidates[0].get('_BOOT_ID') if len(candidates) == 1 else None
+    if completion.get('USER_INVOCATION_ID') != invocation or not boot or completion.get('_BOOT_ID') != boot:
+        raise ValueError('Label manager completion does not bind the same invocation and boot')
     clock = run['timerEvidence']
     if not checked_clock(clock, invocation, observed):
         raise ValueError('Label invocation has no verified systemd timer activation')
