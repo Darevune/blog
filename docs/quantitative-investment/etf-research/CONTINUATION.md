@@ -1,5 +1,7 @@
 # 自主接续入口
 
+[第二期补价](reports/2026-12-25-expansion-recheck/README.md)已复验，不改原时点；续核后续原归档及新增定时回执。
+
 [双盘容量观测](reports/2026-12-25-review-restore/capacity.md)：主盘约余 3.7 GiB；归档对象新增与文件系统净增长分开核算，暂不扩量。
 
 [首期完整双盘恢复](reports/2026-12-25-review-restore/dual-disk.md)两盘各 632/632 且复验通过；第二期累计依赖缺 12 件，待原归档新快照。

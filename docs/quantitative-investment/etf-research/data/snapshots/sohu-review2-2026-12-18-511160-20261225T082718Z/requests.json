@@ -1,0 +1,14 @@
+[
+  {
+    "name": "sohu_511160",
+    "url": "https://q.stock.sohu.com/hisHq?code=cn_511160&start=20261204&end=20261218&stat=1&order=D&period=d&rt=json",
+    "referer": "https://q.stock.sohu.com/hisHq?code=cn_511160&start=20261204&end=20261218&stat=1&order=D&period=d&rt=json",
+    "requested_at_utc": "2026-12-25T08:27:18.385625+00:00",
+    "status": 200,
+    "effective_url": "https://q.stock.sohu.com/hisHq?code=cn_511160&start=20261204&end=20261218&stat=1&order=D&period=d&rt=json",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 1304,
+    "sha256": "94aa585b5417bf905dddc0f3e0410944979b5797a1340f53dbfcb85685336e92"
+  }
+]

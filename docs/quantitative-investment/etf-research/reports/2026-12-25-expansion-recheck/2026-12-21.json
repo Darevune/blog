@@ -1,0 +1,134 @@
+{
+  "day": "2026-12-21",
+  "verifiedAt": "2026-12-25T08:27:45.149157+00:00",
+  "closeReceipt": "etf-expansion-2026-12-21-close-20261221T093000Z-3c1383e3",
+  "scheduledClose": {
+    "day": "2026-12-21",
+    "scheduled": true,
+    "readyAt": "2026-12-21T09:30:04.479021+00:00",
+    "sourceRequests": 70,
+    "sourceRetries": 22,
+    "funds": 12,
+    "priceAgreement": 8,
+    "volumeAgreement": 12,
+    "verifiedCatalogs": 12,
+    "completeFundCount": 8,
+    "receiptManifestSha256": "ac9c859989ba801ff8e6b99c75afb19d9868a85a708d164603cf0b82ab039828",
+    "researchAdmission": false,
+    "closePlanVersion": 2,
+    "additionalSohuRequests": [
+      "sohu_511010_20260101",
+      "sohu_512100_20260924"
+    ]
+  },
+  "supplementalSeals": {
+    "sohu-review2-2026-12-21-511010-20261225T082728Z": "8b35fb0e3621d1f3a47db995b6df409328d8aead50e8b6d32be3b51cce9e72cd",
+    "sohu-review2-2026-12-21-512100-20261225T082732Z": "d82908727a7cdfbff1709ed1c88ec5741c451d64774d5d42e1ede9acc9aa03fa",
+    "sohu-review2-2026-12-21-513100-20261225T082736Z": "3765cae1598cf73e9f31a9c05bc870464aacfc24169c96c9c84aeeedadb50256",
+    "sohu-review2-2026-12-21-511130-20261225T082741Z": "015d4dc2906ace67dca4f5fef4913b766650d3bfd075a166d711ba626b270487"
+  },
+  "funds": {
+    "511010": {
+      "state": "matched",
+      "officialVolumeAndAmount": {
+        "status": "confirmed",
+        "shares": 16603466,
+        "tradedAmountCny": "2357208486"
+      },
+      "attempts": [
+        {
+          "requestTime": "2026-12-25T08:27:28.786204+00:00",
+          "url": "https://q.stock.sohu.com/hisHq?code=cn_511010&start=20261207&end=20261221&stat=1&order=D&period=d&rt=json",
+          "httpStatus": 200,
+          "responseSha256": "7f5b1e6a43f1b2de99aa04f6e4dab5990ee61d9add1082cf9e2e96a45f9b77bf",
+          "snapshot": "sohu-review2-2026-12-21-511010-20261225T082728Z",
+          "includesTargetDay": true,
+          "matchesOriginalOfficialAndSina": true
+        }
+      ],
+      "officialAndSinaOhlcCny": [
+        "141.9890",
+        "142.0130",
+        "141.9220",
+        "141.9220"
+      ]
+    },
+    "512100": {
+      "state": "matched",
+      "officialVolumeAndAmount": {
+        "status": "confirmed",
+        "shares": 1563694930,
+        "tradedAmountCny": "3978388642"
+      },
+      "attempts": [
+        {
+          "requestTime": "2026-12-25T08:27:32.851478+00:00",
+          "url": "https://q.stock.sohu.com/hisHq?code=cn_512100&start=20261207&end=20261221&stat=1&order=D&period=d&rt=json",
+          "httpStatus": 200,
+          "responseSha256": "0d980c50235e9773d695a708d5663201177ca78751d6659a0839851c325f6ec1",
+          "snapshot": "sohu-review2-2026-12-21-512100-20261225T082732Z",
+          "includesTargetDay": true,
+          "matchesOriginalOfficialAndSina": true
+        }
+      ],
+      "officialAndSinaOhlcCny": [
+        "2.5060",
+        "2.5740",
+        "2.5030",
+        "2.5510"
+      ]
+    },
+    "513100": {
+      "state": "matched",
+      "officialVolumeAndAmount": {
+        "status": "confirmed",
+        "shares": 229822523,
+        "tradedAmountCny": "505634548"
+      },
+      "attempts": [
+        {
+          "requestTime": "2026-12-25T08:27:36.930126+00:00",
+          "url": "https://q.stock.sohu.com/hisHq?code=cn_513100&start=20261207&end=20261221&stat=1&order=D&period=d&rt=json",
+          "httpStatus": 200,
+          "responseSha256": "98ef3ba39d23087c94cd6d6ea39fac9a127896ad80b2a2c77a298d7b9bf3e7bd",
+          "snapshot": "sohu-review2-2026-12-21-513100-20261225T082736Z",
+          "includesTargetDay": true,
+          "matchesOriginalOfficialAndSina": true
+        }
+      ],
+      "officialAndSinaOhlcCny": [
+        "2.1940",
+        "2.2180",
+        "2.1810",
+        "2.2160"
+      ]
+    },
+    "511130": {
+      "state": "matched",
+      "officialVolumeAndAmount": {
+        "status": "confirmed",
+        "shares": 26973676,
+        "tradedAmountCny": "3056871239"
+      },
+      "attempts": [
+        {
+          "requestTime": "2026-12-25T08:27:41.007180+00:00",
+          "url": "https://q.stock.sohu.com/hisHq?code=cn_511130&start=20261207&end=20261221&stat=1&order=D&period=d&rt=json",
+          "httpStatus": 200,
+          "responseSha256": "12d374eafa0a5fe009435b9b8613ecd664bb96b60fbc7725ad3e8e58f9e2936e",
+          "snapshot": "sohu-review2-2026-12-21-511130-20261225T082741Z",
+          "includesTargetDay": true,
+          "matchesOriginalOfficialAndSina": true
+        }
+      ],
+      "officialAndSinaOhlcCny": [
+        "113.2100",
+        "113.5100",
+        "113.1000",
+        "113.2080"
+      ]
+    }
+  },
+  "researchAdmission": false,
+  "crossReceiptMatches": 4
+}
