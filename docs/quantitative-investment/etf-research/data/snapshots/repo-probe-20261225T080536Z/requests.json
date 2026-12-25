@@ -1,0 +1,26 @@
+[
+  {
+    "name": "official_204001",
+    "url": "https://yunhq.sse.com.cn:32042/v1/sh1/dayk/204001?begin=0&end=-1&period=day",
+    "referer": "https://www.sse.com.cn/",
+    "requested_at_utc": "2026-12-25T08:05:36.816045+00:00",
+    "status": 200,
+    "effective_url": "https://yunhq.sse.com.cn:32042/v1/sh1/dayk/204001?begin=0&end=-1&period=day",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 198634,
+    "sha256": "25a4a26553de7972f3c2a719c7ae978b1dfc24f9763e9233ca5d6e1bd88b9cea"
+  },
+  {
+    "name": "official_204007",
+    "url": "https://yunhq.sse.com.cn:32042/v1/sh1/dayk/204007?begin=0&end=-1&period=day",
+    "referer": "https://www.sse.com.cn/",
+    "requested_at_utc": "2026-12-25T08:05:36.816319+00:00",
+    "status": 200,
+    "effective_url": "https://yunhq.sse.com.cn:32042/v1/sh1/dayk/204007?begin=0&end=-1&period=day",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 192953,
+    "sha256": "759d5bf3eb8ef8d91f118b41612a9dd37afc9542d1a878c81f7bf9e4ca64b8a9"
+  }
+]
