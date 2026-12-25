@@ -1,0 +1,14 @@
+[
+  {
+    "name": "distribution",
+    "url": "https://media.icbc.com.cn/dem-default/fund/announcement/DEM-EDMS-CHANNTFILE-4921250.html",
+    "referer": "https://media.icbc.com.cn/dem-default/fund/announcement/DEM-EDMS-CHANNTFILE-4921250.html",
+    "requested_at_utc": "2026-12-25T08:39:45.947889+00:00",
+    "status": 200,
+    "effective_url": "https://media.icbc.com.cn/dem-default/fund/announcement/DEM-EDMS-CHANNTFILE-4921250.html",
+    "exit_code": 0,
+    "error": "",
+    "bytes": 4243,
+    "sha256": "ac667815aaf9f010fb824a4e98b8840f3b63a53029b33349f23b697f22184b1a"
+  }
+]
