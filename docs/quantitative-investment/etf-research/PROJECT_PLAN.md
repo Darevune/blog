@@ -1,5 +1,7 @@
 # 项目计划与当前状态
 
+[估值时点原型](reports/2026-12-25-equity-scope/README.md#估值时点原型)已验证合成样本，不代表实际历史估值已准入。
+
 [权益数据准入](reports/2026-12-25-equity-scope/README.md)：上证50指数和基金口径分列，A50未选定，后续补当时可见估值与调样记录。
 
 [第二期事后补价](reports/2026-12-25-expansion-recheck/README.md)新增 22 个匹配基金日；第二期定时 38/60 不变。
